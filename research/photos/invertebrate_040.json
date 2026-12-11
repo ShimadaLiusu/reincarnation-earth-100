@@ -1,0 +1,18 @@
+{
+  "id": "invertebrate_040",
+  "scientific_name": "Alasmidonta arcula",
+  "candidates": [
+    {
+      "title": "Margaritana arcula Lea, 1838 USNM 86170",
+      "source_url": "https://www.gbif.org/occurrence/1321622484",
+      "download_url": "https://collections.nmnh.si.edu/media/?i=13465104&h=2000",
+      "original_url": "https://collections.nmnh.si.edu/media/?i=13465104&h=2000",
+      "author": "Nancy Lee",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Margaritana arcula I.Lea, 1838; Museum specimen photograph",
+      "categories": "museum specimen",
+      "mime": "image/jpeg"
+    }
+  ]
+}

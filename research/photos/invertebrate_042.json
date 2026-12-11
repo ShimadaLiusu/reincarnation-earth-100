@@ -1,0 +1,34 @@
+{
+  "id": "invertebrate_042",
+  "scientific_name": "Arcidens wheeleri",
+  "candidates": [
+    {
+      "title": "File:Arkansia wheeleri.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arkansia_wheeleri.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Arkansia_wheeleri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Arkansia_wheeleri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "",
+      "description": "Arkansia wheeleri USFWS photo",
+      "categories": "Arcidens wheeleri|PD US FWS",
+      "width": 340,
+      "height": 212,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Usfws-ouachita-rock-pocketbook.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Usfws-ouachita-rock-pocketbook.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Usfws-ouachita-rock-pocketbook.jpg/960px-Usfws-ouachita-rock-pocketbook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Usfws-ouachita-rock-pocketbook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Chris Davidson",
+      "license": "Public domain",
+      "license_url": "",
+      "description": "Close-up of an Ouachita rock pocketbook.",
+      "categories": "Arcidens wheeleri|PD US FWS|PD-USGov missing SDC copyright status",
+      "width": 2592,
+      "height": 1944,
+      "mime": "image/jpeg"
+    }
+  ]
+}

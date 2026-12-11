@@ -1,0 +1,64 @@
+{
+  "id": 93846,
+  "rank": "species",
+  "rank_level": 10,
+  "iconic_taxon_id": 47178,
+  "ancestor_ids": [
+    48460,
+    1,
+    2,
+    355675,
+    47178,
+    1543570,
+    49175,
+    1303579,
+    58655,
+    58658,
+    93846
+  ],
+  "is_active": true,
+  "name": "Ameiurus serracanthus",
+  "parent_id": 58658,
+  "ancestry": "48460/1/2/355675/47178/1543570/49175/1303579/58655/58658",
+  "extinct": false,
+  "provisional": false,
+  "default_photo": {
+    "id": 549667665,
+    "license_code": "cc-by-nc",
+    "attribution": "(c) Kenneth Manole, some rights reserved (CC BY-NC), uploaded by Kenneth Manole",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549667665/square.jpg",
+    "original_dimensions": {
+      "height": 1536,
+      "width": 2048
+    },
+    "flags": [],
+    "attribution_name": "Kenneth Manole",
+    "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549667665/square.jpg",
+    "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549667665/medium.jpg"
+  },
+  "taxon_changes_count": 0,
+  "taxon_schemes_count": 3,
+  "observations_count": 36,
+  "flag_counts": {
+    "resolved": 0,
+    "unresolved": 0
+  },
+  "current_synonymous_taxon_ids": null,
+  "atlas_id": null,
+  "complete_species_count": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Spotted_bullhead",
+  "matched_term": "Ameiurus serracanthus",
+  "iconic_taxon_name": "Actinopterygii",
+  "preferred_common_name": "Spotted Bullhead",
+  "conservation_status": {
+    "id": 572555,
+    "place_id": null,
+    "source_id": null,
+    "user_id": 4372708,
+    "authority": "NatureServe",
+    "status": "g3",
+    "status_name": "vulnerable",
+    "geoprivacy": "open",
+    "iucn": 30
+  }
+}

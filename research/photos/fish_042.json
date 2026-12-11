@@ -1,0 +1,18 @@
+{
+  "id": "fish_042",
+  "scientific_name": "Cottus marginatus",
+  "candidates": [
+    {
+      "title": "101953-p",
+      "source_url": "https://www.gbif.org/occurrence/3426452401",
+      "download_url": "https://api.gbif.org/v1/image/cache/occurrence/3426452401/media/0a0e421957f3ab2d29f7f804ab9d71d2",
+      "original_url": "https://ibss-images.calacademy.org/static/ichthyology/originals/f1/f6/f1f6d6c0-0f9b-44f3-9538-30605618e687.jpg",
+      "author": "California Academy of Sciences, Ichthyology collection (CAS-SU 1953)",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Uranidea marginata Bean, 1881; photograph of CAS-SU 1953; photographed specimen CAS-SU 1953; museum credited, individual photographer not provided",
+      "categories": "museum specimen",
+      "mime": "image/jpeg"
+    }
+  ]
+}

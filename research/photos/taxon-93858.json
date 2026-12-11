@@ -1,0 +1,63 @@
+{
+  "id": 93858,
+  "rank": "species",
+  "rank_level": 10,
+  "iconic_taxon_id": 47115,
+  "ancestor_ids": [
+    48460,
+    1,
+    47115,
+    47114,
+    246139,
+    85525,
+    533748,
+    85575,
+    86403,
+    93858
+  ],
+  "is_active": true,
+  "name": "Amnicola cora",
+  "parent_id": 86403,
+  "ancestry": "48460/1/47115/47114/246139/85525/533748/85575/86403",
+  "extinct": false,
+  "provisional": false,
+  "default_photo": {
+    "id": 713238319,
+    "license_code": null,
+    "attribution": "(c) Dustin Lynch, all rights reserved, uploaded by Dustin Lynch",
+    "url": "https://static.inaturalist.org/photos/713238319/square.jpg",
+    "original_dimensions": {
+      "height": 1340,
+      "width": 1826
+    },
+    "flags": [],
+    "attribution_name": "Dustin Lynch",
+    "square_url": "https://static.inaturalist.org/photos/713238319/square.jpg",
+    "medium_url": "https://static.inaturalist.org/photos/713238319/medium.jpg"
+  },
+  "taxon_changes_count": 0,
+  "taxon_schemes_count": 5,
+  "observations_count": 5,
+  "flag_counts": {
+    "resolved": 0,
+    "unresolved": 0
+  },
+  "current_synonymous_taxon_ids": null,
+  "atlas_id": 17712,
+  "complete_species_count": null,
+  "wikipedia_url": "http://en.wikipedia.org/wiki/Amnicola_cora",
+  "matched_term": "Amnicola cora",
+  "iconic_taxon_name": "Mollusca",
+  "preferred_common_name": "Foushee Cavesnail",
+  "conservation_status": {
+    "id": 25467,
+    "place_id": null,
+    "source_id": 37,
+    "user_id": null,
+    "authority": "IUCN Red List",
+    "status": "vu",
+    "status_name": "vulnerable",
+    "geoprivacy": "obscured",
+    "iucn": 30
+  }
+}

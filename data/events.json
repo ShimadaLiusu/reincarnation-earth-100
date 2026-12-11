@@ -1,0 +1,6750 @@
+[
+  {
+    "id": "demo_001",
+    "title": "风暴来信",
+    "text": "风忽然变了方向。远处的动静提醒你，一场坏天气正在靠近，而身旁还有一个没发现危险的小家伙。",
+    "hazard": "weather",
+    "memory": "气候突变时，提前寻找遮蔽。",
+    "death_text": "这场突如其来的风暴，比你的好运更早抵达。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "先提醒它，再寻找避处",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "趁现在独自躲进安全处",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 6,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.1,
+      "vitality_delta": -10,
+      "outcome": "你迟迟没有躲避，风暴先到了，原来的退路变得难走。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_002",
+    "title": "最后一份食物",
+    "text": "好不容易找到的一点食物，刚好够你撑过今天。另一个疲惫的身影停在不远处，显然也饿了很久。",
+    "hazard": "hunger",
+    "memory": "匮乏时保留一点余粮。",
+    "death_text": "饥饿耗尽了这具身体最后的力气。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "分出一点，一起挨过今天",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "全部吃掉，先照顾好自己",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 8,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -7,
+      "outcome": "食物被别的生命先取走，你只能饿着肚子继续寻找。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_003",
+    "title": "陌生的边界",
+    "text": "你来到一处从未到过的地方。前方安静得让人心动，也安静得让人不安。身后还有生命正跟着你前进。",
+    "hazard": "unknown",
+    "memory": "陌生环境里，先观察再行动。",
+    "death_text": "你踏入了没能辨认的危险地带。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "先探一小段，再提醒后来者",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "停在熟悉的地方休息",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 10,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": -1,
+      "outcome": "你停下观察，跟随者也停了下来，暂时没有踏入陌生地带。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_004",
+    "title": "不速之客",
+    "text": "一个强大的身影正在靠近。你已经发现了一条退路，但还有谁留在原地，对即将发生的事情毫不知情。",
+    "hazard": "predator",
+    "memory": "危险逼近时，给自己留一条退路。",
+    "death_text": "你没能逃过这次突如其来的袭击。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "制造动静，给它争取时间",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "安静离开，别让对方发现",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 12,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.18,
+      "vitality_delta": -12,
+      "outcome": "强大的身影已经逼近，你仓促逃离时耗掉更多力气。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_005",
+    "title": "小小避难所",
+    "text": "这里能挡住外面的混乱，却装不下太多生命。入口处传来犹豫的动静，你的舒适圈突然有了一道选择题。",
+    "hazard": "shelter",
+    "memory": "记住那些可以藏身的小地方。",
+    "death_text": "失去遮蔽后，你没能熬过环境的考验。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "往里挤一挤，给它留个位置",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "守住入口，保住自己的空间",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 6,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.04,
+      "vitality_delta": -5,
+      "outcome": "后来者先挤进了避难处，你只能待在更靠近入口的位置。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_006",
+    "title": "绕远一点",
+    "text": "前方的路被奇怪的障碍截断。绕过去会多耗些力气，但你隐约知道，后面还会有生命走上这条老路。",
+    "hazard": "obstacle",
+    "memory": "熟悉的路，也可能出现新障碍。",
+    "death_text": "你被障碍困住，没能再继续前进。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "留下提醒，再慢慢绕过去",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "找最近的缝隙独自离开",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 8,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -6,
+      "outcome": "你没有选路，天色却继续变暗，绕行需要花更多力气。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_007",
+    "title": "一场误会",
+    "text": "对方把你当成了来抢地盘的陌生客。紧张的气氛几乎凝成了实体。你有机会让一步，也有机会把气势撑起来。",
+    "hazard": "conflict",
+    "memory": "不必要的冲突，退一步也能活。",
+    "death_text": "这场冲突留下的伤害，超过了身体的承受。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "主动让出位置，结束争执",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "摆出架势，守住自己的位置",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 10,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": -1,
+      "outcome": "双方僵持一阵后各自退开，误会没有扩大成争斗。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_008",
+    "title": "累了就停一停",
+    "text": "这一路已经消耗了太多力气。你终于找到一个可以停下的地方，但不远处的同伴还在艰难地跟上来。",
+    "hazard": "fatigue",
+    "memory": "力气用尽之前，给自己留一次休息。",
+    "death_text": "你透支了身体，没有等到下一次休息。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "回去陪它走完最后一段",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "先休息，恢复自己的体力",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 12,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": 3,
+      "outcome": "你停在原地休息，体力恢复了一些，同伴仍在后面慢慢跟来。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_009",
+    "title": "路过的善意",
+    "text": "一个弱小的生命被困在不合适的地方。你的经过给了它一点希望，也让本来简单的一天变得没有那么简单。",
+    "hazard": "obstacle",
+    "memory": "遇到困境时，先确认出口在哪里。",
+    "death_text": "营救中的意外，让你的旅程停在了这里。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "冒一点险，帮它脱离困境",
+        "karma_delta": 12,
+        "survival_risk": 0.26,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "记下位置，继续自己的路",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 6,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": -1,
+      "outcome": "你没有靠近，被困的小生命仍在挣扎，机会从眼前溜走了。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_010",
+    "title": "坏天气之后",
+    "text": "混乱终于过去，原来的藏身处已经变了样。你找到一小块尚且安全的地方，也看见几个无处可去的身影。",
+    "hazard": "weather",
+    "memory": "风雨过后，也别急着放松警惕。",
+    "death_text": "风暴留下的隐患，带走了你的余生。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "把安全的地方分享出去",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "独自休整，等待环境稳定",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 8,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -5,
+      "outcome": "安全位置渐渐被占满，你不得不换个地方安身。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_011",
+    "title": "危险的捷径",
+    "text": "沿着眼前的近路，也许能省下不少时间。但路上隐约有不寻常的痕迹，而另一个生命正准备毫不犹豫地走进去。",
+    "hazard": "unknown",
+    "memory": "太轻易的捷径，值得多看一眼。",
+    "death_text": "你赌错了这条捷径的安全程度。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "上前拦住它，一起绕远路",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "自己绕行，减少停留时间",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 10,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": -2,
+      "outcome": "你停下了脚步，错过捷径，也避开了那段不明的痕迹。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_012",
+    "title": "无声的警报",
+    "text": "周围突然安静下来。你说不清发生了什么，身体却先一步紧绷起来。一个迟钝的邻居还在忙自己的事。",
+    "hazard": "predator",
+    "memory": "异常的安静，也是一种警报。",
+    "death_text": "藏在安静背后的危险先找到了你。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "先发出提醒，再迅速离开",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "立即隐蔽，减少暴露",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 12,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.14,
+      "vitality_delta": -10,
+      "outcome": "等你终于动作时，危险已经靠近，邻居也惊慌地开始逃跑。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_013",
+    "title": "丰盛的一天",
+    "text": "今天的运气好得有点不像真的。食物就在眼前，暂时也没有危险。你第一次有余裕决定，多出来的那一点留给谁。",
+    "hazard": "hunger",
+    "memory": "丰盛的时候，也为明天留一点。",
+    "death_text": "短暂的丰盛之后，你没能渡过下一次匮乏。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "留一些给还没找到食物的生命",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "多吃一点，积攒体力",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 6,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": -2,
+      "outcome": "你没有独占食物，附近生命陆续靠近，但自己也没及时吃饱。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_014",
+    "title": "各退一步",
+    "text": "两边都想得到这一小片空间，谁也不肯先离开。你站在中间，忽然发现最难的事情可能只是第一个退让。",
+    "hazard": "conflict",
+    "memory": "空间拥挤时，离开冲突中心。",
+    "death_text": "你没能从升级的冲突里全身而退。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "先退开，给彼此一点余地",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "留下来，争取自己需要的位置",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 8,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": 0,
+      "outcome": "你保持原地不动，两边争执逐渐散去，空间又空了出来。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_015",
+    "title": "夜色降临",
+    "text": "光一点点淡下去，今天就要结束。你已经找到了安身之处，却发现有个身影仍在外面无措地徘徊。",
+    "hazard": "shelter",
+    "memory": "夜幕降临前，找到可以安身的地方。",
+    "death_text": "没能及时安顿下来，让你失去了生存的机会。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "出去引它找到避处",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "留在原处，安稳度过今晚",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": 6,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 10,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": 2,
+      "outcome": "夜已经深了，外面的身影离开，你留在自己的安身处歇下。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "demo_016",
+    "title": "慢一点也好",
+    "text": "你曾经急着赶路，现在却开始留意身边。前面的小家伙明显跟不上节奏，而你也没有想象中那么精力充沛。",
+    "hazard": "fatigue",
+    "memory": "走得慢一些，也是在保存力气。",
+    "death_text": "最后一段路，耗尽了你剩下的体力。",
+    "stage": "通用",
+    "categories": [],
+    "tags": [],
+    "species_id": null,
+    "content_status": "demo",
+    "choices": [
+      {
+        "id": "kind",
+        "label": "放慢脚步，陪它一起走",
+        "karma_delta": 12,
+        "survival_risk": 0.1,
+        "vitality_delta": -10,
+        "outcome": "你为另一个生命多停留了一会儿。世界很大，这点善意仍然算数。"
+      },
+      {
+        "id": "safe",
+        "label": "按自己的节奏前进",
+        "karma_delta": 0,
+        "survival_risk": 0.025,
+        "vitality_delta": -4,
+        "outcome": "你听从了求生的本能。先把今天过完，也是一件需要认真做的事。"
+      }
+    ],
+    "countdown_seconds": 12,
+    "decision_seconds": 12,
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0,
+      "vitality_delta": 1,
+      "outcome": "你自然慢了下来，后面的小家伙渐渐跟上，路仍在前方。"
+    },
+    "species_name": null,
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values"
+  },
+  {
+    "id": "invertebrate_001_event_01",
+    "species_id": "invertebrate_001",
+    "species_name": "南极磷虾",
+    "title": "冰下合租",
+    "text": "你还是一只幼小磷虾，叠在一起的海冰留出一间避流小屋。另一只幼虾被挤在门外，南极的房租已经涨到要靠游泳支付。",
+    "stage": "幼年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「冰下合租」记住：幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "death_text": "冰下的水流带走了你，幼小身体没能再游回避流处。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/site/assets/files/16975/aam-issue23.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.04,
+        "vitality_delta": -5,
+        "outcome": "两只幼虾挤进冰下空隙，你多游了几下才站稳。",
+        "label": "让出一点背流的位置"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你稳住了身体，门外的幼虾只好寻找下一处空隙。",
+        "label": "占住里面最稳的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -8,
+      "outcome": "你没来得及调整位置，水流把你推离了这间冰下小屋。"
+    }
+  },
+  {
+    "id": "invertebrate_001_event_02",
+    "species_id": "invertebrate_001",
+    "species_name": "南极磷虾",
+    "title": "冰缝搬家",
+    "text": "头顶的冰块开始移动，原本背流的小空间忽然漏了风——准确说是漏了水。你这套冰景房，物业从来不接投诉。",
+    "stage": "幼年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「冰缝搬家」记住：幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "death_text": "搬迁时的急流耗尽体力，新的冰缝成了未抵达的地址。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/site/assets/files/16975/aam-issue23.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你绕着冰缘换了住处，搬家费是几次奋力摆动。",
+        "label": "沿冰缘寻找新的空隙"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -9,
+        "outcome": "你冲出旧冰缝，穿越无遮蔽水域耗掉不少力气。",
+        "label": "冲过开阔水域抄近路"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -7,
+      "outcome": "你留在原地，变化的水流把你卷到更远的冰缘。"
+    }
+  },
+  {
+    "id": "invertebrate_001_event_03",
+    "species_id": "invertebrate_001",
+    "species_name": "南极磷虾",
+    "title": "幼虾停车位",
+    "text": "冰下小伙伴正费力游进避流处，你已经占住入口。这里没有停车线，但堵住通道的后果倒是所有虾都懂。",
+    "stage": "幼年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「幼虾停车位」记住：幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "death_text": "拥挤的冰下入口没能留住你，水流结束了这段幼虾生活。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "幼体可利用叠压海冰形成的冰下空间，获得相对避流的栖息环境。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/site/assets/files/16975/aam-issue23.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.03,
+        "vitality_delta": -4,
+        "outcome": "你换到稍差的位置，后面的幼虾终于游了进来。",
+        "label": "侧身让出入口"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你离开拥挤入口，花了一点体力寻找新住处。",
+        "label": "顺流游去另一块海冰"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你和来虾挤作一团，谁也没占到原来的好位置。"
+    }
+  },
+  {
+    "id": "invertebrate_031_event_01",
+    "species_id": "invertebrate_031",
+    "species_name": "豪勋爵岛竹节虫",
+    "title": "树龙虾夜班",
+    "text": "天黑了，你这只不会飞的树龙虾终于出门吃叶。枝条尽头的嫩叶很诱人，只是中间那段空隙没有提供登机服务。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「树龙虾夜班」记住：豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "death_text": "六条腿没能抓住下一根枝条，夜班在一次失足中结束。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/lord-howe-island-stick-insect"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你绕了点路，六条腿都得到了继续上班的机会。",
+        "label": "沿相连枝条慢慢爬"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -9,
+        "outcome": "你把自己拉成一座桥，枝条却没保证承重。",
+        "label": "伸长身体硬够过去"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -5,
+      "outcome": "你停在裸露枝头，夜风替你消耗了晚饭前的体力。"
+    }
+  },
+  {
+    "id": "invertebrate_031_event_02",
+    "species_id": "invertebrate_031",
+    "species_name": "豪勋爵岛竹节虫",
+    "title": "白天请勿营业",
+    "text": "晨光追上了你的觅食路线，遮蔽处只差一小段。别人以为你是树枝，你很想解释：树枝也有准点下班的权利。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「白天请勿营业」记住：豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "death_text": "白昼里的暴露让危险先找到了你，遮蔽处只差一点距离。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/lord-howe-island-stick-insect"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你结束夜班，把最后一片叶子的遗憾留给明晚。",
+        "label": "钻进阴暗缝隙休息"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.09,
+        "vitality_delta": 6,
+        "outcome": "你吃到了嫩叶，也在明处多待了一阵。",
+        "label": "再吃几口才回去"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -6,
+      "outcome": "太阳继续升高，你仍挂在无遮蔽的枝条上。"
+    }
+  },
+  {
+    "id": "invertebrate_031_event_03",
+    "species_id": "invertebrate_031",
+    "species_name": "豪勋爵岛竹节虫",
+    "title": "夜宵别包场",
+    "text": "夜里的好叶片不多，另一只竹节虫正爬向你脚边的枝梢。你能把这里吃成光杆，也能给迟到的夜班同事留一点。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「夜宵别包场」记住：豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "death_text": "夜间枝头的意外让你没能再吃下一片叶。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "豪勋爵岛竹节虫不会飞，成虫夜间活动取食，白天隐蔽。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/lord-howe-island-stick-insect"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你少吃几口，来客不用对着光杆枝条发呆。",
+        "label": "留下一段嫩叶再走"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你填满肚子，今晚的菜单到这里暂时售罄。",
+        "label": "吃饱后再换枝条"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -3,
+      "outcome": "你犹豫时枝条摇晃，没吃几口就得重新抓稳。"
+    }
+  },
+  {
+    "id": "fish_030_event_01",
+    "species_id": "fish_030",
+    "species_name": "魔鬼洞鳉",
+    "title": "全球只有这一桌",
+    "text": "你游上魔鬼洞的浅水岩台，这里既是食堂也是育儿区。想另找一家分店？很遗憾，这个物种的连锁计划尚未获批。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「全球只有这一桌」记住：魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "death_text": "岩台上的追逐和匮乏耗尽了你，狭小食堂没有留下下一餐。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "source_urls": [
+      "https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 5,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你在岩台边找到了碎小食物，没把别人挤下餐桌。",
+        "label": "绕开拥挤处慢慢啄食"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.05,
+        "vitality_delta": 6,
+        "outcome": "你吃得快些，也卷进了一阵局促的追逐。",
+        "label": "抢占食物最多的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "食物被附近的鱼先吃掉，你只好再找一小块岩面。"
+    }
+  },
+  {
+    "id": "fish_030_event_02",
+    "species_id": "fish_030",
+    "species_name": "魔鬼洞鳉",
+    "title": "岩台早高峰",
+    "text": "浅水岩台上挤满小小身影，前面一条鳉正反复绕圈。你的领地可能还没一片人类脚印大，脾气倒不受面积限制。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「岩台早高峰」记住：魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "death_text": "浅水岩台的冲突中，你没能恢复游动的力气。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "source_urls": [
+      "https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你让出通道，大家终于不用在原地打转。",
+        "label": "退半个身位让路"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -2,
+        "survival_risk": 0.06,
+        "vitality_delta": -5,
+        "outcome": "你守住了一点空间，却为此折腾了好一会儿。",
+        "label": "迎上去争这一小块"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "你停在交汇处，被来回穿行的鱼挤得没能好好进食。"
+    }
+  },
+  {
+    "id": "fish_030_event_03",
+    "species_id": "fish_030",
+    "species_name": "魔鬼洞鳉",
+    "title": "深处不包吃",
+    "text": "浅水岩台旁边是更深的洞水，远处看起来宽敞许多。你差点把面积当成生活质量，直到肚子提醒：餐厅在上面。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「深处不包吃」记住：魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "death_text": "离开觅食岩台后的疲惫让你没能完成返程。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "魔鬼洞鳉仅自然分布于魔鬼洞，在狭小浅水岩台觅食和繁殖。",
+    "source_urls": [
+      "https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你没被大户型诱惑，今天的饭仍在熟悉的浅处。",
+        "label": "留在岩台附近觅食"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": -8,
+        "outcome": "你游了一趟空旷洞水，返程时肚子更饿了。",
+        "label": "去深处看看再回来"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你在岩台边徘徊太久，错过眼前一小片食物。"
+    }
+  },
+  {
+    "id": "fish_026_event_01",
+    "species_id": "fish_026",
+    "species_name": "墨西哥湾鲟",
+    "title": "重甲起跳",
+    "text": "你披着骨板游在河里，忽然很想来一次水面亮相。岸边不会给动作打分，水上却传来一阵发动机声。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「重甲起跳」记住：墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "death_text": "河面上的意外终止了跃水后的旅程，重甲没有保护一切。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "source_urls": [
+      "https://myfwc.com/conservation/you-conserve/wildlife/sturgeon/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你留在水下，避开了船经过的那段水面。",
+        "label": "等声音远去再活动"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.25,
+        "vitality_delta": -10,
+        "outcome": "你完成了重甲腾空，落水处却比想象中忙碌。",
+        "label": "现在跃出水面"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "船先通过了，你仍在水下，错过一场没有奖牌的表演。"
+    }
+  },
+  {
+    "id": "fish_026_event_02",
+    "species_id": "fish_026",
+    "species_name": "墨西哥湾鲟",
+    "title": "海底自助餐",
+    "text": "冬季的觅食地有小虾、蠕虫和贝类。你贴着水底搜索，一边吃一边发现：重甲战士也得认真做饭钱的预算。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「海底自助餐」记住：墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "death_text": "冬季觅食途中体力耗尽，你没能再找到下一口食物。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "source_urls": [
+      "https://myfwc.com/conservation/you-conserve/wildlife/sturgeon/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你在近处找到几口食物，今天不必为赶路透支。",
+        "label": "慢慢搜索近处底泥"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 7,
+        "outcome": "你扩大搜索范围，吃得更多，也游得更累。",
+        "label": "继续寻找更密集的食物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "你在一小块地方磨蹭，食物却没自己排队游来。"
+    }
+  },
+  {
+    "id": "fish_026_event_03",
+    "species_id": "fish_026",
+    "species_name": "墨西哥湾鲟",
+    "title": "错峰过河",
+    "text": "同伴聚集的河段渐渐拥挤，你旁边的鲟正试图穿过去。骨板很体面，但大家都穿重甲时，走廊就显得格外窄。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「错峰过河」记住：墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "death_text": "拥挤河段里的碰撞与疲劳，让你停在了鱼群之外。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "墨西哥湾鲟会跃出水面；在冬季摄食虾、蟹、蠕虫和软体动物。跃水动机不在此断言。",
+    "source_urls": [
+      "https://myfwc.com/conservation/you-conserve/wildlife/sturgeon/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你稍稍下沉，另一条鲟顺利穿过了鱼群。",
+        "label": "让出身旁的通道"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": -4,
+        "outcome": "你挤过鱼群，身体在忙乱中擦碰了几下。",
+        "label": "先挤到自己要去的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你留在拥挤处，直到水流把两边的鱼慢慢分开。"
+    }
+  },
+  {
+    "id": "bird_011_event_01",
+    "species_id": "bird_011",
+    "species_name": "帝企鹅",
+    "title": "脚背托管中心",
+    "text": "这一幕里，你是一位脚背上托着蛋的帝企鹅爸爸。风正在催你移动，手头项目不能落地——你甚至没有能接住它的手。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「脚背托管中心」记住：帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "death_text": "寒冷和失衡耗尽了你，脚背托管的漫长值班结束了。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你把蛋稳在脚背上，缓缓挪进了风小一些的位置。",
+        "label": "小步跟着企鹅群移动"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -8,
+        "outcome": "你急着追上暖团，身体的平衡却跟不上心情。",
+        "label": "大步赶向队伍中间"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -9,
+      "outcome": "你站着没动，队伍慢慢远去，寒风开始收取体温。"
+    }
+  },
+  {
+    "id": "bird_011_event_02",
+    "species_id": "bird_011",
+    "species_name": "帝企鹅",
+    "title": "暖团轮岗",
+    "text": "你站在帝企鹅暖团的暖和位置，外侧同伴迎着冷风。暖气没有总开关，全靠这一群穿礼服的身体缓慢轮换。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「暖团轮岗」记住：帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "death_text": "风口带走最后的体温，你没能再跟上暖团。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.04,
+        "vitality_delta": -5,
+        "outcome": "你让别的企鹅靠近暖处，自己短暂接手了风口。",
+        "label": "随队伍挪向外侧"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你保住一点热量，外侧的同伴还在慢慢移动。",
+        "label": "尽量留在暖和的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "队伍仍然在动，你被挤到一个不太暖和的空隙里。"
+    }
+  },
+  {
+    "id": "bird_011_event_03",
+    "species_id": "bird_011",
+    "species_name": "帝企鹅",
+    "title": "孵蛋时的腿麻",
+    "text": "蛋还稳在脚背上，你却很想换个姿势。帝企鹅爸爸的工位没有椅子，连伸懒腰都得先考虑脚下那位住户。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「孵蛋时的腿麻」记住：帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "death_text": "孵蛋时积累的疲劳终于超过了身体能承受的程度。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "帝企鹅雄鸟把蛋放在脚上保温，冬季抱团抵御寒冷。以下孵蛋情节限定为成年雄鸟叙事。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你小心换了重心，蛋没有离开那片温暖的皮褶。",
+        "label": "慢慢调整重心"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": -6,
+        "outcome": "你图了一时痛快，随后忙着重新稳住脚背。",
+        "label": "抖动身体一次舒展开"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "你僵着身体站了一阵，疲劳没有自己消失。"
+    }
+  },
+  {
+    "id": "bird_012_event_01",
+    "species_id": "bird_012",
+    "species_name": "阿德利企鹅",
+    "title": "石子首付款",
+    "text": "你看中一颗适合筑巢的小石子，旁边另一只阿德利企鹅也低下了头。南极房产不按平方米卖，争的是嘴里这一颗。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「石子首付款」记住：阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "death_text": "石子争执里的意外让你没有回到自己的巢边。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你又跑了一小段，邻居带着石子先回了巢。",
+        "label": "让它拿走再找一颗"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -2,
+        "survival_risk": 0.04,
+        "vitality_delta": -2,
+        "outcome": "你赢得一颗建材，也收获了几声不太客气的叫喊。",
+        "label": "抢先叼走这颗石子"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "对方先叼走了石子，你的装修进度仍是原样。"
+    }
+  },
+  {
+    "id": "bird_012_event_02",
+    "species_id": "bird_012",
+    "species_name": "阿德利企鹅",
+    "title": "巢边维修工",
+    "text": "几颗巢边石子滚到了路上，你的企鹅小窝出现缺口。旁边同伴也在搬材料，今天这片海岸像一个没有安全帽的工地。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「巢边维修工」记住：阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "death_text": "石巢修补途中耗尽的体力，没能撑过随后的寒风。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你补好了边缘，终于能在自己的巢里安稳待着。",
+        "label": "把散落石子重新码好"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -4,
+        "outcome": "你搬回一颗费嘴的材料，施工时间也长了不少。",
+        "label": "去远处寻找更大的石子"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你还在盯着缺口，路过的脚步又碰散了几颗石子。"
+    }
+  },
+  {
+    "id": "bird_012_event_03",
+    "species_id": "bird_012",
+    "species_name": "阿德利企鹅",
+    "title": "隔壁的建材",
+    "text": "邻居的石巢看起来相当扎实，你的巢还差几颗。嘴巴已经准备好，良心提醒你：那不是公共建材仓库。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「隔壁的建材」记住：阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "death_text": "邻巢冲突中的伤害，让这次拿取建材成了最后一次。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "阿德利企鹅在陆地用小石子筑巢；石巢为事件的真实背景，交易和纠纷是拟人化情节。",
+    "source_urls": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 8,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你多走了一段，回来时邻居依旧安静。",
+        "label": "去空地找散落石子"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -6,
+        "survival_risk": 0.08,
+        "vitality_delta": -5,
+        "outcome": "你省了路程，却把自己送进了邻里争执。",
+        "label": "从邻居巢边叼一颗"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "邻居回来了，你只能装作正在欣赏它的装修风格。"
+    }
+  },
+  {
+    "id": "bird_010_event_01",
+    "species_id": "bird_010",
+    "species_name": "大红鹳",
+    "title": "倒着开饭",
+    "text": "你把头倒进浅水里，滤出细小食物。旁边倒影显得很有气质，只有你知道，这个姿势主要是为了认真干饭。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「倒着开饭」记住：红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "death_text": "浅水觅食时失去平衡，你没能再稳稳站起。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/flamingo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你滤掉水，留住晚饭，今天的优雅有了热量来源。",
+        "label": "在熟悉浅水慢慢滤食"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": 7,
+        "outcome": "你追着食物移动，水深让站稳变得费劲。",
+        "label": "跟着食物走向更深处"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "水被搅浑后食物散开，你这次只喝到了忙碌。"
+    }
+  },
+  {
+    "id": "bird_010_event_02",
+    "species_id": "bird_010",
+    "species_name": "大红鹳",
+    "title": "粉色并非充值",
+    "text": "你望着身旁羽色鲜艳的同类，又低头看了一眼食物。所谓粉色会员，大概就是每天按时把合适的饭吃进肚子。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「粉色并非充值」记住：红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "death_text": "觅食被反复耽搁，消耗终于超过了身体的余量。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/flamingo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你补充了营养，羽色的事留给身体慢慢处理。",
+        "label": "继续滤食眼前食物"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -4,
+        "outcome": "你摆出了漂亮姿态，肚子却没收到任何营养。",
+        "label": "放下饭去跟同伴比姿势"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "你盯着倒影发了会儿呆，水里的食物已经漂远。"
+    }
+  },
+  {
+    "id": "bird_010_event_03",
+    "species_id": "bird_010",
+    "species_name": "大红鹳",
+    "title": "泥巴精装修",
+    "text": "你的泥巢边缘还不够结实，附近一块泥正合适。另一只红鹳也在忙着筑巢，看来大家的审美都是土木工程。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「泥巴精装修」记住：红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "death_text": "泥巢施工中的意外让你没能等到下一次休息。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红鹳用喙内结构滤食，食物色素影响羽色，并用泥筑巢；并非靠喝红水染色。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/flamingo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你慢慢补起巢沿，旁边也保留了一点好材料。",
+        "label": "取少量泥留下余地"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你的工程进度领先，邻居得再找一处取泥点。",
+        "label": "把近处好泥都用上"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "你迟迟没动，巢沿松软的那一小块又塌了一点。"
+    }
+  },
+  {
+    "id": "bird_017_event_01",
+    "species_id": "bird_017",
+    "species_name": "游隼",
+    "title": "高空急件",
+    "text": "下方飞过一只鸟，你收拢翅膀准备俯冲。游隼的外卖配送不包售后，尤其当航线末端出现一片看不清的障碍时。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「高空急件」记住：游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "death_text": "低空追逐撞上了无法避开的障碍，俯冲没有第二次修正机会。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Peregrine_Falcon/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你收回俯冲，肚子空着，翅膀仍然完整。",
+        "label": "放弃这次追逐拉高"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.22,
+        "vitality_delta": 8,
+        "outcome": "你冲进复杂的低空，速度开始向转弯能力讨债。",
+        "label": "继续加速追上猎物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你错过最佳切入角度，只能重新爬升找机会。"
+    }
+  },
+  {
+    "id": "bird_017_event_02",
+    "species_id": "bird_017",
+    "species_name": "游隼",
+    "title": "毛坯房交付",
+    "text": "高处一片砂砾地很合适，你只需刮出浅窝。别的鸟忙着叼枝条，你的装修清单短得像漏印了一页。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「毛坯房交付」记住：游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "death_text": "高处窝点的失足，让这间毛坯房没能成为住所。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Peregrine_Falcon/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你刮出一个浅窝，脚下的砂砾终于不再乱滑。",
+        "label": "仔细选好稳固窝点"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.09,
+        "vitality_delta": -4,
+        "outcome": "视野好了不少，迎面的风也毫不客气。",
+        "label": "选更外沿的开阔位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你还在挑位置，风先把脚边的细砂吹散了。"
+    }
+  },
+  {
+    "id": "bird_017_event_03",
+    "species_id": "bird_017",
+    "species_name": "游隼",
+    "title": "绕开那只幼鸟",
+    "text": "你看见一只尚显笨拙的小鸟，另一边也有成鸟飞过。没有猎物会感谢猎手，但今天你可以决定追哪一个方向。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「绕开那只幼鸟」记住：游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "death_text": "空中追猎耗尽了你，最后一次振翅没能把高度拉回来。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "游隼在空中捕鸟，可在悬崖或建筑高处的基底刮出浅窝。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Peregrine_Falcon/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.03,
+        "vitality_delta": -6,
+        "outcome": "你把机会留给幼鸟，自己付出了重新追猎的力气。",
+        "label": "放过幼鸟换个目标"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 7,
+        "outcome": "你按捕食本能行动，短促追逐后终于停下来喘息。",
+        "label": "继续追逐眼前目标"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "两只鸟都飞远了，你只留下一个空空的转弯。"
+    }
+  },
+  {
+    "id": "bird_024_event_01",
+    "species_id": "bird_024",
+    "species_name": "红喉北蜂鸟",
+    "title": "夜间省电模式",
+    "text": "天色暗了，你这台小小的飞行机器没剩多少能量。低代谢的夜间模式已经准备好，肚子却还惦记着最后一朵花。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「夜间省电模式」记住：红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "death_text": "寒夜里能量耗尽，这台小小飞行机器没有等到重新启动。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你降低消耗，把有限的能量留给明天重新启动。",
+        "label": "找稳枝条安静过夜"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -8,
+        "outcome": "你继续振翅，寻花的成本一点也没有打折。",
+        "label": "再飞一圈找花蜜"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -5,
+      "outcome": "你在枝头耽搁，寒夜让这一点犹豫也变得昂贵。"
+    }
+  },
+  {
+    "id": "bird_024_event_02",
+    "species_id": "bird_024",
+    "species_name": "红喉北蜂鸟",
+    "title": "蛛丝小户型",
+    "text": "一缕蛛丝适合加进你的小巢，边上还粘着植物碎屑。你的精装修不需要吊车，但需要一双非常忙碌的翅膀。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「蛛丝小户型」记住：红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "death_text": "蛛丝与枝条间的意外，让你没能带着材料回巢。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你带回轻巧的材料，窝边终于更服帖了一点。",
+        "label": "取松散蛛丝慢慢搭巢"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.1,
+        "vitality_delta": -6,
+        "outcome": "你想节省往返，却为摆脱黏连多折腾了几下。",
+        "label": "伸进复杂丝网里扯一把"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "风把松散蛛丝吹走，你只好重新寻找材料。"
+    }
+  },
+  {
+    "id": "bird_024_event_03",
+    "species_id": "bird_024",
+    "species_name": "红喉北蜂鸟",
+    "title": "花前悬停费",
+    "text": "花蜜就在眼前，另一只小蜂鸟也在靠近。空中悬停不是免费试用，你们越盯着彼此，剩余电量就越诚实。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「花前悬停费」记住：红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "death_text": "花前的争逐消耗过多，你没能飞到下一处补给点。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "红喉北蜂鸟以蛛丝和植物材料筑小巢；蜂鸟可进入低代谢的蛰伏状态节能。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你绕到另一朵花，让出了眼前的一口甜。",
+        "label": "让它先吃换下一朵"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -4,
+        "outcome": "你保住食物，却为短暂的争逐耗掉了不少能量。",
+        "label": "守着花口不让靠近"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你们在花前耗了一阵，谁都没及时补上那口甜。"
+    }
+  },
+  {
+    "id": "bird_020_event_01",
+    "species_id": "bird_020",
+    "species_name": "大斑啄木鸟",
+    "title": "森林装修队",
+    "text": "你在树上敲出一串鼓点，远处立刻有了回应。旁观者以为你在装修，其实这次敲击更接近一条响亮的群消息。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「森林装修队」记住：大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "death_text": "鼓击与争执后的意外，让树林少了一串熟悉的声音。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "source_urls": [
+      "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你留下自己的信号，也听清了远处的回应。",
+        "label": "敲完一段就停下来听"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -5,
+        "outcome": "你把音量竞争进行到底，脖子先提出了休息申请。",
+        "label": "连续敲击压过对方"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "你没继续回应，远处的鼓点逐渐成了这片林子的主角。"
+    }
+  },
+  {
+    "id": "bird_020_event_02",
+    "species_id": "bird_020",
+    "species_name": "大斑啄木鸟",
+    "title": "绕树隐身术",
+    "text": "一个陌生身影靠近树下，你贴着树干挪到背面。大斑啄木鸟的隐身装备很朴素：不是披风，是整棵树。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「绕树隐身术」记住：大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "death_text": "树边的危险赶上了你，背面的遮蔽终究晚了一步。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "source_urls": [
+      "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "树干挡住了视线，你继续抓稳熟悉的树皮。",
+        "label": "绕到背面保持安静"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.07,
+        "vitality_delta": -4,
+        "outcome": "你换了地方，也短暂暴露在开阔空中。",
+        "label": "飞去远处另一棵树"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -6,
+      "outcome": "你迟了一拍才侧身，陌生身影已经注意到你。"
+    }
+  },
+  {
+    "id": "bird_020_event_03",
+    "species_id": "bird_020",
+    "species_name": "大斑啄木鸟",
+    "title": "冬日加餐点",
+    "text": "花园里的一处饲料点挂着脂肪块，一只小鸟也正靠近。这个冬天的临时食堂，没有写只接待穿红裤子的客人。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「冬日加餐点」记住：大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "death_text": "冬日觅食中的意外让你没能再回到熟悉的树干。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大斑啄木鸟会鼓击传递信号，常攀附树干，冬季也会访问花生和脂肪饲料点。",
+    "source_urls": [
+      "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你吃到一些热量，小鸟也终于靠近了食物。",
+        "label": "啄几口后给小鸟让位"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 6,
+        "outcome": "你多吃了几口，来客只能在旁边等待。",
+        "label": "一直占着饲料点"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "你在树上观望太久，其他鸟先把好位置占满了。"
+    }
+  },
+  {
+    "id": "bird_013_event_01",
+    "species_id": "bird_013",
+    "species_name": "鸵鸟",
+    "title": "拒绝埋头谣言",
+    "text": "草丛那头传来可疑动静，你的长腿已经准备好了。至于把头埋进沙里，那是别人写的段子，不是你的逃生说明书。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「拒绝埋头谣言」记住：鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "death_text": "危险追上了迟缓的脚步，长腿没能再争取一次距离。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/ostrich?qt-animals_page_content_tabs=0"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "你用长腿拉开距离，把谣言留在原地吃灰。",
+        "label": "朝开阔方向奔跑"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": -2,
+        "outcome": "你把头颈贴近地面，尽量不让轮廓显眼。",
+        "label": "伏低身体暂时隐蔽"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.16,
+      "vitality_delta": -9,
+      "outcome": "你站着确认太久，可疑动静已经靠得更近。"
+    }
+  },
+  {
+    "id": "bird_013_event_02",
+    "species_id": "bird_013",
+    "species_name": "鸵鸟",
+    "title": "翅膀不是摆设",
+    "text": "你奔跑时突然需要转向，两只翅膀顺势展开。不会飞不代表没有工作，它们今天担任的是平衡部门。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「翅膀不是摆设」记住：鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "death_text": "奔跑中的失衡造成重伤，翅膀没能挽回最后这个弯。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/ostrich?qt-animals_page_content_tabs=0"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你稳稳改变方向，长腿没有和地面发生争论。",
+        "label": "减速后再转弯"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.14,
+        "vitality_delta": -7,
+        "outcome": "你努力借翅膀保持平衡，脚下仍险些打滑。",
+        "label": "高速急转甩开追兵"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -5,
+      "outcome": "你错过转弯位置，多跑了一段才重新找到方向。"
+    }
+  },
+  {
+    "id": "bird_013_event_03",
+    "species_id": "bird_013",
+    "species_name": "鸵鸟",
+    "title": "胃里的磨坊",
+    "text": "地上有适合吞下的小石子，也有一块显然太大的石头。你需要的是帮助研磨的材料，不是一份地质收藏。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「胃里的磨坊」记住：鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "death_text": "觅食途中的意外耗尽了你，胃里的小磨坊停了下来。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸵鸟不把头埋沙逃避危险；可奔跑或伏低隐蔽，翅膀帮助跑动平衡，也吞小石帮助研磨食物。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/ostrich?qt-animals_page_content_tabs=0"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你补充了胃里需要的磨料，没有挑战吞咽极限。",
+        "label": "只挑合适的小石子"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你先吃了些植物，把补充磨料的事留到以后。",
+        "label": "绕过石子先找植物吃"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "你看了半天，最终什么也没捡到，只多走了几步。"
+    }
+  },
+  {
+    "id": "mammal_003_event_01",
+    "species_id": "mammal_003",
+    "species_name": "大熊猫",
+    "title": "第六指绩效",
+    "text": "你用伪拇指握住一根竹子，准备开始今天漫长的饭局。别人看你像在摸鱼，只有竹子知道你手上的工作量。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「第六指绩效」记住：大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "death_text": "竹林里的意外让你没能吃完手上那一根竹子。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/giant-panda"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你剥开竹子，伪拇指完成了没有奖金的一天。",
+        "label": "稳稳握住慢慢剥"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 3,
+        "outcome": "你想提高效率，滑下来的竹子却先打断了节奏。",
+        "label": "抱起更多竹子一起啃"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "竹子从松开的掌间滑走，你得重新把它捡回来。"
+    }
+  },
+  {
+    "id": "mammal_003_event_02",
+    "species_id": "mammal_003",
+    "species_name": "大熊猫",
+    "title": "竹林礼让",
+    "text": "你已经抱住一大把竹子，旁边一只年轻熊猫还在够那根嫩枝。黑白配色很简单，这口饭要不要留却没那么简单。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「竹林礼让」记住：大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "death_text": "竹林间的消耗和意外让你再也没有等到下一顿饭。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/giant-panda"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你换了一根稍老的竹子，年轻熊猫终于够到了那口嫩的。",
+        "label": "放下嫩枝留给它"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 6,
+        "outcome": "你埋头解决午餐，附近只剩清脆的咀嚼声。",
+        "label": "把怀里的竹子吃完"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "嫩枝从怀里掉下，被年轻熊猫顺势够了过去。"
+    }
+  },
+  {
+    "id": "mammal_003_event_03",
+    "species_id": "mammal_003",
+    "species_name": "大熊猫",
+    "title": "熊猫幼儿班",
+    "text": "你还是幼崽，母亲正把你拢在身边。你很想证明自己不是一团会动的黑白棉花，但四肢显然还没通过协调考核。",
+    "stage": "幼年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「熊猫幼儿班」记住：大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "death_text": "幼小身体没能从这次探索中的意外恢复过来。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "大熊猫用腕部的伪拇指抓握竹子，幼崽需要母亲照顾。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/giant-panda"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你练了几下爬动，又在熟悉的气味里歇下来。",
+        "label": "靠着母亲慢慢活动"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": -5,
+        "outcome": "你努力挪出一点距离，很快就累得停下了。",
+        "label": "挣开怀抱自己探索"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 2,
+      "outcome": "你留在母亲身边打了个盹，醒来时世界还在原处。"
+    }
+  },
+  {
+    "id": "mammal_017_event_01",
+    "species_id": "mammal_017",
+    "species_name": "海獭",
+    "title": "随身开罐器",
+    "text": "你仰躺在水面，肚皮上放着带壳的食物。今天的厨房没有灶台，只有一块石头，以及你对敲击角度的朴素信任。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「随身开罐器」记住：海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "death_text": "敲壳进食时的意外让你没能再回到平稳的水面。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "source_urls": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 6,
+        "outcome": "你慢慢敲开硬壳，肚皮餐桌终于上了正菜。",
+        "label": "稳住食物再敲"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.05,
+        "vitality_delta": 4,
+        "outcome": "你想赶快开饭，食物却在水花里变得难以抓稳。",
+        "label": "用力连敲几下"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "一阵浪把食物冲偏，你得重新潜下去找这顿饭。"
+    }
+  },
+  {
+    "id": "mammal_017_event_02",
+    "species_id": "mammal_017",
+    "species_name": "海獭",
+    "title": "毛皮维修时段",
+    "text": "你刚潜完一次水，毛皮需要仔细梳理。没有厚厚脂肪层兜底，这件随身保暖衣的售后服务只能由自己提供。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「毛皮维修时段」记住：海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "death_text": "冷水和疲劳超过身体的承受，你没能修好这件保暖衣。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "source_urls": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你整理好毛皮，休息时也不再那么狼狈。",
+        "label": "停下来认真梳毛"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.05,
+        "vitality_delta": 2,
+        "outcome": "你又找回些吃的，却把毛皮维护推迟了。",
+        "label": "先多潜一次找食物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -7,
+      "outcome": "你漂着发呆，毛皮没整理好，冷水让体力慢慢流失。"
+    }
+  },
+  {
+    "id": "mammal_017_event_03",
+    "species_id": "mammal_017",
+    "species_name": "海獭",
+    "title": "幼獭课堂",
+    "text": "这一幕里，你是带着幼崽觅食的海獭妈妈。小家伙盯着你敲壳，眼神像在问：外卖为什么要先修一遍？",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「幼獭课堂」记住：海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "death_text": "带幼崽觅食时的意外终止了这堂水上课程。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "海獭依靠浓密毛皮保温，会梳理毛皮，也会使用石头等工具处理带壳食物。",
+    "source_urls": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "幼崽看着你的动作，你今天的饭吃得慢了一点。",
+        "label": "留点时间示范敲壳"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你补上了能量，幼崽还得等下次近距离观察。",
+        "label": "先把食物吃完再走"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -5,
+      "outcome": "食物在漂浮间滑落，母子一起看着午餐沉了下去。"
+    }
+  },
+  {
+    "id": "mammal_026_event_01",
+    "species_id": "mammal_026",
+    "species_name": "猎豹",
+    "title": "大猫小嗓门",
+    "text": "你看见熟悉身影，张嘴想打个招呼，发出的却是清亮的唧声。身材是短跑冠军，配音好像来自隔壁鸟类部门。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「大猫小嗓门」记住：猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "death_text": "寻找同伴途中的危险让这声招呼没有了下文。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/cheetah"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 1,
+        "outcome": "熟悉的身影注意到你，你不用再四处寻找。",
+        "label": "轻声呼叫确认位置"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -2,
+        "outcome": "你走近了一段，确认对方之前始终保持警觉。",
+        "label": "先靠近再打招呼"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "对方走远了，你只好继续沿原来的方向寻找。"
+    }
+  },
+  {
+    "id": "mammal_026_event_02",
+    "species_id": "mammal_026",
+    "species_name": "猎豹",
+    "title": "白蚁丘观景台",
+    "text": "一座白蚁丘提供了不错的视野，你从上面观察远处的猎物。高速出发前先看路，这条规矩连草原都没有例外。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「白蚁丘观景台」记住：猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "death_text": "追逐途中的意外让你没能回到那座观景白蚁丘。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/cheetah"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 4,
+        "outcome": "你看清了距离和空隙，没有把体力浪费在第一眼冲动上。",
+        "label": "先观察再选目标"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -8,
+        "outcome": "你一脚油门冲出去，才发现追逐路线并不理想。",
+        "label": "立刻冲向最近的猎物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "猎群缓缓移走，你错过机会，却没有耗掉冲刺的力气。"
+    }
+  },
+  {
+    "id": "mammal_026_event_03",
+    "species_id": "mammal_026",
+    "species_name": "猎豹",
+    "title": "冲刺不是续航",
+    "text": "一轮追逐刚结束，你停下来喘息，远处又有猎物晃过。身体的意思很明确：宣传页上的速度，不代表能一直开满。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「冲刺不是续航」记住：猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "death_text": "连续冲刺后的疲惫压垮身体，你没能再次起跑。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "猎豹会用类似唧唧的声音交流，并从较高位置观察猎物；短距离快速追逐是其捕猎特点。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/cheetah"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你缓过气来，把下一次追逐留给恢复后的双腿。",
+        "label": "休息后再决定"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -10,
+        "outcome": "你拖着疲惫身体起跑，草原并没有给第二次免费充电。",
+        "label": "再追一次碰碰运气"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 2,
+      "outcome": "猎物自己走远，你多喘了一会儿，反倒恢复了一点。"
+    }
+  },
+  {
+    "id": "mammal_024_event_01",
+    "species_id": "mammal_024",
+    "species_name": "婆罗洲猩猩",
+    "title": "树冠今晚一套房",
+    "text": "傍晚到了，你开始折叠枝叶搭睡巢。每天都认真铺床的婆罗洲猩猩，此刻不太理解人类为什么把不叠被子叫自由。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「树冠今晚一套房」记住：婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "death_text": "树冠睡巢下的枝条失稳，你没能重新抓住支点。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "source_urls": [
+      "https://seaworld.org/animals/all-about/orangutan/behavior/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你垫好叶片，今晚的床没有发出令人担心的声音。",
+        "label": "先确认枝条稳固"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -5,
+        "outcome": "铺床速度快了不少，脚下的晃动也更明显。",
+        "label": "直接使用近处细枝"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "天色更暗了，你还没铺好床，只能继续费力调整。"
+    }
+  },
+  {
+    "id": "mammal_024_event_02",
+    "species_id": "mammal_024",
+    "species_name": "婆罗洲猩猩",
+    "title": "叶子雨伞",
+    "text": "雨落进树冠，你头顶正好有一片大叶。高科技雨具不用开关，只需要手臂够长，以及对滴水方向保持基本尊重。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「叶子雨伞」记住：婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "death_text": "雨中的枝条让你失足，遮雨的大叶没能接住身体。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "source_urls": [
+      "https://seaworld.org/animals/all-about/orangutan/behavior/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你挡住一部分雨水，至少脸上不再连续挨滴。",
+        "label": "举起枝叶遮雨"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "你找到另一处遮蔽，也在路上淋湿了不少。",
+        "label": "冒雨去找更厚的树冠"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "雨先下大了，你的肩背比作决定的速度更早湿透。"
+    }
+  },
+  {
+    "id": "mammal_024_event_03",
+    "species_id": "mammal_024",
+    "species_name": "婆罗洲猩猩",
+    "title": "给幼崽留个稳位",
+    "text": "你带着幼崽移动到粗枝上，小家伙还在努力抓牢。树冠通勤没有扶手，母亲的耐心暂时兼任了安全设施。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「给幼崽留个稳位」记住：婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "death_text": "树冠转移时失去支撑，这条通勤路线没有兜底的地面。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "婆罗洲猩猩会用枝叶遮阳挡雨；猩猩在树上用枝叶筑休息巢。",
+    "source_urls": [
+      "https://seaworld.org/animals/all-about/orangutan/behavior/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你等它调整好姿势，再把自己的重量慢慢移过去。",
+        "label": "停下让幼崽抓稳"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.09,
+        "vitality_delta": -6,
+        "outcome": "你赶了几步路，却不得不回头处理幼崽的不安。",
+        "label": "直接伸向下一根枝条"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -4,
+      "outcome": "你停在半途，两边枝叶晃动，维持姿势也在耗费体力。"
+    }
+  },
+  {
+    "id": "mammal_011_event_01",
+    "species_id": "mammal_011",
+    "species_name": "亚洲象",
+    "title": "泥膜不包美白",
+    "text": "泥坑就在眼前，你用鼻子卷起泥浆。亚洲象的护肤柜没有小瓶子，一整坑的防晒套餐，唯一缺点是拍照不太干净。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「泥膜不包美白」记住：亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "death_text": "炎热与意外耗尽了体力，你没能走到下一处阴凉。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/asian-elephant"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你完成泥浴，皮肤得到一层朴素的保护。",
+        "label": "给自己裹上泥浆"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你暂时避开烈日，泥坑的预约留到稍后。",
+        "label": "先去阴凉处休息"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你站在太阳下想了很久，热和小虫都没有等你。"
+    }
+  },
+  {
+    "id": "mammal_011_event_02",
+    "species_id": "mammal_011",
+    "species_name": "亚洲象",
+    "title": "鼻子新手教程",
+    "text": "你还是幼象，试着用长鼻碰到想拿的东西。鼻子很长不等于已经学会操作，第一次上手像多了一条不听话的胳膊。",
+    "stage": "幼年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「鼻子新手教程」记住：亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "death_text": "幼象探索中的意外，让长鼻子的练习停在了这里。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/asian-elephant"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你终于碰准了东西，这条长鼻子开始像自己的了。",
+        "label": "靠近目标慢慢练习"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "目标滚远了，你和新装备的磨合还得继续。",
+        "label": "甩动鼻子直接去够"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "你盯着目标发呆，鼻子自己轻轻晃了半天。"
+    }
+  },
+  {
+    "id": "mammal_011_event_03",
+    "species_id": "mammal_011",
+    "species_name": "亚洲象",
+    "title": "泥坑让一让",
+    "text": "泥坑边一头小象想下来，通路却被你的身体占住。你并非故意挡路，只是成年亚洲象确实很难假装自己体积不大。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「泥坑让一让」记住：亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "death_text": "泥坑边失足后的挣扎耗尽体力，你没能再次站稳。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "亚洲象用泥、沙土保护皮肤免受日晒和昆虫困扰；鼻子用于取物、饮水等活动。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/asian-elephant"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "小象顺着缓坡下去，你换到另一边继续泥浴。",
+        "label": "挪开身体让出斜坡"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你完成了泥浴，小象在边上又等了一阵。",
+        "label": "先洗完自己的再走"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "你没调整位置，小象绕远路去了另一侧。"
+    }
+  },
+  {
+    "id": "mammal_015_event_01",
+    "species_id": "mammal_015",
+    "species_name": "家猫",
+    "title": "包装比礼物好",
+    "text": "人类拆开新猫窝，顺手把纸箱放在旁边。你检查了一眼价格标签不知道有什么用，倒是那个洞口很符合住房需求。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「包装比礼物好」记住：纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "death_text": "安身处附近的意外结束了你这一次短暂休息。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "source_urls": [
+      "https://www.cats.org.uk/cats-blog/why-do-cats-love-boxes"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.0,
+        "vitality_delta": 4,
+        "outcome": "你把身体安顿好，昂贵猫窝在旁边继续等待客户。",
+        "label": "钻进合适的大纸箱"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.0,
+        "vitality_delta": 4,
+        "outcome": "你躺下试了试，今天也可以接受人类的装修意见。",
+        "label": "去柔软猫窝里试躺"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "另一只猫先占了纸箱，你的看房时间明显超标。"
+    }
+  },
+  {
+    "id": "mammal_015_event_02",
+    "species_id": "mammal_015",
+    "species_name": "家猫",
+    "title": "箱口争夺战",
+    "text": "你已经窝在纸箱里，另一只猫探头过来。房产证当然没有，但你的尾巴正在努力演示什么叫实际占有。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「箱口争夺战」记住：纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "death_text": "箱口争执造成的伤害，让你没能继续守着这处藏身地。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "source_urls": [
+      "https://www.cats.org.uk/cats-blog/why-do-cats-love-boxes"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": 1,
+        "outcome": "你换到旁边休息，对方终于把紧绷的身体藏进箱里。",
+        "label": "出来让它也躲一会儿"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -4,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "纸箱暂时归你，门口却留下了紧张的气氛。",
+        "label": "用爪子拍开来客"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -2,
+      "outcome": "你们隔着箱口僵持，谁都没能安稳睡成一觉。"
+    }
+  },
+  {
+    "id": "mammal_015_event_03",
+    "species_id": "mammal_015",
+    "species_name": "家猫",
+    "title": "纸箱结构鉴定",
+    "text": "这个箱子看着很香，底部却被水浸软了一角。你可以相信猫的柔韧性，但最好别顺便相信所有纸板的工程质量。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「纸箱结构鉴定」记住：纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "death_text": "纸箱塌陷中的意外伤害，超过了身体剩余的承受力。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "纸箱能提供隐蔽和安全感；下列箱子争夺为家猫生活背景下的虚构情节，不把纸箱当成必然偏好。",
+    "source_urls": [
+      "https://www.cats.org.uk/cats-blog/why-do-cats-love-boxes"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.0,
+        "vitality_delta": 3,
+        "outcome": "你找到稳定的角落，躺下时没有听见奇怪的撕裂声。",
+        "label": "换到干燥牢固的箱子"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "纸板塌了一点，你赶紧把身体从尴尬里拔出来。",
+        "label": "挤进湿软的角落"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 0,
+      "outcome": "人类把湿箱子收走了，你少了一个需要纠结的选项。"
+    }
+  },
+  {
+    "id": "mammal_001_event_01",
+    "species_id": "mammal_001",
+    "species_name": "虎",
+    "title": "大猫游泳馆",
+    "text": "池水在树影下显得凉快，你走近水边。谁说猫都讨厌下水？你这只虎准备给那句话加一个相当湿的例外。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「大猫游泳馆」记住：虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "death_text": "水边的意外耗尽了体力，善游泳也没能保证这次返程。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/tiger"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你在水里放松下来，条纹没有因为泡水而掉色。",
+        "label": "进入平缓浅水降温"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.07,
+        "vitality_delta": -5,
+        "outcome": "你展示了游泳本领，也为更远的返程花了力气。",
+        "label": "游向更远处的深水"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你在岸边站了太久，凉快的念头没有替身体降温。"
+    }
+  },
+  {
+    "id": "mammal_001_event_02",
+    "species_id": "mammal_001",
+    "species_name": "虎",
+    "title": "条纹隐身衣",
+    "text": "猎物停在林边，你伏在斑驳的草影里。条纹让轮廓没那么显眼，但这件隐身衣并不包含踩断枯枝后的消音服务。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「条纹隐身衣」记住：虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "death_text": "追猎时的意外让条纹隐身衣停在了林间。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/tiger"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": 6,
+        "outcome": "你把动作放慢，给这次捕猎保留了机会。",
+        "label": "耐心借遮蔽靠近"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -7,
+        "outcome": "你冲出遮蔽，猎物先看见了那件奔跑的条纹外套。",
+        "label": "立刻冲出去追赶"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "猎物自己走远，你伏了半天，只收获一点腿麻。"
+    }
+  },
+  {
+    "id": "mammal_001_event_03",
+    "species_id": "mammal_001",
+    "species_name": "虎",
+    "title": "剩饭打包术",
+    "text": "一顿猎物还没吃完，你可以用草土遮住剩余部分。冰箱暂时没发明到虎的领地，打包就得靠前爪认真处理。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「剩饭打包术」记住：虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "death_text": "进食地点附近的意外，让你没能回来取走下一餐。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "虎善游泳，条纹帮助隐蔽接近猎物，也会遮盖剩余猎物后返回取食。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/tiger"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你留下一个隐蔽些的储餐点，明天还可以回来看看。",
+        "label": "遮好剩余食物再离开"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 12,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "你放弃部分余粮，附近其他生命多了一次吃饱的机会。",
+        "label": "留给附近的食腐者"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -3,
+      "outcome": "你停留太久，附近已经有食腐者注意到这顿剩饭。"
+    }
+  },
+  {
+    "id": "mammal_010_event_01",
+    "species_id": "mammal_010",
+    "species_name": "北极熊",
+    "title": "呼吸孔叫号",
+    "text": "你守在海豹呼吸孔旁，冰面安静得像还没开门的食堂。海豹却有不止一个出口，叫号系统显然没有跟你联网。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「呼吸孔叫号」记住：北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "death_text": "长久等待后的匮乏耗尽了储备，冰洞没有等来你的下一餐。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "source_urls": [
+      "https://polarbearsinternational.org/polar-bears/polar-bear-facts/diet-prey/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 4,
+        "outcome": "你保持安静，给猎物可能出现的时刻留着准备。",
+        "label": "耐心等一小段时间"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": -4,
+        "outcome": "你换了位置，也为这次换号走了一段冰面。",
+        "label": "去找另一个呼吸孔"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -5,
+      "outcome": "海豹没有从这里出现，等待只消耗了你的储备。"
+    }
+  },
+  {
+    "id": "mammal_010_event_02",
+    "species_id": "mammal_010",
+    "species_name": "北极熊",
+    "title": "白色也会露馅",
+    "text": "冰洞边有细小动静，你正想靠近。白色外套确实合适，但踩得太响时，任何伪装都很难替你保密。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「白色也会露馅」记住：北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "death_text": "冰洞边的意外让你没能再站回稳固冰面。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "source_urls": [
+      "https://polarbearsinternational.org/polar-bears/polar-bear-facts/diet-prey/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 5,
+        "outcome": "你尽量不惊动水下，静静守住这次机会。",
+        "label": "放慢动作靠近孔边"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.1,
+        "vitality_delta": -6,
+        "outcome": "你抢了速度，水下的身影也更快消失了。",
+        "label": "迅速扑向洞口"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "洞边动静停了，你还没决定，机会已经潜进水里。"
+    }
+  },
+  {
+    "id": "mammal_010_event_03",
+    "species_id": "mammal_010",
+    "species_name": "北极熊",
+    "title": "留给后来者",
+    "text": "你吃过一顿海豹，附近还剩一些肉。身体更看重高能量的部分，留下的残余却可能成为其他北极动物的一餐。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「留给后来者」记住：北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "death_text": "进食地的消耗与意外，让你没能继续下一段冰原旅程。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "北极熊会守候海豹呼吸孔，海豹可使用多个孔；海豹脂肪是重要食物。",
+    "source_urls": [
+      "https://polarbearsinternational.org/polar-bears/polar-bear-facts/diet-prey/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你离开进食地点，后来者有机会接上这顿饭。",
+        "label": "留些残余再离开"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你守住了储备，也花了更多时间留在原地。",
+        "label": "继续守着剩余食物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 1,
+      "outcome": "你打了个盹，远处的小访客仍在等你离开。"
+    }
+  },
+  {
+    "id": "mammal_018_event_01",
+    "species_id": "mammal_018",
+    "species_name": "蓝鲸",
+    "title": "一口海鲜批发",
+    "text": "面前是一团密集磷虾，你准备张口进餐。个头大不代表菜单豪华，你的海鲜批发业务长期专注同一种小规格产品。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「一口海鲜批发」记住：蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "death_text": "追逐虾群时耗尽体力，你没能完成下一次上浮。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/blue-whale?page=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 7,
+        "outcome": "你滤出海水，留下磷虾，这一口终于值得那次加速。",
+        "label": "对准虾群再进食"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": 4,
+        "outcome": "你游了更远的路，吃饭前先付出额外体力。",
+        "label": "追向更远处另一团虾"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -5,
+      "outcome": "虾群逐渐散开，你面对的只剩一份稀释过的菜单。"
+    }
+  },
+  {
+    "id": "mammal_018_event_02",
+    "species_id": "mammal_018",
+    "species_name": "蓝鲸",
+    "title": "海面有大船",
+    "text": "你将要换气，海面却传来持续的船声。作为蓝鲸，你通常已经足够大；面对人类船只，这个优势并不负责刹车。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「海面有大船」记住：蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "death_text": "繁忙海面上的危险，让这次换气成了旅程的终点。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/blue-whale?page=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "你绕开繁忙水面，到更安静的地方换气。",
+        "label": "调整路线避开船迹"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.3,
+        "vitality_delta": -10,
+        "outcome": "你继续上浮，船舶经过的风险没有因体型而消失。",
+        "label": "沿原路线直接上浮"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -8,
+      "outcome": "你迟疑着维持深度，错过方便的换气窗口，开始更疲惫。"
+    }
+  },
+  {
+    "id": "mammal_018_event_03",
+    "species_id": "mammal_018",
+    "species_name": "蓝鲸",
+    "title": "水下绳索",
+    "text": "觅食路线上出现几条不自然的绳索，你庞大的身体正在靠近。海里没有路障灯，这些细线却可能比礁石更难摆脱。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「水下绳索」记住：蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "death_text": "绳索缠绕阻碍了游动，你没能从细线之间挣脱。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝鲸主要摄食磷虾，使用鲸须滤食；船舶撞击和渔具缠绕是其威胁。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/blue-whale?page=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你改变方向，避开了可能缠住身体的细线。",
+        "label": "提前绕开绳索区域"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.28,
+        "vitality_delta": -12,
+        "outcome": "你挤过危险区域，水流里的细线让动作变得吃力。",
+        "label": "从绳索间继续穿过"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.16,
+      "vitality_delta": -9,
+      "outcome": "你靠得太近才反应过来，仓促转身耗掉了不少体力。"
+    }
+  },
+  {
+    "id": "invertebrate_035_event_01",
+    "species_id": "invertebrate_035",
+    "species_name": "珊瑚粉沙丘虎甲",
+    "title": "粉色沙丘下班铃",
+    "text": "你在暖和的沙面上活动了一天，光线开始变暗。粉色景区没有夜间保安，作为成虫虎甲，你得亲自检查地下宿舍。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「粉色沙丘下班铃」记住：珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "death_text": "夜间沙面的消耗让你没能再回到洞穴。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "source_urls": [
+      "https://scholarsarchive.byu.edu/wnan/vol61/iss4/1/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你退进熟悉的洞穴，把夜间沙面的变化留在外头。",
+        "label": "回洞里休息"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "你多走了一段，回来时钻洞也比先前费劲。",
+        "label": "继续在沙面转一圈"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.04,
+      "vitality_delta": -6,
+      "outcome": "夜色先落下来，你还在沙面上寻找原来的入口。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "invertebrate_035_event_02",
+    "species_id": "invertebrate_035",
+    "species_name": "珊瑚粉沙丘虎甲",
+    "title": "沙丘不是停车场",
+    "text": "沙面出现一条深深车辙，你这只虎甲站在边缘。对于人类那可能只是一道轮印，对六条腿来说却像临时开挖的峡谷。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「沙丘不是停车场」记住：珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "death_text": "车辙松沙中的挣扎耗尽了你的体力。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "source_urls": [
+      "https://scholarsarchive.byu.edu/wnan/vol61/iss4/1/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "你绕到较浅处，虽然远一点，六条腿都顺利过去了。",
+        "label": "沿边缘找缓坡绕过"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.15,
+        "vitality_delta": -8,
+        "outcome": "你跌进松沙里，爬出这道轮印花了不少力气。",
+        "label": "直接爬下陡边抄近路"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.04,
+      "vitality_delta": -4,
+      "outcome": "一阵风吹落边缘沙粒，你不得不仓促退后。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "invertebrate_035_event_03",
+    "species_id": "invertebrate_035",
+    "species_name": "珊瑚粉沙丘虎甲",
+    "title": "晴天营业暂停",
+    "text": "天气忽然变坏，原先暖和的沙面变得不舒服。你盯着自己的洞口，第一次觉得地下小房间比粉色全景窗更值得拥有。",
+    "stage": "成年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「晴天营业暂停」记住：珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "death_text": "恶劣天气带走了最后的体力，洞口停在不远处。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "珊瑚粉沙丘虎甲局限于犹他州特定沙丘；成虫暖晴天气活动，夜间及不利天气可使用掘出的洞穴。旧论文采用亚种名。",
+    "source_urls": [
+      "https://scholarsarchive.byu.edu/wnan/vol61/iss4/1/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "洞穴挡住了外面的变化，你等到身体重新缓过来。",
+        "label": "趁早钻洞避一避"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.07,
+        "vitality_delta": -6,
+        "outcome": "你留在沙面上，天气却没有按你的期待调整。",
+        "label": "等一等看看是否转晴"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -7,
+      "outcome": "你迟迟没回洞，越来越差的天气让活动更费力。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "invertebrate_059_event_01",
+    "species_id": "invertebrate_059",
+    "species_name": "塔斯马尼亚胎生海星",
+    "title": "海星不走漂流线",
+    "text": "你是一只刚来到石边的幼海星，出生便有了小海星的模样。别人家的幼体乘水流旅行，你的探索计划得从脚下开始。",
+    "stage": "幼年",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「海星不走漂流线」记住：塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "death_text": "离开湿润遮蔽后的消耗，让这段幼小旅程停了下来。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "source_urls": [
+      "https://nre.tas.gov.au/Documents/Tasmanian-Live-bearing-Seastar-Listing-Statement.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你挪进近处的湿润角落，第一趟旅行只有很短一段。",
+        "label": "沿湿润石面慢慢移动"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.09,
+        "vitality_delta": -5,
+        "outcome": "你努力移动，暴露的表面却不像原处那么舒服。",
+        "label": "走向更远的裸露石面"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.07,
+      "vitality_delta": -6,
+      "outcome": "水慢慢退去，你才发现自己仍停在不够遮蔽的位置。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "invertebrate_059_event_02",
+    "species_id": "invertebrate_059",
+    "species_name": "塔斯马尼亚胎生海星",
+    "title": "一块石头的世界",
+    "text": "潮水渐退，身边石块下面还有湿润空隙。你的世界地图画得很小，但每一处阴湿角落都值得认真标上星号。",
+    "stage": "通用",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「一块石头的世界」记住：塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "death_text": "退潮后的暴露耗尽了身体能承受的余量。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "source_urls": [
+      "https://nre.tas.gov.au/Documents/Tasmanian-Live-bearing-Seastar-Listing-Statement.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你靠近遮蔽，石块替你挡住了部分暴露。",
+        "label": "移向石下湿润处"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": -4,
+        "outcome": "你守着外侧，等待期间身体承受了更多变化。",
+        "label": "留在外侧等下一阵水"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.12,
+      "vitality_delta": -7,
+      "outcome": "水比你预想退得更远，原来的湿润表面逐渐干了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "invertebrate_059_event_03",
+    "species_id": "invertebrate_059",
+    "species_name": "塔斯马尼亚胎生海星",
+    "title": "屋顶被翻走",
+    "text": "头顶的石头忽然被翻开，明亮的光照进原先的藏身处。你没有巨型吸盘，也不会瞬间瞬移，搬家只能一点一点来。",
+    "stage": "通用",
+    "categories": [
+      "invertebrate"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「屋顶被翻走」记住：塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "death_text": "被翻开的石块没有再盖回来，你没能及时找到遮蔽。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "塔斯马尼亚胎生海星体型很小，生活在潮间带石块附近，体内育幼后产出幼海星，缺少远距离漂浮幼生扩散阶段。",
+    "source_urls": [
+      "https://nre.tas.gov.au/Documents/Tasmanian-Live-bearing-Seastar-Listing-Statement.pdf"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你挪进另一处阴湿缝隙，搬家的速度很慢却没有停。",
+        "label": "向邻近遮蔽慢慢挪"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.14,
+        "vitality_delta": -8,
+        "outcome": "你走了更暴露的一段路，才摸到新的遮蔽边缘。",
+        "label": "越过开阔面直奔远处"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.1,
+      "vitality_delta": -6,
+      "outcome": "你留在原来的位置，失去屋顶后很快感到环境改变。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_027_event_01",
+    "species_id": "fish_027",
+    "species_name": "绿鲟",
+    "title": "胡须不是装饰",
+    "text": "你贴近水底，吻部触须先接触到底面的变化。别的鱼远看以为这是资历，你知道这套装备主要负责找饭。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「胡须不是装饰」记住：绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "death_text": "底层觅食的匮乏与疲劳让你没能找到下一口食物。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/green-sturgeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你在底面找到小食物，触须完成了一次安静的定位。",
+        "label": "沿底面仔细搜索"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 3,
+        "outcome": "你扩大搜索区域，游动的消耗也跟着增加。",
+        "label": "快速扫过更大范围"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你停着没有搜索，身边小食物的动静渐渐远去。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_027_event_02",
+    "species_id": "fish_027",
+    "species_name": "绿鲟",
+    "title": "重甲不是通行证",
+    "text": "洄游路上的水流变急，你身上的骨板依旧整齐。看起来像古代战士，不代表每一段急流都会主动给你让路。",
+    "stage": "成年",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「重甲不是通行证」记住：绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "death_text": "洄游途中逆流过度消耗，你没能再向前游动。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/green-sturgeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你多绕了一点，给长途旅程留住了体力。",
+        "label": "沿缓一些的水路前进"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -10,
+        "outcome": "你一阵猛游，前进的距离却没有想象中多。",
+        "label": "顶着最急的水流冲"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -6,
+      "outcome": "你在急流边耗了一阵，最终被推回较下游的位置。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_027_event_03",
+    "species_id": "fish_027",
+    "species_name": "绿鲟",
+    "title": "底层食堂借个位",
+    "text": "一片觅食水底上已经有另一条绿鲟，你的宽大身体正挤进它旁边。重甲之间保持一点距离，通常比碰一下再道歉省力。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「底层食堂借个位」记住：绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "death_text": "拥挤觅食区的冲突与消耗让你停在水底。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿鲟是洄游性鱼类，在淡水产卵；具触须和骨板，以底栖动物等为食。",
+    "source_urls": [
+      "https://www.fisheries.noaa.gov/species/green-sturgeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你移开一点，双方都能继续搜索底面。",
+        "label": "留出间隔再找食物"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -2,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "你挤出了位置，也为这点优势付出几次擦碰。",
+        "label": "挤进食物较多的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -3,
+      "outcome": "你们短暂拥在一起，谁都没吃到原本看中的那一口。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_033_event_01",
+    "species_id": "fish_033",
+    "species_name": "硼砂湖鲦",
+    "title": "温泉不是无限续杯",
+    "text": "你生活在地热泉补给的硼砂湖，前面一股水比身旁更热。名字里没有熟字，你也没打算拿身体测试温泉最高档。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「温泉不是无限续杯」记住：硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "death_text": "过热水流超过了身体的耐受，这次温泉旅程没能继续。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "source_urls": [
+      "https://odfwnfi.forestry.oregonstate.edu/borax-lake-chub"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你避开热流，游回更熟悉的温度里。",
+        "label": "回到原来舒适的水层"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -8,
+        "outcome": "你靠近了一小段，很快就得用力游离那股不适。",
+        "label": "贴近热流再看看"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.1,
+      "vitality_delta": -6,
+      "outcome": "热流渐渐靠近，你反应慢了一拍才开始转身。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_033_event_02",
+    "species_id": "fish_033",
+    "species_name": "硼砂湖鲦",
+    "title": "全湖本地户口",
+    "text": "你游到熟悉的湖边，眼前并没有通往广阔河网的出口。别人说世界很大，你的物种却得把这一小湖认真过成全部。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「全湖本地户口」记住：硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "death_text": "浅边水域的变化让你没能及时回到较深处。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "source_urls": [
+      "https://odfwnfi.forestry.oregonstate.edu/borax-lake-chub"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你回到常活动的地方，没有在陌生浅边停留。",
+        "label": "沿熟悉的湖水返回"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.1,
+        "vitality_delta": -6,
+        "outcome": "你在浅水间寻找通路，回头时已经多耗了不少力气。",
+        "label": "继续探查更浅的边缘"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.08,
+      "vitality_delta": -5,
+      "outcome": "你徘徊时水面轻轻退去，尾鳍能活动的空间更小了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "fish_033_event_03",
+    "species_id": "fish_033",
+    "species_name": "硼砂湖鲦",
+    "title": "湖边降水位",
+    "text": "原先能轻松游过的浅处变窄了，一条同类还停在后面。你没有办法替湖泊添水，但可以少占一点眼前的通道。",
+    "stage": "通用",
+    "categories": [
+      "fish"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「湖边降水位」记住：硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "death_text": "退缩的浅水困住了你，硼砂湖的这一角没有留下退路。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "硼砂湖鲦只见于俄勒冈硼砂湖，湖水来自地热泉，矿物含量及水温环境特殊；能耐受不等于任何温度都安全。",
+    "source_urls": [
+      "https://odfwnfi.forestry.oregonstate.edu/borax-lake-chub"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.03,
+        "vitality_delta": -3,
+        "outcome": "你们先后游回宽一些的水域，窄路没再堵住。",
+        "label": "先侧身让同类通过"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -1,
+        "outcome": "你很快回到开阔一点的位置，同类还在后面调整方向。",
+        "label": "抢先穿过浅处"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.12,
+      "vitality_delta": -7,
+      "outcome": "你迟疑时通道更浅，离开变得比刚才费劲。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_002_event_01",
+    "species_id": "bird_002",
+    "species_name": "原鸽",
+    "title": "鸽爸也有奶",
+    "text": "这幕里你是刚当爸爸的原鸽，幼鸟正张嘴等饭。育儿分工没有把喂鸽乳排除在外，你的嗉囊今天正式加入后勤部门。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「鸽爸也有奶」记住：原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "death_text": "育幼与觅食的消耗压过储备，你没能再回到巢边。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "source_urls": [
+      "https://portal.ct.gov/deep/wildlife/fact-sheets/rock-pigeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.01,
+        "vitality_delta": -5,
+        "outcome": "幼鸟安静下来，你带着更空的肚子准备出门。",
+        "label": "先喂幼鸟再去补充食物"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你先补充能量，这次照料由伴侣多承担一阵。",
+        "label": "先让伴侣照料自己觅食"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "幼鸟等得更急，你拖到最后才开始忙碌。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_002_event_02",
+    "species_id": "bird_002",
+    "species_name": "原鸽",
+    "title": "阳台不是悬崖",
+    "text": "城市一面墙上的横沿看起来适合停脚，旁边却多了几根尖突。你的祖先认识岩壁，但这套人类装修得重新看一遍。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「阳台不是悬崖」记住：原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "death_text": "尖突横沿附近的意外，让你没能再稳稳落脚。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "source_urls": [
+      "https://portal.ct.gov/deep/wildlife/fact-sheets/rock-pigeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你在另一处落稳，省下了和金属较劲的力气。",
+        "label": "换到没有尖突的横沿"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.14,
+        "vitality_delta": -7,
+        "outcome": "你挤进狭窄缝隙，展开翅膀时却格外别扭。",
+        "label": "从尖突间硬挤进去"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "你盘旋着没有落下，空中看房也慢慢消耗体力。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_002_event_03",
+    "species_id": "bird_002",
+    "species_name": "原鸽",
+    "title": "屋檐幼鸟等号",
+    "text": "你还是巢里的幼鸽，亲鸟刚带着嗉囊中的食物回来，旁边同胞也张大了嘴。两张嘴同时提交订单，喂食只好依次处理。",
+    "stage": "幼年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「屋檐幼鸟等号」记住：原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "death_text": "巢边争食中的意外，让幼小的翅膀来不及派上用场。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "原鸽的双亲均能用嗉囊产生的鸽乳喂幼鸟；也常利用建筑等水平表面栖息。城市情节不等于所有野生种群的生活。",
+    "source_urls": [
+      "https://portal.ct.gov/deep/wildlife/fact-sheets/rock-pigeon"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 8,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你等了一小会儿，随后也靠近亲鸟讨到食物。",
+        "label": "让同胞先接这一口"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.05,
+        "vitality_delta": 5,
+        "outcome": "你先吃到了，却把自己挤到了更不安稳的巢边。",
+        "label": "奋力挤到前面"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "亲鸟先喂了另一只，你得继续张嘴等下一轮。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_003_event_01",
+    "species_id": "bird_003",
+    "species_name": "家燕",
+    "title": "一嘴泥的工程款",
+    "text": "屋梁下的新巢还差一圈边，附近泥水塘正合适。家燕的施工款按嘴结算，你今天已经往返得像个小型运输公司。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「一嘴泥的工程款」记住：家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "death_text": "反复运泥后的疲劳让你没能完成这一趟返程。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Barn_Swallow/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你把巢沿补得稳妥，嘴小也能一点点完成工程。",
+        "label": "少量多次慢慢补泥"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "泥团比平时重，返程飞得有点吃力。",
+        "label": "一次多叼些赶进度"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "泥面渐干，你还没取到材料，就得再找湿润的一角。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_003_event_02",
+    "species_id": "bird_003",
+    "species_name": "家燕",
+    "title": "空中捕虫订单",
+    "text": "一群小飞虫从屋前经过，你在空中转了个弯。你的饭不会安静待在碗里，每一口都想把配送地址改到别处。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「空中捕虫订单」记住：家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "death_text": "捕虫时的急转撞上障碍，这份空中订单没能送达。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Barn_Swallow/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 5,
+        "outcome": "你抓到几口，转弯也保留了足够余地。",
+        "label": "追近处容易接近的小虫"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.15,
+        "vitality_delta": 6,
+        "outcome": "你盯紧目标，急转时却把自己带得离障碍很近。",
+        "label": "急转追那只更大的虫"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "虫群换了方向，你空飞了一段才重新跟上。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_003_event_03",
+    "species_id": "bird_003",
+    "species_name": "家燕",
+    "title": "旧巢翻新招标",
+    "text": "去年留下的杯状泥巢仍在屋梁下，边缘有些旧羽和裂隙。你不用推倒重建，但也不能把省事直接写进安全验收。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「旧巢翻新招标」记住：家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "death_text": "松动巢沿附近的意外，让这次翻新没能完成。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "家燕捕食飞行昆虫，用泥等材料筑杯状巢，重复利用旧巢时会清理并补泥。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Barn_Swallow/lifehistory"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "旧巢重新稳妥起来，你为接下来的休息留好位置。",
+        "label": "先清理再补好巢沿"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 1,
+        "outcome": "你省下一些往返，别处松动却还需要留意。",
+        "label": "只补眼前最明显的缺口"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -4,
+      "outcome": "你在梁边待着没动，一小片松泥先从巢沿落下。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_025_event_01",
+    "species_id": "bird_025",
+    "species_name": "蓝松鸦",
+    "title": "橡子云存储",
+    "text": "你把橡子藏进落叶下面，抬头发现每一片地面都长得差不多。森林没有搜索框，备份位置主要靠你的脑袋认真记住。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「橡子云存储」记住：蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "death_text": "储粮途中的消耗与意外，让你没能等到再来取食。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Blue_Jay/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你把储粮分散安放，留给未来几个找饭的机会。",
+        "label": "分开藏在熟悉的位置"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 2,
+        "outcome": "你省下了几次来回，也把储粮押在了同一处。",
+        "label": "全部堆进同一个角落"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "你挑位置挑得太久，一颗橡子从嘴边滑进了叶堆。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_025_event_02",
+    "species_id": "bird_025",
+    "species_name": "蓝松鸦",
+    "title": "配音部门上线",
+    "text": "你发出一声像鹰的叫声，附近枝头忽然安静了一下。蓝松鸦的声线库存很丰富，但你并没有因此长出猛禽的爪子。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「配音部门上线」记住：蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "death_text": "暴露位置后的意外，让这段模仿没有下一句。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Blue_Jay/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 1,
+        "outcome": "你确认附近动静，没继续把自己变成全林广播。",
+        "label": "停下来听听四周"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -2,
+        "outcome": "声音传得很远，也让更多目光落到你的枝头。",
+        "label": "再模仿几声试试"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 1,
+      "outcome": "你沉默了一阵，其他鸟慢慢恢复了原来的活动。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_025_event_03",
+    "species_id": "bird_025",
+    "species_name": "蓝松鸦",
+    "title": "没取走的橡子",
+    "text": "你找到旧储粮的一处位置，旁边还有一颗埋得更深的橡子。吃掉它是晚饭，把它留下，未来也许会多一棵树。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「没取走的橡子」记住：蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "death_text": "寻找储粮的疲劳耗尽体力，你没能再飞回树上。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝松鸦会储藏橡子，也能模仿鹰叫；模仿的具体功能不在这里断言，遗落种子可能萌发。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Blue_Jay/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你带走一口粮，把另一个可能留在落叶下面。",
+        "label": "吃一颗把另一颗留下"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你补足这一顿，储粮点重新空了下来。",
+        "label": "把找到的橡子都取走"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "你没动那颗深处的橡子，带着一点饥饿离开了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_006_event_01",
+    "species_id": "bird_006",
+    "species_name": "绿头鸭",
+    "title": "鸭尾朝天营业",
+    "text": "你把头探进水里找食物，岸边只看得见翘起的尾巴。绿头鸭的用餐礼仪不讲究面向观众，够得到吃的就行。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「鸭尾朝天营业」记住：绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "death_text": "觅食时的意外与疲劳让你没能重新保持平衡。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "source_urls": [
+      "https://askabiologist.asu.edu/activities/bird/mallard"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你在够得到的地方找到食物，再抬头看看四周。",
+        "label": "在合适浅处探头觅食"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -3,
+        "outcome": "你伸得更用力，稳住身体也多花了几下脚蹼。",
+        "label": "向更深处用力探下去"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -3,
+      "outcome": "你抬着尾巴耽搁太久，没吃到多少，只能先恢复姿势。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_006_event_02",
+    "species_id": "bird_006",
+    "species_name": "绿头鸭",
+    "title": "飞行系统维护中",
+    "text": "这幕里你是一只正在换飞羽的成年雄鸭，暂时不能飞。有人靠近岸边时，你才再次确认：翅膀这回真的还没更新完。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「飞行系统维护中」记住：绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "death_text": "换羽期的危险赶上了你，尚未长好的飞羽没能带你离开。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "source_urls": [
+      "https://askabiologist.asu.edu/activities/bird/mallard"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -2,
+        "outcome": "你用脚蹼拉开距离，把身体藏到较安静的位置。",
+        "label": "游进有遮蔽的水边"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.16,
+        "vitality_delta": -7,
+        "outcome": "你离开水面，暂时没有起飞能力让逃避变得更难。",
+        "label": "爬上开阔岸边跑走"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.12,
+      "vitality_delta": -6,
+      "outcome": "来者已经靠近，你才匆忙划水，扑腾的翅膀帮不上忙。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_006_event_03",
+    "species_id": "bird_006",
+    "species_name": "绿头鸭",
+    "title": "换件低调外套",
+    "text": "头上的鲜亮颜色不再那么抢眼，换羽期的你看起来朴素了许多。你没有退出绿头鸭行业，只是这一季先穿隐蔽一点。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「换件低调外套」记住：绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "death_text": "暴露环境中的意外打断了换羽期的休整。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "绿头鸭可把头胸探入水中、尾部翘起来觅食；雄鸟换飞羽期间暂时不能飞，体色趋于隐蔽。",
+    "source_urls": [
+      "https://askabiologist.asu.edu/activities/bird/mallard"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你少做无谓活动，朴素外套在安静角落正合适。",
+        "label": "留在遮蔽处安静休息"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -3,
+        "outcome": "你游出遮蔽，沿途也更容易被注意到。",
+        "label": "去开阔水面找同伴"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 2,
+      "outcome": "你留在原处歇了一会儿，身体得到短暂恢复。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_014_event_01",
+    "species_id": "bird_014",
+    "species_name": "鸸鹋",
+    "title": "鸸爸全职值班",
+    "text": "这幕里你是一位正在孵蛋的鸸鹋爸爸。巢上没有打卡机，但这份工作要求你把耐心和身体一起留在岗位上。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「鸸爸全职值班」记住：鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "death_text": "漫长守巢中的消耗超过了身体余量，值班在这里结束。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/emu"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你缓缓换好姿势，让蛋仍处在合适的位置。",
+        "label": "调整姿势继续守巢"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": 2,
+        "outcome": "你活动了一下双腿，很快又得惦记着巢里的蛋。",
+        "label": "暂时起身在近处活动"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "你僵坐了一阵，疲劳没有因为不作决定而自动结清。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_014_event_02",
+    "species_id": "bird_014",
+    "species_name": "鸸鹋",
+    "title": "条纹小队点名",
+    "text": "几只带条纹的幼鸸鹋跟着你移动，最后一只被草丛挡了视线。长腿很适合赶路，却不能代替爸爸回头确认队伍。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「条纹小队点名」记住：鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "death_text": "寻找走散幼鸟时的危险，让这次带队没能继续。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/emu"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "小队重新聚齐，你把今天的速度调到了最短那双腿。",
+        "label": "停下等幼鸟跟上"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": -2,
+        "outcome": "你先到了容易看见的位置，幼鸟们还在后面努力追上。",
+        "label": "先走到前面开阔处"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -5,
+      "outcome": "队伍在草边越拉越长，你不得不多花力气重新聚拢。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_014_event_03",
+    "species_id": "bird_014",
+    "species_name": "鸸鹋",
+    "title": "种子顺风车",
+    "text": "你在植物间找吃的，一些果实正好入口。你只想吃饭，某些种子却顺便买到了不保证目的地的鸸鹋长途车票。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「种子顺风车」记住：鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "death_text": "觅食路上的意外让这趟种子长途车提前停站。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "鸸鹋雄鸟负责孵蛋和照顾幼鸟；鸸鹋不能飞，食物包括植物与昆虫，也参与种子传播。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/emu"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你填了肚子，随后继续走向另一片植被。",
+        "label": "沿路适量吃些果实"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 6,
+        "outcome": "你吃得更足，也在这一处多停留了一阵。",
+        "label": "集中吃完眼前食物"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "你观察时食物被其他动物先取走，只好再向前找。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_015_event_01",
+    "species_id": "bird_015",
+    "species_name": "白头海雕",
+    "title": "海雕的外卖截单",
+    "text": "一只鹗带着鱼飞过，你看清了那份闪亮的午餐。威风的外表并不保证每次都亲自捕鱼，眼前这单尤其让你心动。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「海雕的外卖截单」记住：白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "death_text": "空中争食的意外让你没能把这条鱼带回去。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Bald_Eagle/lifehistory/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.03,
+        "vitality_delta": -4,
+        "outcome": "你放弃现成的一餐，转向水面寻找自己的机会。",
+        "label": "放它离开自己找鱼"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -5,
+        "survival_risk": 0.12,
+        "vitality_delta": 6,
+        "outcome": "你逼近鹗，在空中拉扯追逐，午饭开始附带体力账单。",
+        "label": "追上去争抢那条鱼"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "鹗已经飞远了，你才决定，水面又只剩自己的倒影。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_015_event_02",
+    "species_id": "bird_015",
+    "species_name": "白头海雕",
+    "title": "树顶扩建计划",
+    "text": "旧巢需要再加一些枝条，你挑中一根颇有气势的材料。白头海雕的房子可以很大，但嘴和翅膀也都有承重上限。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「树顶扩建计划」记住：白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "death_text": "负重飞行中的意外让这次扩建没能完成。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Bald_Eagle/lifehistory/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你稳稳送回材料，把巢边一点点补起来。",
+        "label": "挑较轻的枝条分次搬"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.13,
+        "vitality_delta": -6,
+        "outcome": "枝条比预想沉，起飞和落稳都变得费力。",
+        "label": "拖着大枝条直接起飞"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -3,
+      "outcome": "你挑选时风先吹动枝堆，合适的那根滑到了更难取的位置。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_015_event_03",
+    "species_id": "bird_015",
+    "species_name": "白头海雕",
+    "title": "水面那一下",
+    "text": "一条鱼靠近水面，你从高处看见了机会。漂亮的捕鱼画面通常只有一瞬，没拍进去的部分全是判断距离的功课。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「水面那一下」记住：白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "death_text": "接近水面时的失控让你没能再次拉起高度。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "白头海雕既捕食也会抢夺鹗等鸟的食物，并用枝条建巢。抢食情节为拟人化取舍，不评价动物道德。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Bald_Eagle/lifehistory/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": 6,
+        "outcome": "你给双爪留好角度，接近水面时仍保持余地。",
+        "label": "调整角度再下探"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -6,
+        "outcome": "你下扑得很急，水花比稳妥的落爪更早迎上来。",
+        "label": "立刻扑向那点闪光"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "鱼潜回水下，你错过时机，只能重新寻找。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_018_event_01",
+    "species_id": "bird_018",
+    "species_name": "仓鸮",
+    "title": "静音夜航",
+    "text": "草间有一点细小动静，你展开翅膀掠过去。仓鸮的夜航不提供发动机轰鸣，安静正是这趟捕猎的重要装备。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「静音夜航」记住：仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "death_text": "夜间下扑的意外让这次安静飞行没能继续。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "source_urls": [
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/barn-owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 5,
+        "outcome": "你沿草边掠过，给自己留下了一次靠近猎物的机会。",
+        "label": "低声无息地接近动静"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.12,
+        "vitality_delta": -5,
+        "outcome": "你急着下扑，草叶里的身影却比预期更难定位。",
+        "label": "突然加速扑向草丛"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "动静消失了，你停着听了一阵，只能换一片草地。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_018_event_02",
+    "species_id": "bird_018",
+    "species_name": "仓鸮",
+    "title": "食丸不是退货",
+    "text": "休息时，你准备吐出一团不能消化的骨毛。昨晚那顿饭已经吸收了能用的部分，剩下的只是消化系统正常清理的包裹。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「食丸不是退货」记住：仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "death_text": "换栖点途中的疲劳与意外，让你没能再安稳休息。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "source_urls": [
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/barn-owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.0,
+        "vitality_delta": 2,
+        "outcome": "你顺利排出食丸，继续整理好休息的姿势。",
+        "label": "在稳妥栖点安静待着"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你挪到另一处，再完成这次正常的清理。",
+        "label": "换个更安静的栖点"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 1,
+      "outcome": "你安静等了一会儿，身体自己完成了清理，没发生大事。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_018_event_03",
+    "species_id": "bird_018",
+    "species_name": "仓鸮",
+    "title": "幼鸮等夜宵",
+    "text": "你还是巢里的幼鸮，亲鸟送回小猎物，同胞也挤到跟前。夜宵份量有限，长着心形脸并不能让争食自动变温柔。",
+    "stage": "幼年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「幼鸮等夜宵」记住：仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "death_text": "幼鸟争食时的意外，让尚未成熟的翅膀没能接住身体。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "仓鸮有利于安静飞行的羽毛，吞食小型猎物后会吐出不能消化的骨毛食丸；这不是生病吐饭。",
+    "source_urls": [
+      "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/barn-owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 10,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你留了些余地，再向亲鸟讨要下一份食物。",
+        "label": "等同胞吞下这一口"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.05,
+        "vitality_delta": 5,
+        "outcome": "你抢到一口，也在拥挤中蹭到了巢边。",
+        "label": "挤到最靠近亲鸟的位置"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "同胞先吃到了，你只能继续等下一次送餐。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_019_event_01",
+    "species_id": "bird_019",
+    "species_name": "雪鸮",
+    "title": "极昼也得上班",
+    "text": "天空一直亮着，草地上的旅鼠却没有停止活动。作为雪鸮，你不能坚持等到天黑再吃饭，这里的夜班表有时根本排不出来。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「极昼也得上班」记住：雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "death_text": "极昼里的觅食耽搁过久，你没能补回消耗的能量。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Snowy_Owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 5,
+        "outcome": "你在亮着的天色下寻找机会，按肚子的时间工作。",
+        "label": "趁猎物活动认真观察"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.0,
+        "vitality_delta": 2,
+        "outcome": "你多歇了一阵，也让眼前猎物先走远了。",
+        "label": "继续休息等更好的动静"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -3,
+      "outcome": "天仍然亮着，你白等了一会儿，饥饿却按时来到。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_019_event_02",
+    "species_id": "bird_019",
+    "species_name": "雪鸮",
+    "title": "厚羽不是盔甲",
+    "text": "风吹过开阔地，你把厚厚羽毛蓬松起来。雪鸮自带保暖外套，却没有随衣附送无限体力和对一切风雪的免疫。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「厚羽不是盔甲」记住：雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "death_text": "开阔地上的风和消耗，最终压过了厚羽能提供的保护。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Snowy_Owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你避开最强的风，让保暖羽毛发挥该有的作用。",
+        "label": "找较背风处休息"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.09,
+        "vitality_delta": -6,
+        "outcome": "你继续飞了一段，羽毛再厚也替不了翅膀做功。",
+        "label": "顶着风继续巡看"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.04,
+      "vitality_delta": -4,
+      "outcome": "你留在风口耗了一会儿，终于觉得该换位置了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_019_event_03",
+    "species_id": "bird_019",
+    "species_name": "雪鸮",
+    "title": "旅鼠订单缺货",
+    "text": "你在熟悉的地方没找到多少旅鼠，原先热闹的小动静少了许多。菜单不是每天都稳定供应，雪白外套也不能当饭票。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「旅鼠订单缺货」记住：雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "death_text": "猎物稀少时的持续饥饿让你没能等到下一次机会。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪鸮在北极夏季持续日照下也捕猎，旅鼠是重要猎物，厚羽有助保温；不会送信。",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Snowy_Owl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -3,
+        "outcome": "你离开旧位置，为新的觅食机会多飞了一段。",
+        "label": "换一片地方寻找猎物"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -2,
+        "outcome": "你保留体力，安静等待这里是否再出现动静。",
+        "label": "继续守住熟悉的点"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -5,
+      "outcome": "你犹豫到体力又少了一点，附近仍没有熟悉的声音。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_022_event_01",
+    "species_id": "bird_022",
+    "species_name": "蓝孔雀",
+    "title": "开屏不等于开尾",
+    "text": "这幕里你是成年雄蓝孔雀，正抖开带眼斑的长屏。大家爱叫它大尾巴，你的尾上覆羽对此没有发言权，只能继续闪。",
+    "stage": "成年",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「开屏不等于开尾」记住：蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "death_text": "展示后的疲劳与附近的意外，让这片长屏没能再次展开。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/peafowl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你结束这段展示，把力气留给接下来的活动。",
+        "label": "展示一阵就收起休息"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -5,
+        "outcome": "你把漂亮姿态维持得更久，身体也更需要歇一会儿。",
+        "label": "继续抖屏争取注意"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "你停着没调整，附近目光转走，长屏只好对着空气营业。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_022_event_02",
+    "species_id": "bird_022",
+    "species_name": "蓝孔雀",
+    "title": "会飞但不赶航班",
+    "text": "傍晚到了，你准备飞上树栖息。长屏拖在后面，看着不太像航空设计，可蓝孔雀的夜间住处确实不一定在地面。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "shelter",
+    "memory": "从「会飞但不赶航班」记住：蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "death_text": "夜栖转移时的失足，让你没能落回稳固枝条。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/peafowl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你上到合适高度，调整好脚爪和身体，准备过夜。",
+        "label": "选容易落稳的枝位"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.1,
+        "vitality_delta": -5,
+        "outcome": "你飞得更急，细枝上的平衡却得重新费力找。",
+        "label": "抢先飞向更高的细枝"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.04,
+      "vitality_delta": -4,
+      "outcome": "你在地面拖了一阵，天色暗下后找落脚处更麻烦了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "bird_022_event_03",
+    "species_id": "bird_022",
+    "species_name": "蓝孔雀",
+    "title": "颜值与音量分开算",
+    "text": "灌丛那边出现陌生动静，你抬头准备叫出声。漂亮羽毛不负责温柔嗓音，响亮警报才更可能让附近生命听见。",
+    "stage": "通用",
+    "categories": [
+      "bird"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「颜值与音量分开算」记住：蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "death_text": "来不及避开的危险，让响亮的嗓音也没能争取更多时间。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "蓝孔雀雄鸟展示的长屏主要由延长的尾上覆羽构成；孔雀可飞上树夜栖，会发出响亮叫声。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/peafowl"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.04,
+        "vitality_delta": -3,
+        "outcome": "附近同伴也警觉起来，你同时得赶紧调整自己的位置。",
+        "label": "叫一声提醒附近同伴"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你先离开了可疑位置，其他鸟仍要自己留心。",
+        "label": "先独自离开动静附近"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.1,
+      "vitality_delta": -6,
+      "outcome": "你迟迟没有动作，陌生动静靠得更近，空气一下紧绷起来。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_002_event_01",
+    "species_id": "mammal_002",
+    "species_name": "狮",
+    "title": "草原团队项目",
+    "text": "这幕里你是一头参与围猎的雌狮，同伴已经分散靠近目标。没有谁在草原上开项目会议，但提前乱冲依然可能拖累全组。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「草原团队项目」记住：狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "death_text": "围猎中的受伤与消耗让你没能再跟上狮群。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/african-lion"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 8,
+        "survival_risk": 0.03,
+        "vitality_delta": 4,
+        "outcome": "你稳住位置，让这次围猎保持了相互配合的空间。",
+        "label": "跟着同伴节奏靠近"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -2,
+        "survival_risk": 0.15,
+        "vitality_delta": -6,
+        "outcome": "猎物突然加速，同伴也得跟着改变原来的动作。",
+        "label": "先冲出去抢个机会"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "你留在原处迟迟不跟，同伴和猎物渐渐离开了这段草地。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_002_event_02",
+    "species_id": "mammal_002",
+    "species_name": "狮",
+    "title": "幼狮托管轮班",
+    "text": "这幕里你留在幼崽旁边，另一头雌狮准备去活动。小家伙们还在打闹，你的午觉很可能要改成分段付款。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「幼狮托管轮班」记住：狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "death_text": "照看幼崽时的意外让这次轮班没有等到交接。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/african-lion"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "你多留了一会儿，同伴得以离开，小狮子仍在身边活动。",
+        "label": "接着看顾幼崽一阵"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 3,
+        "outcome": "你先获得片刻休息，同伴暂时又留在幼崽附近。",
+        "label": "靠近同伴让它继续照看"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -4,
+      "outcome": "幼崽越闹越远，你不得不起身重新把注意力放到它们身上。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_002_event_03",
+    "species_id": "mammal_002",
+    "species_name": "狮",
+    "title": "狮崽扑尾巴",
+    "text": "你还是一只幼狮，同伴的尾巴在眼前晃来晃去。练习扑抓的目标有了，只是对方显然没有签过陪练协议。",
+    "stage": "幼年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「狮崽扑尾巴」记住：狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "death_text": "打闹中的意外伤害超过了幼小身体的承受力。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "狮群中雌狮合作捕猎并照料幼崽；这里的成年角色明确为参与群体生活的雌狮。",
+    "source_urls": [
+      "https://sdzwildlifeexplorers.org/animals/african-lion"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你们闹了一小阵，游戏没有升级成真正的争执。",
+        "label": "轻轻扑一下就松开"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -3,
+        "survival_risk": 0.05,
+        "vitality_delta": -4,
+        "outcome": "同伴猛地回身，你的练习收到一份不太温柔的反馈。",
+        "label": "咬紧尾巴继续拖"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 1,
+      "outcome": "尾巴已经甩远，你扑了个空，趴在地上歇了一会儿。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_005_event_01",
+    "species_id": "mammal_005",
+    "species_name": "雪豹",
+    "title": "围巾自带骨头",
+    "text": "你蜷在山间休息，把厚长尾巴绕到身体旁。别人买围巾要挑尺寸，你的这一条从出生开始就跟着身材一起长。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「围巾自带骨头」记住：雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "death_text": "高山风口的消耗超过了身体储备，尾巴没能留住最后的热量。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "source_urls": [
+      "https://snowleopard.org/snow-leopard-facts/physical-features/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你减少了暴露，厚毛和尾巴帮身体留住一些温暖。",
+        "label": "缩进背风处裹好尾巴"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.06,
+        "vitality_delta": -4,
+        "outcome": "视野依旧开阔，风也继续从身边收走热量。",
+        "label": "继续在风口观察山坡"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.03,
+      "vitality_delta": -4,
+      "outcome": "你盯着远处发呆，身体先用一阵寒意提醒你换地方。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_005_event_02",
+    "species_id": "mammal_005",
+    "species_name": "雪豹",
+    "title": "尾巴平衡仪",
+    "text": "前方岩面只有一小段落脚处，你的长尾随着动作调整。雪豹的平衡装备相当优秀，但它没有写着可以忽略松动石头。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「尾巴平衡仪」记住：雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "death_text": "窄岩上的失足让长尾来不及重新找回平衡。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "source_urls": [
+      "https://snowleopard.org/snow-leopard-facts/physical-features/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -2,
+        "outcome": "你确认了支点，尾巴配合身体完成这一小段转移。",
+        "label": "先踩稳再跨过去"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.2,
+        "vitality_delta": -8,
+        "outcome": "你跳过间隙，落点却比看起来更难站稳。",
+        "label": "直接跳向对面窄岩"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -5,
+      "outcome": "你停在狭窄处太久，脚边一小块碎石开始滑落。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_005_event_03",
+    "species_id": "mammal_005",
+    "species_name": "雪豹",
+    "title": "雪地大脚板",
+    "text": "新雪覆盖了旧路，你的大脚掌踩出一串宽印。自带雪鞋并不意味着每一块白色表面都结实，前方雪层正好深浅不一。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "obstacle",
+    "memory": "从「雪地大脚板」记住：雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "death_text": "深雪里的体力消耗让你没能再走到稳固岩面。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "雪豹长尾有助平衡，也可环绕身体保暖；宽大脚掌有利于在雪上行走。",
+    "source_urls": [
+      "https://snowleopard.org/snow-leopard-facts/physical-features/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -2,
+        "outcome": "宽脚掌分散了重量，你稳稳走过一段熟悉坡面。",
+        "label": "沿已确认的浅雪慢走"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.1,
+        "vitality_delta": -6,
+        "outcome": "你省了方向上的绕路，却在拔脚时多花不少力气。",
+        "label": "跨进更深的新雪抄近路"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你站着观察太久，继续前进前还得重新暖一暖身体。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_006_event_01",
+    "species_id": "mammal_006",
+    "species_name": "灰狼",
+    "title": "家庭群语音",
+    "text": "你暂时与家族成员分开，远处传来熟悉的嚎声。月亮没有接听电话的职责，这条语音实际发给的是散在附近的家人。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「家庭群语音」记住：自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "death_text": "独自寻找家族的途中，你没能再跟上那阵熟悉的嚎声。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "source_urls": [
+      "https://www.nps.gov/articles/life-of-a-wolf.htm?trk=public_post_comment-text"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 1,
+        "outcome": "你发出回应，沿着熟悉声音的方向逐渐靠近。",
+        "label": "回应嚎声再循声靠近"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": -3,
+        "outcome": "你继续搜索气味与路线，寻找同伴花了更多时间。",
+        "label": "保持安静独自找路"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -4,
+      "outcome": "声音渐渐远去，你错过了一次容易确认位置的机会。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_006_event_02",
+    "species_id": "mammal_006",
+    "species_name": "灰狼",
+    "title": "幼狼别掉队",
+    "text": "家族正在移动，一只幼狼落在后面反复停步。你跑得快并不难，难的是把速度降到那个还在学着赶路的小身影。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "fatigue",
+    "memory": "从「幼狼别掉队」记住：自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "death_text": "照应落后成员时的危险，让你没能再回到家族队伍。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "source_urls": [
+      "https://www.nps.gov/articles/life-of-a-wolf.htm?trk=public_post_comment-text"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.02,
+        "vitality_delta": -4,
+        "outcome": "幼狼重新接近队伍，你们把赶路变成了更慢的一段。",
+        "label": "放慢脚步陪它跟上"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你先回到队伍附近，后面的幼狼还在努力前进。",
+        "label": "继续追上前面的成员"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.05,
+      "vitality_delta": -5,
+      "outcome": "距离继续拉大，你只好折回去重新确认后方。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_006_event_03",
+    "species_id": "mammal_006",
+    "species_name": "灰狼",
+    "title": "边界留言板",
+    "text": "前方有另一群狼留下的气味，远处又传来嚎声。这里没有围栏，却已经有人用你能理解的方式标好了请留意距离。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「边界留言板」记住：自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "death_text": "陌生狼群边界的冲突，让你没能平安完成这次穿行。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "自然中的狼群常由亲代与后代构成；嚎叫帮助联络和表达领地信息，不使用网络霸道总裁式的狼王设定。",
+    "source_urls": [
+      "https://www.nps.gov/articles/life-of-a-wolf.htm?trk=public_post_comment-text"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "你换了一段路，避开了可能发生的直接相遇。",
+        "label": "沿边界绕开"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.18,
+        "vitality_delta": -7,
+        "outcome": "你往前走得更深，迎面的声音也明显近了。",
+        "label": "继续穿过陌生气味区"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -4,
+      "outcome": "你在边界附近徘徊，对方的声音让这段停留越来越紧张。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_012_event_01",
+    "species_id": "mammal_012",
+    "species_name": "长颈鹿",
+    "title": "长舌取餐器",
+    "text": "高处叶片就在嘴边，枝间却有尖刺。你伸出长舌挑取食物，像在使用自带的灵活夹子，而不是对整根树枝照单全收。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「长舌取餐器」记住：长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "death_text": "取食中的意外与消耗让你没能继续下一口。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/giraffe?qt-animals_page_content_tabs=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你卷到合适的叶片，慢慢完成这次高处取餐。",
+        "label": "绕开尖刺挑嫩叶"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 3,
+        "outcome": "你拉得更用力，枝条回弹也比预想更明显。",
+        "label": "把枝条拉近大口吃"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "叶片在风里晃远，你得重新调整头颈的位置。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_012_event_02",
+    "species_id": "mammal_012",
+    "species_name": "长颈鹿",
+    "title": "低头工程项目",
+    "text": "水就在地面，你却得把高高的身体前部降下来才能喝到。长颈鹿看得远是一种优势，低头喝水则是另一套工程。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "predator",
+    "memory": "从「低头工程项目」记住：长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "death_text": "低头饮水时靠近的危险，让你没能及时恢复奔跑姿势。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/giraffe?qt-animals_page_content_tabs=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 4,
+        "outcome": "你确认附近安静，喝过水后重新抬起身体。",
+        "label": "先看清四周再低头"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.13,
+        "vitality_delta": 6,
+        "outcome": "你急着补水，低头的姿势让你对周围更难及时反应。",
+        "label": "立刻弯下去痛快喝"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -4,
+      "outcome": "你看着水犹豫太久，口渴没有因为视野开阔而缓解。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_012_event_03",
+    "species_id": "mammal_012",
+    "species_name": "长颈鹿",
+    "title": "高处也留一口",
+    "text": "你卷住一枝叶子，旁边较小的同类也试着够它。你的高度很有用，但这一口是不是非得自己吃，倒可以再想一下。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「高处也留一口」记住：长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "death_text": "树边觅食时的意外，让你没能走向下一株食物。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "长颈鹿用长舌和灵活嘴唇取叶；饮水时需要降低身体前部，姿势使其较难迅速应对危险。名录条目为长颈鹿属集合。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/giraffe?qt-animals_page_content_tabs=1"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": 1,
+        "outcome": "你给同类留下近处的叶子，自己多挪了几步。",
+        "label": "放开枝条换另一处"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你补上这口食物，较小的同类只好另找枝条。",
+        "label": "先吃完眼前这枝"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "你松着嘴没动，风把叶枝带向另一边，对方先够到了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_013_event_01",
+    "species_id": "mammal_013",
+    "species_name": "河马",
+    "title": "自带红色护肤层",
+    "text": "你皮肤上渗出红色分泌物，远处观察者可能要紧张了。河马并没有正在流汗流到出血，这层保护也不意味着能一直晒着。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "weather",
+    "memory": "从「自带红色护肤层」记住：河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "death_text": "长时间暴露后的失水与消耗，超过了身体能承受的程度。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/hippo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你继续泡在水中，给皮肤和身体都留出舒适余地。",
+        "label": "留在水里保持湿润"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.08,
+        "vitality_delta": -6,
+        "outcome": "你离开水待了一阵，热和干燥渐渐变得明显。",
+        "label": "上岸再多晒一会儿"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.06,
+      "vitality_delta": -5,
+      "outcome": "太阳还在照，你却没及时换位置，皮肤越来越不舒服。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_013_event_02",
+    "species_id": "mammal_013",
+    "species_name": "河马",
+    "title": "夜班草坪管理员",
+    "text": "天色暗下来，你准备上岸吃草。河马白天的泡水生活很像度假，可晚上还得走出去，认真给这副大身体补上燃料。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「夜班草坪管理员」记住：河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "death_text": "夜间觅食路上的消耗，让你没能再返回熟悉水域。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/hippo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": 5,
+        "outcome": "你找到近处可吃的草，吃饭和返程都留有余地。",
+        "label": "沿熟悉路线去草地"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.07,
+        "vitality_delta": 6,
+        "outcome": "你找到了新的一片，也得为较长返程保留体力。",
+        "label": "走远些找更嫩的草"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.01,
+      "vitality_delta": -3,
+      "outcome": "你磨蹭到更晚才上岸，进食的时间被自己压缩了一段。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_013_event_03",
+    "species_id": "mammal_013",
+    "species_name": "河马",
+    "title": "大嘴不代表在笑",
+    "text": "邻近河马张开大嘴面对你，你也停在水边。这个表情不是合照邀请，继续挤过去可能让礼貌问题迅速变成牙齿问题。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「大嘴不代表在笑」记住：河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "death_text": "河马之间的冲突造成重伤，大嘴的警告没能被及时避开。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "河马红色皮肤分泌物并非血汗；白天多在水中保持湿润，傍晚后可上岸食草，领地冲突可能激烈。",
+    "source_urls": [
+      "https://animals.sandiegozoo.org/animals/hippo"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "紧张逐渐缓和，你换到别处继续活动。",
+        "label": "退开一些保持距离"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -3,
+        "survival_risk": 0.24,
+        "vitality_delta": -10,
+        "outcome": "双方都没有退让，场面从展示变得更危险。",
+        "label": "迎上去也张嘴对峙"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.12,
+      "vitality_delta": -6,
+      "outcome": "你没退也没进，对方继续逼近，退路显得更窄了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_025_event_01",
+    "species_id": "mammal_025",
+    "species_name": "黑猩猩",
+    "title": "白蚁钓具店",
+    "text": "你生活的群体会用细枝钓白蚁，手上这根却还带着碍事的叶片。工具不是捡起来就叫工具，午饭前得先做一点加工。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「白蚁钓具店」记住：部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "death_text": "取食途中的消耗与意外，让你没能完成这顿白蚁午餐。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "source_urls": [
+      "https://janegoodall.org/news/chimpanzee-cultures-knowledge-passed-through-generations/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "细枝顺利探入孔道，你等到了一点可以取出的食物。",
+        "label": "剥去碍事叶片再试"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "叶片堵在孔口，你忙了一阵还得重新调整。",
+        "label": "拿原样枝条直接戳"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "你捏着枝条没开始，旁边的同伴已经吃上了。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_025_event_02",
+    "species_id": "mammal_025",
+    "species_name": "黑猩猩",
+    "title": "幼猩工具课",
+    "text": "你还是幼黑猩猩，看着身边成体把细枝探进蚁丘。动作很像简单戳一下，轮到自己才发现角度和耐心都没写在枝条上。",
+    "stage": "幼年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "unknown",
+    "memory": "从「幼猩工具课」记住：部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "death_text": "幼小身体在探索中的意外后没能恢复过来。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "source_urls": [
+      "https://janegoodall.org/news/chimpanzee-cultures-knowledge-passed-through-generations/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 2,
+        "outcome": "你试着复制动作，虽然收获不多，方向终于更接近了。",
+        "label": "先观察再慢慢模仿"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.03,
+        "vitality_delta": -4,
+        "outcome": "枝条弯了，孔口也被扰动，你离学会又多了一点距离。",
+        "label": "连续猛戳碰碰运气"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": 1,
+      "outcome": "你坐着看完一轮，至少记住了成体怎样调整细枝。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_025_event_03",
+    "species_id": "mammal_025",
+    "species_name": "黑猩猩",
+    "title": "借根趁手的枝",
+    "text": "你的细枝正好合用，身边年轻同类却折腾着一根不适合的材料。把工具递过去不需要毕业证，却得让自己的下一口等一等。",
+    "stage": "成年",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「借根趁手的枝」记住：部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "death_text": "重新寻找取食材料时的意外，让这次工具课没有继续。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "部分黑猩猩群体选择并修整草茎或枝条钓白蚁，技术通过学习传递；并非所有群体使用完全相同工具。",
+    "source_urls": [
+      "https://janegoodall.org/news/chimpanzee-cultures-knowledge-passed-through-generations/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 15,
+        "survival_risk": 0.01,
+        "vitality_delta": -3,
+        "outcome": "年轻同类开始尝试，你另找材料，午餐慢了一点。",
+        "label": "把好用细枝留给它"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你继续取食，对方还在独自试着调整枝条。",
+        "label": "先用完自己的工具"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -1,
+      "outcome": "你停下没有继续使用，年轻同类只好去旁边另找材料。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_021_event_01",
+    "species_id": "mammal_021",
+    "species_name": "黑犀",
+    "title": "上唇自带夹子",
+    "text": "嫩叶藏在枝间，你把钩状上唇伸过去。黑犀的餐具没有收进抽屉，平时就长在脸上，夹叶子时尤其显得方便。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「上唇自带夹子」记住：黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "death_text": "灌丛间取食的意外，让这副随身餐具没能再继续工作。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "source_urls": [
+      "https://www.worldwildlife.org/species/rhino/black-rhino/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 6,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 5,
+        "outcome": "你用上唇取到嫩叶，枝条没被弄得太乱。",
+        "label": "慢慢卷取合适叶片"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.04,
+        "vitality_delta": 4,
+        "outcome": "你吃得快一些，也被回弹的枝条碰了几下。",
+        "label": "一口拉下整片枝叶"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "枝叶在风里晃动，你重新找角度，暂时还没吃到。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_021_event_02",
+    "species_id": "mammal_021",
+    "species_name": "黑犀",
+    "title": "不是方嘴菜单",
+    "text": "眼前是一片低草地，旁边灌丛的叶子更符合你的取食方式。黑犀和白犀的差别，不是拿一张色卡就能把饭也分明白。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "hunger",
+    "memory": "从「不是方嘴菜单」记住：黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "death_text": "持续觅食的匮乏耗尽了体力，你没能找到下一处合适枝叶。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "source_urls": [
+      "https://www.worldwildlife.org/species/rhino/black-rhino/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 8,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 0,
+        "survival_risk": 0.01,
+        "vitality_delta": 4,
+        "outcome": "你用熟悉的方式取食，今天的菜单选得合适。",
+        "label": "走向有叶片的灌丛"
+      },
+      {
+        "id": "safe",
+        "karma_delta": 0,
+        "survival_risk": 0.02,
+        "vitality_delta": -3,
+        "outcome": "你多转了一会儿，最后仍得花力气寻找更合适的食物。",
+        "label": "继续检查草地再决定"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.0,
+      "vitality_delta": -2,
+      "outcome": "你在两处之间耽搁，吃饭时间被犹豫挤掉了一点。"
+    },
+    "content_batch": "species_batch_02"
+  },
+  {
+    "id": "mammal_021_event_03",
+    "species_id": "mammal_021",
+    "species_name": "黑犀",
+    "title": "一枝叶的距离",
+    "text": "你已经卷住一枝叶，旁边另一只黑犀也正靠近。两副庞大身体挤在一小丛植物前，最好别把餐桌礼仪交给碰撞来决定。",
+    "stage": "通用",
+    "categories": [
+      "mammal"
+    ],
+    "tags": [],
+    "hazard": "conflict",
+    "memory": "从「一枝叶的距离」记住：黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "death_text": "灌丛前的冲突造成了伤害，你没能再走向下一顿饭。",
+    "content_status": "authored",
+    "narrative_status": "fictional_game_scenario",
+    "balance_status": "game_design_values",
+    "ecology_note": "黑犀有可抓握、呈钩状的上唇，适合取食灌木叶片；与白犀方形嘴唇不同。不以名字推断黑白体色。",
+    "source_urls": [
+      "https://www.worldwildlife.org/species/rhino/black-rhino/"
+    ],
+    "source_checked_at": "2026-12-09",
+    "countdown_seconds": 10,
+    "decision_seconds": 14,
+    "choices": [
+      {
+        "id": "kind",
+        "karma_delta": 12,
+        "survival_risk": 0.01,
+        "vitality_delta": -1,
+        "outcome": "你腾出一点距离，双方都能继续安静吃叶。",
+        "label": "松开这枝换到旁边"
+      },
+      {
+        "id": "safe",
+        "karma_delta": -2,
+        "survival_risk": 0.12,
+        "vitality_delta": -6,
+        "outcome": "灌丛前变得紧张，你为一枝叶耗费了更多力气。",
+        "label": "站稳原处不肯让开"
+      }
+    ],
+    "timeout_choice": {
+      "id": "timeout",
+      "karma_delta": 0,
+      "survival_risk": 0.02,
+      "vitality_delta": -2,
+      "outcome": "你们互相等了一阵，随后各自挪开，谁都没立刻吃到。"
+    },
+    "content_batch": "species_batch_02"
+  }
+]

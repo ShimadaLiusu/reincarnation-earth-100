@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-02",
+  "category_counts": {
+    "invertebrate": 30,
+    "fish": 25,
+    "bird": 24,
+    "mammal": 20,
+    "human": 1
+  },
+  "note": "严格按原类别替换 61 条；新物种不复用旧 ID，旧档案保留。assessment_band_midpoint 是数量级档位中点，非普查总数。",
+  "replacements": [
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_002",
+      "old_name": "七星瓢虫",
+      "new_id": "invertebrate_031",
+      "new_name": "豪勋爵岛竹节虫",
+      "scientific_name": "Dryococelus australis",
+      "population_estimate": 25,
+      "status": "range_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_003",
+      "old_name": "帝王蝶",
+      "new_id": "invertebrate_032",
+      "new_name": "路易斯安那珍珠蚌",
+      "scientific_name": "Margaritifera hembeli",
+      "population_estimate": 78132,
+      "status": "estimate"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_004",
+      "old_name": "中华蜜蜂",
+      "new_id": "invertebrate_033",
+      "new_name": "福希洞穴螺",
+      "scientific_name": "Amnicola cora",
+      "population_estimate": 500,
+      "status": "estimate"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_005",
+      "old_name": "切叶蚁",
+      "new_id": "invertebrate_034",
+      "new_name": "纽科姆淡水螺",
+      "scientific_name": "Erinna newcombi",
+      "population_estimate": 6500,
+      "status": "range_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_006",
+      "old_name": "黑腹果蝇",
+      "new_id": "invertebrate_035",
+      "new_name": "珊瑚粉沙丘虎甲",
+      "scientific_name": "Cicindela albissima",
+      "population_estimate": 900,
+      "status": "range_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_007",
+      "old_name": "家蚕",
+      "new_id": "invertebrate_036",
+      "new_name": "卵石滩虎甲",
+      "scientific_name": "Cicindela marginipennis",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_008",
+      "old_name": "大刀螳",
+      "new_id": "invertebrate_037",
+      "new_name": "迈阿密虎甲",
+      "scientific_name": "Cicindelidia floridana",
+      "population_estimate": 126,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_009",
+      "old_name": "中华大蟋蟀",
+      "new_id": "invertebrate_038",
+      "new_name": "库克峰林蜗牛",
+      "scientific_name": "Ashmunella macromphala",
+      "population_estimate": 501,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_010",
+      "old_name": "东亚飞蝗",
+      "new_id": "invertebrate_039",
+      "new_name": "弧形椭圆蚌",
+      "scientific_name": "Elliptio arctata",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_011",
+      "old_name": "美洲大蠊",
+      "new_id": "invertebrate_040",
+      "new_name": "阿尔塔马哈弓蚌",
+      "scientific_name": "Alasmidonta arcula",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_012",
+      "old_name": "白纹伊蚊",
+      "new_id": "invertebrate_041",
+      "new_name": "库萨五脊蚌",
+      "scientific_name": "Amblema elliottii",
+      "population_estimate": 6250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_013",
+      "old_name": "家蝇",
+      "new_id": "invertebrate_042",
+      "new_name": "沃希托岩袋蚌",
+      "scientific_name": "Arcidens wheeleri",
+      "population_estimate": 1750,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_014",
+      "old_name": "白额高脚蛛",
+      "new_id": "invertebrate_043",
+      "new_name": "驼峰珍珠蚌",
+      "scientific_name": "Dromus dromas",
+      "population_estimate": 501,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_015",
+      "old_name": "横纹金蛛",
+      "new_id": "invertebrate_044",
+      "new_name": "南方矛形蚌",
+      "scientific_name": "Elliptio ahenea",
+      "population_estimate": 501250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_016",
+      "old_name": "帝王蝎",
+      "new_id": "invertebrate_045",
+      "new_name": "裂壳珍珠蚌",
+      "scientific_name": "Hemistena lata",
+      "population_estimate": 525,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_017",
+      "old_name": "日本医蛭",
+      "new_id": "invertebrate_046",
+      "new_name": "粉红袋蚌",
+      "scientific_name": "Lampsilis abrupta",
+      "population_estimate": 51250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_018",
+      "old_name": "赤子爱胜蚓",
+      "new_id": "invertebrate_047",
+      "new_name": "鸟翼珍珠蚌",
+      "scientific_name": "Lemiox rimosus",
+      "population_estimate": 525,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_019",
+      "old_name": "大王具足虫",
+      "new_id": "invertebrate_048",
+      "new_name": "阿拉巴马鞋壳蚌",
+      "scientific_name": "Medionidus acutissimus",
+      "population_estimate": 6250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_020",
+      "old_name": "中华绒螯蟹",
+      "new_id": "invertebrate_049",
+      "new_name": "马尼图洞穴螺",
+      "scientific_name": "Antrorbis breweri",
+      "population_estimate": 1275,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_021",
+      "old_name": "克氏原螯虾",
+      "new_id": "invertebrate_050",
+      "new_name": "尖形伊螺",
+      "scientific_name": "Elimia acuta",
+      "population_estimate": 1275,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_022",
+      "old_name": "美洲螯龙虾",
+      "new_id": "invertebrate_051",
+      "new_name": "旧金山叉尾豆娘",
+      "scientific_name": "Ischnura gemina",
+      "population_estimate": 1750,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_023",
+      "old_name": "太平洋牡蛎",
+      "new_id": "invertebrate_052",
+      "new_name": "山溪大蜻",
+      "scientific_name": "Macromia margarita",
+      "population_estimate": 6250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_024",
+      "old_name": "栉孔扇贝",
+      "new_id": "invertebrate_053",
+      "new_name": "热带小豆娘",
+      "scientific_name": "Nehalennia minuta",
+      "population_estimate": 501,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_025",
+      "old_name": "大王乌贼",
+      "new_id": "invertebrate_054",
+      "new_name": "微小棒腹蜻",
+      "scientific_name": "Phanogomphus diminutus",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_026",
+      "old_name": "大蓝环章鱼",
+      "new_id": "invertebrate_055",
+      "new_name": "切罗基棒腹蜻",
+      "scientific_name": "Stenogomphurus consanguis",
+      "population_estimate": 501,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_027",
+      "old_name": "耳水母",
+      "new_id": "invertebrate_056",
+      "new_name": "隐踪棒腹蜻",
+      "scientific_name": "Stylurus notatus",
+      "population_estimate": 1750,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_028",
+      "old_name": "紫海胆",
+      "new_id": "invertebrate_057",
+      "new_name": "伊利诺伊洞穴钩虾",
+      "scientific_name": "Gammarus acherondytes",
+      "population_estimate": 501,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_029",
+      "old_name": "长棘海星",
+      "new_id": "invertebrate_058",
+      "new_name": "清教徒虎甲",
+      "scientific_name": "Cicindela puritana",
+      "population_estimate": 5000,
+      "status": "estimate"
+    },
+    {
+      "category": "invertebrate",
+      "old_id": "invertebrate_030",
+      "old_name": "福寿螺",
+      "new_id": "invertebrate_059",
+      "new_name": "塔斯马尼亚胎生海星",
+      "scientific_name": "Parvulastra vivipara",
+      "population_estimate": 41629,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_001",
+      "old_name": "鲸鲨",
+      "new_id": "fish_026",
+      "new_name": "墨西哥湾鲟",
+      "scientific_name": "Acipenser desotoi",
+      "population_estimate": 15000,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_002",
+      "old_name": "大白鲨",
+      "new_id": "fish_027",
+      "new_name": "绿鲟",
+      "scientific_name": "Acipenser medirostris",
+      "population_estimate": 3000,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_003",
+      "old_name": "双髻鲨",
+      "new_id": "fish_028",
+      "new_name": "短吻吸口鱼",
+      "scientific_name": "Chasmistes brevirostris",
+      "population_estimate": 70000,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_004",
+      "old_name": "大西洋蓝鳍金枪鱼",
+      "new_id": "fish_029",
+      "new_name": "侏儒杜父鱼",
+      "scientific_name": "Cottus paulus",
+      "population_estimate": 22662,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_005",
+      "old_name": "大西洋鲑",
+      "new_id": "fish_030",
+      "new_name": "魔鬼洞鳉",
+      "scientific_name": "Cyprinodon diabolis",
+      "population_estimate": 137,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_006",
+      "old_name": "虹鳟",
+      "new_id": "fish_031",
+      "new_name": "沙漠雅罗鱼",
+      "scientific_name": "Eremichthys acros",
+      "population_estimate": 75000,
+      "status": "range_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_007",
+      "old_name": "鲤",
+      "new_id": "fish_032",
+      "new_name": "俄勒冈鲦",
+      "scientific_name": "Oregonichthys crameri",
+      "population_estimate": 159663,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_008",
+      "old_name": "鲫",
+      "new_id": "fish_033",
+      "new_name": "硼砂湖鲦",
+      "scientific_name": "Siphateles boraxobius",
+      "population_estimate": 44933,
+      "status": "estimate"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_009",
+      "old_name": "草鱼",
+      "new_id": "fish_034",
+      "new_name": "短鼻鲟",
+      "scientific_name": "Acipenser brevirostrum",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_010",
+      "old_name": "鲢",
+      "new_id": "fish_035",
+      "new_name": "斑点牛头鲶",
+      "scientific_name": "Ameiurus serracanthus",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_011",
+      "old_name": "鳙",
+      "new_id": "fish_036",
+      "new_name": "欧文斯吸口鱼",
+      "scientific_name": "Catostomus fumeiventris",
+      "population_estimate": 51250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_012",
+      "old_name": "尼罗罗非鱼",
+      "new_id": "fish_037",
+      "new_name": "索诺拉吸口鱼",
+      "scientific_name": "Catostomus insignis",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_013",
+      "old_name": "斑马鱼",
+      "new_id": "fish_038",
+      "new_name": "克拉马斯大鳞吸口鱼",
+      "scientific_name": "Catostomus snyderi",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_014",
+      "old_name": "孔雀鱼",
+      "new_id": "fish_039",
+      "new_name": "崔乌伊吸口鱼",
+      "scientific_name": "Chasmistes cujus",
+      "population_estimate": 550000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_015",
+      "old_name": "暹罗斗鱼",
+      "new_id": "fish_040",
+      "new_name": "粗糙杜父鱼",
+      "scientific_name": "Cottus asperrimus",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_016",
+      "old_name": "霓虹脂鲤",
+      "new_id": "fish_041",
+      "new_name": "肖肖尼杜父鱼",
+      "scientific_name": "Cottus greenei",
+      "population_estimate": 550000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_017",
+      "old_name": "眼斑双锯鱼",
+      "new_id": "fish_042",
+      "new_name": "缘边杜父鱼",
+      "scientific_name": "Cottus marginatus",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_018",
+      "old_name": "黄高鳍刺尾鱼",
+      "new_id": "fish_043",
+      "new_name": "白河泉鱼",
+      "scientific_name": "Crenichthys baileyi",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_019",
+      "old_name": "翻车鱼",
+      "new_id": "fish_044",
+      "new_name": "水晶镖鲈",
+      "scientific_name": "Crystallaria asprella",
+      "population_estimate": 51250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_020",
+      "old_name": "日本鳗鲡",
+      "new_id": "fish_045",
+      "new_name": "奥克马尔吉亮鲦",
+      "scientific_name": "Cyprinella callisema",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_021",
+      "old_name": "大西洋鳕",
+      "new_id": "fish_046",
+      "new_name": "莱昂泉鳉",
+      "scientific_name": "Cyprinodon bovinus",
+      "population_estimate": 6250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_022",
+      "old_name": "太平洋鲱",
+      "new_id": "fish_047",
+      "new_name": "孔乔斯鳉",
+      "scientific_name": "Cyprinodon eximius",
+      "population_estimate": 505000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_023",
+      "old_name": "大西洋沙丁鱼",
+      "new_id": "fish_048",
+      "new_name": "魔鬼河鲦",
+      "scientific_name": "Dionda diaboli",
+      "population_estimate": 51250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_024",
+      "old_name": "中华鲟",
+      "new_id": "fish_049",
+      "new_name": "泉生侏儒太阳鱼",
+      "scientific_name": "Elassoma alabamae",
+      "population_estimate": 6250,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "fish",
+      "old_id": "fish_025",
+      "old_name": "叶海龙",
+      "new_id": "fish_050",
+      "new_name": "帕伦普池鱼",
+      "scientific_name": "Empetrichthys latos",
+      "population_estimate": 55000,
+      "status": "assessment_band_midpoint"
+    },
+    {
+      "category": "bird",
+      "old_id": "bird_004",
+      "old_name": "喜鹊",
+      "new_id": "bird_025",
+      "new_name": "蓝松鸦",
+      "scientific_name": "Cyanocitta cristata",
+      "population_estimate": 17000000,
+      "status": "estimate"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_004",
+      "old_name": "小熊猫",
+      "new_id": "mammal_021",
+      "new_name": "黑犀",
+      "scientific_name": "Diceros bicornis",
+      "population_estimate": 6788,
+      "status": "estimate"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_007",
+      "old_name": "赤狐",
+      "new_id": "mammal_022",
+      "new_name": "白犀",
+      "scientific_name": "Ceratotherium simum",
+      "population_estimate": 15752,
+      "status": "estimate"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_008",
+      "old_name": "北极狐",
+      "new_id": "mammal_023",
+      "new_name": "印度犀",
+      "scientific_name": "Rhinoceros unicornis",
+      "population_estimate": 4075,
+      "status": "estimate"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_009",
+      "old_name": "棕熊",
+      "new_id": "mammal_024",
+      "new_name": "婆罗洲猩猩",
+      "scientific_name": "Pongo pygmaeus",
+      "population_estimate": 104700,
+      "status": "estimate"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_019",
+      "old_name": "宽吻海豚",
+      "new_id": "mammal_025",
+      "new_name": "黑猩猩",
+      "scientific_name": "Pan troglodytes",
+      "population_estimate": 236200,
+      "status": "range_midpoint"
+    },
+    {
+      "category": "mammal",
+      "old_id": "mammal_020",
+      "old_name": "裸鼹鼠",
+      "new_id": "mammal_026",
+      "new_name": "猎豹",
+      "scientific_name": "Acinonyx jubatus",
+      "population_estimate": 6500,
+      "status": "estimate"
+    }
+  ]
+}

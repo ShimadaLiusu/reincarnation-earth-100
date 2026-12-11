@@ -1,0 +1,20 @@
+{
+  "id": "invertebrate_053",
+  "scientific_name": "Nehalennia minuta",
+  "candidates": [
+    {
+      "title": "iNaturalist photo 707422204",
+      "source_url": "https://www.inaturalist.org/observations/386376021",
+      "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707422204/large.jpg",
+      "original_url": "https://www.inaturalist.org/photos/707422204",
+      "author": "Lon Brehmer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Nehalennia minuta; research-grade observation 386376021",
+      "categories": "",
+      "width": 2048,
+      "height": 1282,
+      "mime": "image/jpeg"
+    }
+  ]
+}

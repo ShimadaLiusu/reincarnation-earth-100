@@ -1,0 +1,34 @@
+{
+  "id": "fish_031",
+  "scientific_name": "Eremichthys acros",
+  "candidates": [
+    {
+      "title": "File:Deser dace pic.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deser_dace_pic.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Deser_dace_pic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Deser_dace_pic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Milchang0917",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "Desert dace(illustration by Joseph R, Tomelleri)",
+      "categories": "Cyprinidae|CC-Zero|Endemic fauna|Self-published work|Illustrations of fish|Eremichthys|Fish of Nevada|Eremichthys acros",
+      "width": 723,
+      "height": 427,
+      "mime": "image/png"
+    },
+    {
+      "title": "File:Distribution of Desert dace.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Distribution_of_Desert_dace.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Distribution_of_Desert_dace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Distribution_of_Desert_dace.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Milchang0917",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "U.S. Geological Survey. \"Eremichthys acros (Desert Dace) Distribution.\" Nonindigenous Aquatic Species Database, U.S. Geological Survey, Gainesville, FL. https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=528.",
+      "categories": "CC-Zero|Self-published work|Fish distribution maps",
+      "width": 700,
+      "height": 450,
+      "mime": "image/png"
+    }
+  ]
+}

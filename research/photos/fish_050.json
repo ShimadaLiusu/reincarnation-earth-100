@@ -1,0 +1,34 @@
+{
+  "id": "fish_050",
+  "scientific_name": "Empetrichthys latos",
+  "candidates": [
+    {
+      "title": "File:Empetrichthys latos.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empetrichthys_latos.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Empetrichthys_latos.jpg/250px-Empetrichthys_latos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Empetrichthys_latos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "",
+      "description": "Empetrichthys latos USFWS photo",
+      "categories": "Empetrichthys latos|PD USGS",
+      "width": 330,
+      "height": 232,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Pahrump poolfish.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahrump_poolfish.JPG",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Pahrump_poolfish.JPG/960px-Pahrump_poolfish.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Pahrump_poolfish.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "David Starner",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "The Pahrump poolfish at the refugium at the Desert National Wildlife Range. (The tank has thick, pitted glass, so it was hard to get a good picture.)",
+      "categories": "Empetrichthys latos|GFDL|Taken with Nikon Coolpix L840|Desert National Wildlife Refuge|License migration redundant|Self-published work",
+      "width": 4608,
+      "height": 3456,
+      "mime": "image/jpeg"
+    }
+  ]
+}

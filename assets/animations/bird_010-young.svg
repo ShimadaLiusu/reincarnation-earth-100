@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="大红鹳 · 幼年 · 灰羽探水" style="--period:3.6s"><title>大红鹳 · 幼年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#f5ece7"/><circle cx="338" cy="59" r="26" fill="#e6d6aa"/><path d="M0 216Q95 191 196 218T420 213V280H0Z" fill="#e0e4ce"  /><path d="M0 227Q97 211 204 232T420 225V280H0Z" fill="#d4e3dd"  /><path d="M42 234L49 180M53 236L65 193M358 240L349 191" fill="none" stroke="#a9b49b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="210" cy="230" rx="62" ry="8" fill="#607970" opacity=".1"/><g transform="translate(210 153) scale(0.74)"><g class="as-breathe"><path d="M-5 25V67M17 24L18 66" fill="none" stroke="#9b9e8e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 78l14 0" fill="none" stroke="#a77870" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="-3" rx="46" ry="29" fill="#b2b5ad" /><path d="M-35-8Q-7-5 17 15Q-18 24-35-8" fill="#c7c9bc"  /><g class="as-nod"><path d="M28-14C64-24 12-72 50-88" fill="none" stroke="#b2b5ad" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(52 -89) scale(1.12)"><ellipse cx="0" cy="0" rx="17" ry="15" fill="#b2b5ad" /><path d="M12 3Q36 3 29 24L20 26Q26 13 12 12" fill="#f4e9d4"  /><path d="M27 14Q34 19 29 24L20 26 24 14Z" fill="#414a48"  /><g class="as-blink"><circle cx="5" cy="-3" r="3" fill="#354643"/><circle cx="6" cy="-4" r="0.9" fill="#fffdf6"/></g></g></g></g></g></svg>

@@ -1,0 +1,52 @@
+{
+  "invertebrate_033": {
+    "status": "reference_only",
+    "source_url": "https://www.inaturalist.org/photos/713238319",
+    "taxon_url": "https://www.inaturalist.org/taxa/93858",
+    "image_url": "https://static.inaturalist.org/photos/713238319/medium.jpg",
+    "author": "Dustin Lynch",
+    "license": "All rights reserved",
+    "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+    "checked_at": "2026-12-03"
+  },
+  "invertebrate_038": {
+    "status": "reference_only",
+    "source_url": "https://www.inaturalist.org/photos/699296431",
+    "taxon_url": "https://www.inaturalist.org/taxa/214411",
+    "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699296431/medium.jpg",
+    "author": "Thomas Everest",
+    "license": "cc-by-nc",
+    "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+    "checked_at": "2026-12-03"
+  },
+  "invertebrate_057": {
+    "status": "reference_only",
+    "source_url": "https://www.inaturalist.org/photos/440597560",
+    "taxon_url": "https://www.inaturalist.org/taxa/101213",
+    "image_url": "https://static.inaturalist.org/photos/440597560/medium.jpeg",
+    "author": "Bob Weck",
+    "license": "All rights reserved",
+    "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+    "checked_at": "2026-12-03"
+  },
+  "fish_031": {
+    "status": "reference_only",
+    "source_url": "https://www.inaturalist.org/photos/582287257",
+    "taxon_url": "https://www.inaturalist.org/taxa/100327",
+    "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582287257/medium.jpg",
+    "author": "Yinan Li",
+    "license": "cc-by-nc",
+    "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+    "checked_at": "2026-12-03"
+  },
+  "fish_035": {
+    "status": "reference_only",
+    "source_url": "https://www.inaturalist.org/photos/549667665",
+    "taxon_url": "https://www.inaturalist.org/taxa/93846",
+    "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549667665/medium.jpg",
+    "author": "Kenneth Manole",
+    "license": "cc-by-nc",
+    "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+    "checked_at": "2026-12-03"
+  }
+}

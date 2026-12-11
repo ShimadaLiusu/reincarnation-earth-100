@@ -1,0 +1,54 @@
+{
+  "id": 520988,
+  "rank": "species",
+  "rank_level": 10,
+  "iconic_taxon_id": 47158,
+  "ancestor_ids": [
+    48460,
+    1,
+    47120,
+    372739,
+    47158,
+    184884,
+    47792,
+    47927,
+    1317178,
+    51128,
+    520943,
+    520988
+  ],
+  "is_active": true,
+  "name": "Stenogomphurus consanguis",
+  "parent_id": 520943,
+  "ancestry": "48460/1/47120/372739/47158/184884/47792/47927/1317178/51128/520943",
+  "extinct": false,
+  "provisional": false,
+  "default_photo": {
+    "id": 271309,
+    "license_code": "cc-by-nc",
+    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271309/square.jpg",
+    "original_dimensions": {
+      "height": 666,
+      "width": 1000
+    },
+    "flags": [],
+    "attribution_name": "Greg Lasley",
+    "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271309/square.jpg",
+    "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271309/medium.jpg"
+  },
+  "taxon_changes_count": 1,
+  "taxon_schemes_count": 2,
+  "observations_count": 46,
+  "flag_counts": {
+    "resolved": 0,
+    "unresolved": 0
+  },
+  "current_synonymous_taxon_ids": null,
+  "atlas_id": null,
+  "complete_species_count": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Stenogomphurus_consanguis",
+  "matched_term": "Stenogomphurus consanguis",
+  "iconic_taxon_name": "Insecta",
+  "preferred_common_name": "Cherokee Clubtail"
+}

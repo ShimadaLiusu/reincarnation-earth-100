@@ -1,0 +1,3203 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "endOfRecords": true,
+  "count": 10,
+  "results": [
+    {
+      "key": 5188121735,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:42:33.418+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277156/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/516277156",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "516277156",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-06-05T20:40:25Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277188/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/516277188",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "516277188",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-06-05T20:40:25Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277210/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/516277210",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "516277210",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-06-05T20:40:25Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277224/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/516277224",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "516277224",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-06-05T20:40:25Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2025-06-05T20:46:21",
+      "decimalLatitude": 42.795243,
+      "decimalLongitude": -114.867293,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.24_1",
+          "name": "Gooding"
+        }
+      },
+      "year": 2025,
+      "month": 6,
+      "day": 5,
+      "eventDate": "2025-06-05T14:40:25",
+      "startDayOfYear": 156,
+      "endDayOfYear": 156,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-02-17T02:50:00.000+00:00",
+      "lastInterpreted": "2026-11-26T11:42:33.418+00:00",
+      "references": "https://www.inaturalist.org/observations/287142061",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "287142061"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/516277156",
+          "created": "2025-06-05T20:40:25.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277156/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/516277188",
+          "created": "2025-06-05T20:40:25.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277188/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/516277210",
+          "created": "2025-06-05T20:40:25.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277210/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/516277224",
+          "created": "2025-06-05T20:40:25.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277224/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "sage-animals",
+      "identifiedBy": "sage-animals",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "sage-animals",
+      "identifier": "287142061",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m to protect threatened taxon",
+      "http://unknown.org/nick": "sage-animals",
+      "verbatimEventDate": "2025-06-05 14:40:25-06:00",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "5188121735",
+      "occurrenceID": "https://www.inaturalist.org/observations/287142061",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "287142061",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "14:40:25-06:00",
+      "identificationID": "644116692"
+    },
+    {
+      "key": 5231082741,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T10:57:55.214+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277703/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/516277703",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "516277703",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-06-05T20:43:54Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2025-06-05T20:47:33",
+      "decimalLatitude": 42.783987,
+      "decimalLongitude": -114.878156,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.24_1",
+          "name": "Gooding"
+        }
+      },
+      "year": 2025,
+      "month": 6,
+      "day": 5,
+      "eventDate": "2025-06-05T14:43:54",
+      "startDayOfYear": 156,
+      "endDayOfYear": 156,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-03-25T16:51:44.000+00:00",
+      "lastInterpreted": "2026-11-26T10:57:55.214+00:00",
+      "references": "https://www.inaturalist.org/observations/287142375",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "287142375"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/516277703",
+          "created": "2025-06-05T20:43:54.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/516277703/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "sage-animals",
+      "identifiedBy": "sage-animals",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "sage-animals",
+      "identifier": "287142375",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m to protect threatened taxon",
+      "http://unknown.org/nick": "sage-animals",
+      "verbatimEventDate": "2025-06-05 14:43:54-06:00",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "5231082741",
+      "occurrenceID": "https://www.inaturalist.org/observations/287142375",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "287142375",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "14:43:54-06:00",
+      "identificationID": "644117262"
+    },
+    {
+      "key": 6159397332,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:01:06.280+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/547114586/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/547114586",
+            "http://purl.org/dc/terms/rightsHolder": "sage-animals",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "547114586",
+            "http://purl.org/dc/terms/creator": "sage-animals",
+            "http://purl.org/dc/terms/created": "2025-08-03T21:16:37Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2025-08-03T21:20:41",
+      "decimalLatitude": 42.715479,
+      "decimalLongitude": -114.819876,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.24_1",
+          "name": "Gooding"
+        }
+      },
+      "year": 2025,
+      "month": 8,
+      "day": 3,
+      "eventDate": "2025-08-03T15:16:37",
+      "startDayOfYear": 215,
+      "endDayOfYear": 215,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-02-17T02:49:50.000+00:00",
+      "lastInterpreted": "2026-11-26T11:01:06.280+00:00",
+      "references": "https://www.inaturalist.org/observations/303542058",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "303542058"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/547114586",
+          "created": "2025-08-03T21:16:37.000+00:00",
+          "creator": "sage-animals",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "sage-animals",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/547114586/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "sage-animals",
+      "identifiedBy": "sage-animals",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "sage-animals",
+      "identifier": "303542058",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m to protect threatened taxon",
+      "http://unknown.org/nick": "sage-animals",
+      "verbatimEventDate": "2025-08-03 15:16:37-06:00",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "6159397332",
+      "occurrenceID": "https://www.inaturalist.org/observations/303542058",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "303542058",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "15:16:37-06:00",
+      "identificationID": "675973769"
+    },
+    {
+      "key": 5867885272,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:20:48.427+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/581190450/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/581190450",
+            "http://purl.org/dc/terms/rightsHolder": "Bradley Rasmussen",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "581190450",
+            "http://purl.org/dc/terms/creator": "Bradley Rasmussen",
+            "http://purl.org/dc/terms/created": "2025-10-17T02:32:16-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2025-10-17T07:14:29",
+      "decimalLatitude": 42.628446,
+      "decimalLongitude": -114.857034,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.42_1",
+          "name": "Twin Falls"
+        }
+      },
+      "year": 2025,
+      "month": 10,
+      "day": 17,
+      "eventDate": "2025-10-17T02:32:16",
+      "startDayOfYear": 290,
+      "endDayOfYear": 290,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-02-17T02:49:45.000+00:00",
+      "lastInterpreted": "2026-11-26T11:20:48.427+00:00",
+      "references": "https://www.inaturalist.org/observations/321368359",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "321368359"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/581190450",
+          "created": "2025-10-17T09:32:16.000+00:00",
+          "creator": "Bradley Rasmussen",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Bradley Rasmussen",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/581190450/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "Bradley Rasmussen",
+      "identifiedBy": "Bradley Rasmussen",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Bradley Rasmussen",
+      "identifier": "321368359",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m at the request of the observer",
+      "http://unknown.org/nick": "bradleyfishes",
+      "verbatimEventDate": "2025-10-17 02:32:16",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "5867885272",
+      "occurrenceID": "https://www.inaturalist.org/observations/321368359",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "321368359",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "02:32:16-06:00",
+      "identificationID": "713341681"
+    },
+    {
+      "key": 5176335403,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T10:56:09.325+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/338951293/original.jpeg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/338951293",
+            "http://purl.org/dc/terms/rightsHolder": "bgmooaz",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "338951293",
+            "http://purl.org/dc/terms/creator": "bgmooaz",
+            "http://purl.org/dc/terms/created": "2023-07-19T16:10:49Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2023-12-04T04:15:01",
+      "decimalLatitude": 42.666325,
+      "decimalLongitude": -114.837219,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.42_1",
+          "name": "Twin Falls"
+        }
+      },
+      "year": 2023,
+      "month": 7,
+      "day": 19,
+      "eventDate": "2023-07-19T10:10:49",
+      "startDayOfYear": 200,
+      "endDayOfYear": 200,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-02-17T02:50:05.000+00:00",
+      "lastInterpreted": "2026-11-26T10:56:09.325+00:00",
+      "references": "https://www.inaturalist.org/observations/193004675",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "193004675"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/338951293",
+          "created": "2023-07-19T16:10:49.000+00:00",
+          "creator": "bgmooaz",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "bgmooaz",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/338951293/original.jpeg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "bgmooaz",
+      "identifiedBy": "bgmooaz",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "bgmooaz",
+      "identifier": "193004675",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m at the request of the observer",
+      "http://unknown.org/nick": "bgmooaz",
+      "verbatimEventDate": "2023-07-19 10:10:49",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "5176335403",
+      "occurrenceID": "https://www.inaturalist.org/observations/193004675",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "193004675",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "10:10:49-06:00",
+      "identificationID": "432175016"
+    },
+    {
+      "key": 4945881773,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T10:29:44.097+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/387441552/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/387441552",
+            "http://purl.org/dc/terms/rightsHolder": "IHUNTA",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "387441552",
+            "http://purl.org/dc/terms/creator": "IHUNTA",
+            "http://purl.org/dc/terms/created": "2023-09-04T22:20:20Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/387441616/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/387441616",
+            "http://purl.org/dc/terms/rightsHolder": "IHUNTA",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "387441616",
+            "http://purl.org/dc/terms/creator": "IHUNTA",
+            "http://purl.org/dc/terms/created": "2023-09-04T22:20:20Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2024-05-28T16:30:10",
+      "decimalLatitude": 42.672022,
+      "decimalLongitude": -114.91071,
+      "coordinateUncertaintyInMeters": 27599.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.42_1",
+          "name": "Twin Falls"
+        }
+      },
+      "year": 2023,
+      "month": 9,
+      "day": 4,
+      "eventDate": "2023-09-04T16:20:20",
+      "startDayOfYear": 247,
+      "endDayOfYear": 247,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-02-17T02:49:40.000+00:00",
+      "lastInterpreted": "2026-11-26T10:29:44.097+00:00",
+      "references": "https://www.inaturalist.org/observations/218923002",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "218923002"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/387441552",
+          "created": "2023-09-04T22:20:20.000+00:00",
+          "creator": "IHUNTA",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "IHUNTA",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/387441552/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/387441616",
+          "created": "2023-09-04T22:20:20.000+00:00",
+          "creator": "IHUNTA",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "IHUNTA",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/387441616/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "IHUNTA",
+      "identifiedBy": "IHUNTA",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "IHUNTA",
+      "identifier": "218923002",
+      "informationWithheld": "Coordinate uncertainty increased to 27599m to protect threatened taxon",
+      "http://unknown.org/nick": "ihunta",
+      "verbatimEventDate": "2023-09-04 16:20:20-06:00",
+      "http://unknown.org/crawl_attempt": "617",
+      "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "4945881773",
+      "occurrenceID": "https://www.inaturalist.org/observations/218923002",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "218923002",
+      "institutionCode": "iNaturalist",
+      "vitality": "alive",
+      "eventTime": "16:20:20-06:00",
+      "occurrenceRemarks": "Found in Box Canyon at the trail swimming hole. 42.70662° N, 114.81611° W",
+      "identificationID": "493435949"
+    },
+    {
+      "key": 6187963294,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:22:28.771+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269372/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633269372",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633269372",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T13:00:39-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269276/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633269276",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633269276",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T13:00:25-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269363/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633269363",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633269363",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T13:00:30-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2026-04-04T19:14:09",
+      "decimalLatitude": 42.833844,
+      "decimalLongitude": -114.82069,
+      "coordinateUncertaintyInMeters": 27568.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.24_1",
+          "name": "Gooding"
+        }
+      },
+      "year": 2018,
+      "month": 8,
+      "day": 7,
+      "eventDate": "2018-08-07T13:00",
+      "startDayOfYear": 219,
+      "endDayOfYear": 219,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-04-06T01:05:28.000+00:00",
+      "lastInterpreted": "2026-11-26T11:22:28.771+00:00",
+      "references": "https://www.inaturalist.org/observations/347329274",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "347329274"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633269372",
+          "created": "2018-08-07T20:00:39.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269372/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633269276",
+          "created": "2018-08-07T20:00:25.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269276/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633269363",
+          "created": "2018-08-07T20:00:30.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269363/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "Moses J. Michelsohn",
+      "identifiedBy": "Moses J. Michelsohn",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Moses J. Michelsohn",
+      "identifier": "347329274",
+      "informationWithheld": "Coordinate uncertainty increased to 27568m at the request of the observer",
+      "http://unknown.org/nick": "pecosvalleydiamond",
+      "verbatimEventDate": "2018/08/07 1:00 PM",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "6187963294",
+      "occurrenceID": "https://www.inaturalist.org/observations/347329274",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "347329274",
+      "institutionCode": "iNaturalist",
+      "eventTime": "13:00:00-06:00",
+      "identificationID": "783816742"
+    },
+    {
+      "key": 6188346019,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:43:19.604+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269089/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633269089",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633269089",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T12:58:08-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269007/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633269007",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633269007",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T12:57:49-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2026-04-04T19:14:08",
+      "decimalLatitude": 42.901069,
+      "decimalLongitude": -114.87208,
+      "coordinateUncertaintyInMeters": 27568.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.24_1",
+          "name": "Gooding"
+        }
+      },
+      "year": 2018,
+      "month": 8,
+      "day": 7,
+      "eventDate": "2018-08-07T12:58",
+      "startDayOfYear": 219,
+      "endDayOfYear": 219,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-04-06T01:11:10.000+00:00",
+      "lastInterpreted": "2026-11-26T11:43:19.604+00:00",
+      "references": "https://www.inaturalist.org/observations/347329266",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "347329266"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633269089",
+          "created": "2018-08-07T19:58:08.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269089/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633269007",
+          "created": "2018-08-07T19:57:49.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633269007/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "Moses J. Michelsohn",
+      "identifiedBy": "Moses J. Michelsohn",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Moses J. Michelsohn",
+      "identifier": "347329266",
+      "informationWithheld": "Coordinate uncertainty increased to 27568m at the request of the observer",
+      "http://unknown.org/nick": "pecosvalleydiamond",
+      "verbatimEventDate": "2018/08/07 12:58 PM",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "6188346019",
+      "occurrenceID": "https://www.inaturalist.org/observations/347329266",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "347329266",
+      "institutionCode": "iNaturalist",
+      "eventTime": "12:58:00-06:00",
+      "identificationID": "783816728"
+    },
+    {
+      "key": 6188515739,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:22:33.813+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633268830/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633268830",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633268830",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T12:57:39-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633268852/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/633268852",
+            "http://purl.org/dc/terms/rightsHolder": "Moses J. Michelsohn",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "633268852",
+            "http://purl.org/dc/terms/creator": "Moses J. Michelsohn",
+            "http://purl.org/dc/terms/created": "2018-08-07T12:57:45-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2026-04-04T19:14:07",
+      "decimalLatitude": 42.859211,
+      "decimalLongitude": -114.921731,
+      "coordinateUncertaintyInMeters": 27568.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Idaho",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.13_1",
+          "name": "Idaho"
+        },
+        "level2": {
+          "gid": "USA.13.42_1",
+          "name": "Twin Falls"
+        }
+      },
+      "year": 2018,
+      "month": 8,
+      "day": 7,
+      "eventDate": "2018-08-07T12:57",
+      "startDayOfYear": 219,
+      "endDayOfYear": 219,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-04-06T01:11:14.000+00:00",
+      "lastInterpreted": "2026-11-26T11:22:33.813+00:00",
+      "references": "https://www.inaturalist.org/observations/347329261",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "347329261"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633268830",
+          "created": "2018-08-07T19:57:39.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633268830/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/633268852",
+          "created": "2018-08-07T19:57:45.000+00:00",
+          "creator": "Moses J. Michelsohn",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Moses J. Michelsohn",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/633268852/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "Moses J. Michelsohn",
+      "identifiedBy": "Moses J. Michelsohn",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Moses J. Michelsohn",
+      "identifier": "347329261",
+      "informationWithheld": "Coordinate uncertainty increased to 27568m at the request of the observer",
+      "http://unknown.org/nick": "pecosvalleydiamond",
+      "verbatimEventDate": "2018/08/07 12:57 PM",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Idaho, US",
+      "gbifID": "6188515739",
+      "occurrenceID": "https://www.inaturalist.org/observations/347329261",
+      "taxonID": "98569",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "347329261",
+      "institutionCode": "iNaturalist",
+      "eventTime": "12:57:00-06:00",
+      "identificationID": "783816716"
+    },
+    {
+      "key": 2266146596,
+      "datasetKey": "93c707dc-4708-47fc-93d8-424702116442",
+      "publishingOrgKey": "927f1e70-cf74-11d8-bf68-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "0479d6b2-a4f4-4307-8346-0b80e8c88c66",
+        "1f2c0cbe-40df-43f6-ba07-e76133e78c31"
+      ],
+      "installationKey": "998fa743-e3d2-41bd-8cd3-754e22581224",
+      "hostingOrganizationKey": "927f1e70-cf74-11d8-bf68-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-03T19:37:39.615+00:00",
+      "lastParsed": "2026-11-06T02:20:15.137+00:00",
+      "crawlId": 369,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_lg.jpg",
+            "http://ns.adobe.com/xap/1.0/rights/Owner": "bellfishes",
+            "http://ns.adobe.com/xap/1.0/MetadataDate": "2016-09-13 15:59:57",
+            "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://bellatlas.umn.edu/collections/individual/index.php?occid=230492",
+            "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:65975dd0-80a5-4a8d-9edd-f64360794214",
+            "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_tn.jpg",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "Users are required to adhere to Bell Museum collections policy. Questions may be directed to the curator in charge.",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_lg.jpg",
+            "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+            "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426.jpg",
+            "http://purl.org/dc/terms/rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC0 1.0 (Public-domain)",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ],
+        "http://rs.tdwg.org/dwc/terms/Identification": [
+          {
+            "http://rs.tdwg.org/dwc/terms/specificEpithet": "greenei",
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus greenei",
+            "http://purl.org/dc/terms/modified": "2025-04-02 14:14:43",
+            "http://portal.idigbio.org/terms/recordID": "53e2210e-6979-4070-80b6-e58f7e982f8e",
+            "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+            "http://rs.tdwg.org/dwc/terms/genus": "Cottus",
+            "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "YYGZ",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYGZ",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "acceptedUsage": {
+            "key": "2334127",
+            "name": "Cottus greenei (Gilbert & Culver, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Gilbert & Culver, 1898)",
+            "genericName": "Cottus",
+            "specificEpithet": "greenei",
+            "formattedName": "<i>Cottus</i> <i>greenei</i> (Gilbert & Culver, 1898)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334127",
+              "name": "Cottus greenei",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334127,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334127,
+      "acceptedTaxonKey": 2334127,
+      "scientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "scientificNameAuthorship": "(Gilbert & Culver, 1898)",
+      "acceptedScientificName": "Cottus greenei (Gilbert & Culver, 1898)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus greenei",
+      "genericName": "Cottus",
+      "specificEpithet": "greenei",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "stateProvince": "Undefined",
+      "gadm": {},
+      "issues": [
+        "TAXON_ID_NOT_FOUND",
+        "AMBIGUOUS_COLLECTION"
+      ],
+      "modified": "2025-04-10T13:39:52.000+00:00",
+      "lastInterpreted": "2026-11-06T02:20:15.137+00:00",
+      "references": "https://bellatlas.umn.edu/collections/individual/index.php?occid=230492",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "230492"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "rightsHolder": "bellfishes",
+          "identifier": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_lg.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "283b0179-5657-4959-9547-a64470481c77",
+      "isInCluster": false,
+      "recordedBy": "no data",
+      "preparations": "70% Ethanol - 2",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "ZZ",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "country": "unknown or invalid",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Bell Museum, University of Minnesota",
+      "identifier": "230492",
+      "http://unknown.org/crawl_attempt": "369",
+      "http://unknown.org/recordID": "90f253ae-6413-11e3-81f0-12313d0829ba",
+      "locality": "no data",
+      "county": "Undefined",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "Fishes",
+      "gbifID": "2266146596",
+      "occurrenceID": "90f253ae-6413-11e3-81f0-12313d0829ba",
+      "taxonID": "14087",
+      "catalogNumber": "18426",
+      "institutionCode": "JFBM",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrenceRemarks": "\"locality unknown. Found with Pacific Grove collections of 1900. Pacific Grove, Monterey County, California.\"",
+      "accessRights": "Users are required to adhere to Bell Museum collections policy. Questions may be directed to the curator in charge.",
+      "collectionID": "9aa052ca-6413-11e3-81f0-12313d0829ba"
+    }
+  ],
+  "facets": []
+}

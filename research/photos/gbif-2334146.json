@@ -1,0 +1,1545 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "endOfRecords": true,
+  "count": 5,
+  "results": [
+    {
+      "key": 4453771886,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:58:31.953+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527848/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/336527848",
+            "http://purl.org/dc/terms/rightsHolder": "IHUNTA",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "336527848",
+            "http://purl.org/dc/terms/creator": "IHUNTA",
+            "http://purl.org/dc/terms/created": "2023-09-03T20:45:01Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527860/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/336527860",
+            "http://purl.org/dc/terms/rightsHolder": "IHUNTA",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "336527860",
+            "http://purl.org/dc/terms/creator": "IHUNTA",
+            "http://purl.org/dc/terms/created": "2023-09-03T20:45:01Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527891/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/336527891",
+            "http://purl.org/dc/terms/rightsHolder": "IHUNTA",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "336527891",
+            "http://purl.org/dc/terms/creator": "IHUNTA",
+            "http://purl.org/dc/terms/created": "2023-09-03T20:45:01Z",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "acceptedUsage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYJK",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "acceptedUsage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334146",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334146,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334146,
+      "acceptedTaxonKey": 2334146,
+      "scientificName": "Cottus marginatus (Bean, 1881)",
+      "scientificNameAuthorship": "(Bean, 1881)",
+      "acceptedScientificName": "Cottus marginatus (Bean, 1881)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus marginatus",
+      "genericName": "Cottus",
+      "specificEpithet": "marginatus",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "dateIdentified": "2023-11-22T19:25:19",
+      "decimalLatitude": 45.590246,
+      "decimalLongitude": -118.675198,
+      "coordinateUncertaintyInMeters": 27158.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Oregon",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.38_1",
+          "name": "Oregon"
+        },
+        "level2": {
+          "gid": "USA.38.30_1",
+          "name": "Umatilla"
+        }
+      },
+      "year": 2023,
+      "month": 9,
+      "day": 3,
+      "eventDate": "2023-09-03T13:45:01",
+      "startDayOfYear": 246,
+      "endDayOfYear": 246,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-03-05T21:00:38.000+00:00",
+      "lastInterpreted": "2026-11-26T11:58:31.953+00:00",
+      "references": "https://www.inaturalist.org/observations/191782238",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "191782238"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/336527848",
+          "created": "2023-09-03T20:45:01.000+00:00",
+          "creator": "IHUNTA",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "IHUNTA",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527848/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/336527860",
+          "created": "2023-09-03T20:45:01.000+00:00",
+          "creator": "IHUNTA",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "IHUNTA",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527860/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/336527891",
+          "created": "2023-09-03T20:45:01.000+00:00",
+          "creator": "IHUNTA",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "IHUNTA",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/336527891/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "IHUNTA",
+      "identifiedBy": "IHUNTA",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "IHUNTA",
+      "identifier": "191782238",
+      "informationWithheld": "Coordinate uncertainty increased to 27158m to protect threatened taxon",
+      "http://unknown.org/nick": "ihunta",
+      "verbatimEventDate": "2023-09-03 13:45:01-07:00",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Umatilla County, US-OR, US",
+      "gbifID": "4453771886",
+      "occurrenceID": "https://www.inaturalist.org/observations/191782238",
+      "taxonID": "98576",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "191782238",
+      "institutionCode": "iNaturalist",
+      "eventTime": "13:45:01-07:00",
+      "occurrenceRemarks": "Blind casted from on top the bridge. 45.50672 N, -118.69619 W",
+      "identificationID": "428999863"
+    },
+    {
+      "key": 1055560746,
+      "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+      "publishingOrgKey": "19456090-b49a-11d8-abeb-b8a03c50a862",
+      "networkKeys": [
+        "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "60277b56-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "19456090-b49a-11d8-abeb-b8a03c50a862",
+      "publishingCountry": "GB",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-19T00:44:08.790+00:00",
+      "lastParsed": "2026-11-19T12:30:18.591+00:00",
+      "crawlId": 512,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/identifier": "https://data.nhm.ac.uk/media/92eef40f-42be-43fa-bec5-40d2800665f6",
+            "http://purl.org/dc/terms/title": "Zoology Accessions Register: Reptiles & Fishes: 1878 - 1892: page 142",
+            "http://purl.org/dc/terms/rightsHolder": "The Trustees of the Natural History Museum, London",
+            "http://purl.org/dc/terms/created": "2003-08-20T10:48:34+00:00",
+            "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/identifier": "https://data.nhm.ac.uk/media/ec694c0f-de46-4f41-a5f3-2c0202c54a00",
+            "http://purl.org/dc/terms/title": "Zoology Accessions Register: Reptiles & Fishes: 1878 - 1892: page 148",
+            "http://purl.org/dc/terms/rightsHolder": "The Trustees of the Natural History Museum, London",
+            "http://purl.org/dc/terms/created": "2003-08-20T10:48:34+00:00",
+            "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 1,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "acceptedUsage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYJK",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_MATCH_FUZZY"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "acceptedUsage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334146",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_MATCH_FUZZY"
+          ]
+        }
+      },
+      "taxonKey": 2334146,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334146,
+      "acceptedTaxonKey": 2334146,
+      "scientificName": "Cottus marginatus (Bean, 1881)",
+      "scientificNameAuthorship": "(Bean, 1881)",
+      "acceptedScientificName": "Cottus marginatus (Bean, 1881)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus marginatus",
+      "genericName": "Cottus",
+      "specificEpithet": "marginatus",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Washington",
+      "gadm": {},
+      "waterBody": "Walla-Walla",
+      "higherGeography": "North America; United States; Washington; Walla Walla",
+      "issues": [
+        "TAXON_MATCH_FUZZY",
+        "INSTITUTION_MATCH_FUZZY",
+        "INSTITUTION_COLLECTION_MISMATCH"
+      ],
+      "modified": "2021-02-01T10:22:03.000+00:00",
+      "lastInterpreted": "2026-11-19T12:30:18.591+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "3111068"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Zoology Accessions Register: Reptiles & Fishes: 1878 - 1892: page 142",
+          "created": "2003-08-20T10:48:34.000+00:00",
+          "license": "http://creativecommons.org/licenses/by/4.0/",
+          "rightsHolder": "The Trustees of the Natural History Museum, London",
+          "identifier": "https://data.nhm.ac.uk/media/92eef40f-42be-43fa-bec5-40d2800665f6"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Zoology Accessions Register: Reptiles & Fishes: 1878 - 1892: page 148",
+          "created": "2003-08-20T10:48:34.000+00:00",
+          "license": "http://creativecommons.org/licenses/by/4.0/",
+          "rightsHolder": "The Trustees of the Natural History Museum, London",
+          "identifier": "https://data.nhm.ac.uk/media/ec694c0f-de46-4f41-a5f3-2c0202c54a00"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "1d808a7c-1f9e-4379-9616-edb749ecf10e",
+      "isInCluster": false,
+      "otherCatalogNumbers": "NHMUK:ecatalogue:3111068",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "EUROPE",
+      "identifier": "3111068",
+      "http://unknown.org/crawl_attempt": "513",
+      "dynamicProperties": "{\"subDepartment\": \"LS Fish\", \"created\": \"2003-06-20T13:22:52+00:00\", \"determinationNames\": \"Cottus marginata\", \"gbifID\": \"1055560746\", \"gbifIssue\": \"MODIFIED_DATE_INVALID | TAXON_MATCH_FUZZY | INSTITUTION_MATCH_FUZZY | INSTITUTION_COLLECTION_MISMATCH | MULTIMEDIA_DATE_INVALID\", \"associatedMediaCount\": 2, \"barcode\": \"013184532\", \"preservative\": null, \"determinationFiledAs\": \"Yes\", \"project\": null, \"donorName\": \"Smithsonian Institution\", \"collectionKind\": null, \"registrationCode\": \"RE03\", \"chronostratigraphy\": null, \"kindOfCollection\": null, \"kindOfObject\": null, \"lithostratigraphy\": null, \"catalogueDescription\": null, \"expedition\": null, \"collectionName\": null, \"plantDescription\": null, \"vessel\": null, \"clutchSize\": null, \"exsiccata\": null, \"exsiccataNumber\": null, \"setMark\": null, \"currentScientificName\": null, \"suborder\": null, \"superfamily\": null, \"subfamily\": null, \"partType\": null, \"populationCode\": null, \"observedWeight\": null, \"preparationType\": null, \"resuspendedIn\": null, \"extractionMethod\": null, \"totalVolume\": null, \"mine\": null, \"mineralComplex\": null}",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "ZOO",
+      "gbifID": "1055560746",
+      "occurrenceID": "e3f0d3fe-8658-44d3-b9f6-e9e4e252100a",
+      "http://unknown.org/code": "NHMUK",
+      "http://unknown.org/conceptualSchema": "http://bnhm.berkeley.edu/DwC/bnhm_dc2_schema.xsd",
+      "catalogNumber": "1883.12.14.49",
+      "institutionCode": "NHMUK",
+      "http://unknown.org/maxSearchResponseRecords": "10000",
+      "higherClassification": "Actinopterygii; Scorpaeniformes; Cottoidei; Cottidae"
+    },
+    {
+      "key": 1319409914,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:06:12.055+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Uranidea marginata",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3185cff98-1286-4dfe-93e7-159204188303",
+            "http://purl.org/dc/terms/title": "Uranidea marginata RAD112143-002",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "6080",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4935",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11031020&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Uranidea marginata",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m34cd08e2a-0f86-4b57-8ff9-8112e5321e91",
+            "http://purl.org/dc/terms/title": "Uranidea marginata RAD112143-001",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "6025",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4848",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11031019&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 8,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "7DNNQ",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYJK",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334147",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334146",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        }
+      },
+      "taxonKey": 2334147,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334146,
+      "acceptedTaxonKey": 2334146,
+      "scientificName": "Uranidea marginata Bean, 1881",
+      "scientificNameAuthorship": "Bean, 1881",
+      "acceptedScientificName": "Cottus marginatus (Bean, 1881)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus marginatus",
+      "genericName": "Uranidea",
+      "specificEpithet": "marginata",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "SYNONYM",
+      "iucnRedListCategory": "NE",
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Washington",
+      "gadm": {},
+      "higherGeography": "North America, United States, Washington",
+      "typeStatus": "Type",
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2026-10-14T13:27:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:06:12.055+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/361a45559-a2ba-426c-9767-c39bdc7ba152"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Uranidea marginata RAD112143-002",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11031020&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Uranidea marginata RAD112143-001",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11031019&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "fc904fab-a33c-4ca8-bd23-698ddb026f26",
+      "isInCluster": true,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "C. Bendire",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/361a45559-a2ba-426c-9767-c39bdc7ba152",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "0000 00 00 - 0000 00 00",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Tributary of Walla Walla River",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "FISH",
+      "gbifID": "1319409914",
+      "occurrenceID": "http://n2t.net/ark:/65665/361a45559-a2ba-426c-9767-c39bdc7ba152",
+      "catalogNumber": "USNM 24197",
+      "institutionCode": "USNM",
+      "occurrenceRemarks": "009 specs. previously listed in ledger.",
+      "higherClassification": "Animalia, Chordata, Vertebrata, Osteichthyes, Actinopterygii, Neopterygii, Acanthopterygii, Scorpaeniformes, Cottoidei, Cottidae",
+      "collectionID": "urn:uuid:09c9cf5f-f5d3-48cc-b5c8-cd9b9fbd631f"
+    },
+    {
+      "key": 1319832293,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:07:49.251+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Uranidea marginata",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3185cff98-1286-4dfe-93e7-159204188303",
+            "http://purl.org/dc/terms/title": "Uranidea marginata RAD112143-002",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "6080",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4935",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11031020&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Uranidea marginata",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m34cd08e2a-0f86-4b57-8ff9-8112e5321e91",
+            "http://purl.org/dc/terms/title": "Uranidea marginata RAD112143-001",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "6025",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4848",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11031019&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "MACHINE_OBSERVATION",
+      "individualCount": 2,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "7DNNQ",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYJK",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334147",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334146",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        }
+      },
+      "taxonKey": 2334147,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334146,
+      "acceptedTaxonKey": 2334146,
+      "scientificName": "Uranidea marginata Bean, 1881",
+      "scientificNameAuthorship": "Bean, 1881",
+      "acceptedScientificName": "Cottus marginatus (Bean, 1881)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus marginatus",
+      "genericName": "Uranidea",
+      "specificEpithet": "marginata",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "SYNONYM",
+      "iucnRedListCategory": "NE",
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Washington",
+      "gadm": {},
+      "higherGeography": "North America, United States, Washington",
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2018-10-25T14:18:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:07:49.251+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/374548f50-ea6e-4f88-8281-ab6445b87ec8"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Uranidea marginata RAD112143-002",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11031020&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Uranidea marginata RAD112143-001",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11031019&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "C. Bendire",
+      "preparations": "Polyester",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/374548f50-ea6e-4f88-8281-ab6445b87ec8",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "0000 00 00 - 0000 00 00",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Tributary of Walla Walla River",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "FISH",
+      "gbifID": "1319832293",
+      "occurrenceID": "http://n2t.net/ark:/65665/374548f50-ea6e-4f88-8281-ab6445b87ec8",
+      "catalogNumber": "USNM RAD112143",
+      "institutionCode": "USNM",
+      "occurrenceRemarks": "Radiograph is of a type; The Smithsonian NMNH Division of Fishes uses the convention of maintaining the original species name for type specimens designated at the time of description. The currently accepted name for this species is Cottus marginatus.",
+      "higherClassification": "Animalia, Chordata, Vertebrata, Osteichthyes, Actinopterygii, Neopterygii, Acanthopterygii, Scorpaeniformes, Cottoidei, Cottidae",
+      "collectionID": "urn:uuid:09c9cf5f-f5d3-48cc-b5c8-cd9b9fbd631f"
+    },
+    {
+      "key": 3426452401,
+      "datasetKey": "5d6c10bd-ea31-4363-8b79-58c96d859f5b",
+      "publishingOrgKey": "66522820-055c-11d8-b84e-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "8e30b684-6a54-4aba-aa73-66201c2c736e",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e",
+        "2b7c7b4f-4d4f-40d3-94de-c28b6fa054a6"
+      ],
+      "installationKey": "a43950ae-eb88-4ef4-bfff-43bcf12885ad",
+      "hostingOrganizationKey": "66522820-055c-11d8-b84e-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-11-30T22:38:06.277+00:00",
+      "lastParsed": "2026-11-30T22:43:04.675+00:00",
+      "crawlId": 728,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/identifier": "https://ibss-images.calacademy.org/static/ichthyology/originals/2e/b6/2eb6e760-5a51-4da7-b5c6-0756c5c580b0.jpg",
+            "http://purl.org/dc/terms/title": "101953-r",
+            "http://purl.org/dc/terms/description": "radiograph of CAS-SU 1953",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/identifier": "https://ibss-images.calacademy.org/static/ichthyology/originals/f1/f6/f1f6d6c0-0f9b-44f3-9538-30605618e687.jpg",
+            "http://purl.org/dc/terms/title": "101953-p",
+            "http://purl.org/dc/terms/description": "photograph of CAS-SU 1953",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 1,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "7DNNQ",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "YYJK",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYJK",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334147",
+            "name": "Uranidea marginata Bean, 1881",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Bean, 1881",
+            "genericName": "Uranidea",
+            "specificEpithet": "marginata",
+            "formattedName": "<i>Uranidea</i> <i>marginata</i> Bean, 1881"
+          },
+          "acceptedUsage": {
+            "key": "2334146",
+            "name": "Cottus marginatus (Bean, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(Bean, 1881)",
+            "genericName": "Cottus",
+            "specificEpithet": "marginatus",
+            "formattedName": "<i>Cottus</i> <i>marginatus</i> (Bean, 1881)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334146",
+              "name": "Cottus marginatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        }
+      },
+      "taxonKey": 2334147,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334146,
+      "acceptedTaxonKey": 2334146,
+      "scientificName": "Uranidea marginata Bean, 1881",
+      "scientificNameAuthorship": "Bean, 1881",
+      "acceptedScientificName": "Cottus marginatus (Bean, 1881)",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus marginatus",
+      "genericName": "Uranidea",
+      "specificEpithet": "marginata",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "SYNONYM",
+      "iucnRedListCategory": "NE",
+      "dateIdentified": "1881-01-01T00:00:00",
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Washington",
+      "gadm": {},
+      "higherGeography": "North America, United States",
+      "typeStatus": "Syntype",
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "1999-06-23T00:00:00.000+00:00",
+      "lastInterpreted": "2026-11-30T22:43:04.675+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "urn:catalog:CAS:SU(ICH):1953"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "101953-r",
+          "description": "radiograph of CAS-SU 1953",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://ibss-images.calacademy.org/static/ichthyology/originals/2e/b6/2eb6e760-5a51-4da7-b5c6-0756c5c580b0.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "101953-p",
+          "description": "photograph of CAS-SU 1953",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://ibss-images.calacademy.org/static/ichthyology/originals/f1/f6/f1f6d6c0-0f9b-44f3-9538-30605618e687.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "d2a27206-87ab-47ea-b5fc-d2e57054b688",
+      "collectionKey": "ae47c141-d473-4f7f-a4d7-c02e7aa53e16",
+      "isInCluster": true,
+      "recordedBy": "Bendire, C.",
+      "identifiedBy": "T. H. Bean",
+      "preparations": "alcohol-75% EtOH|radiograph",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "urn:catalog:CAS:SU(ICH):1953",
+      "institutionID": "http://grscicoll.org/institution/california-academy-sciences",
+      "nomenclaturalCode": "ICZN",
+      "http://unknown.org/crawl_attempt": "728",
+      "locality": "Walla Walla R. tributaries.",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "fieldNumber": "CB-WWR",
+      "collectionCode": "SU(ICH)",
+      "language": "en",
+      "gbifID": "3426452401",
+      "occurrenceID": "urn:catalog:CAS:SU(ICH):1953",
+      "type": "Physical Object",
+      "catalogNumber": "1953",
+      "institutionCode": "CAS",
+      "occurrenceRemarks": "Publ.: Proc. USNM, v.4(190): 26. (=*Cottus marginatus*)",
+      "higherClassification": "Animalia, Chordata, Actinopteri, Perciformes, Cottoidei, Cottidae",
+      "collectionID": "http://grscicoll.org/institutional-collection/cas-ichthyology"
+    }
+  ],
+  "facets": []
+}

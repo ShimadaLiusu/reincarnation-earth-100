@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="蓝鲸 · 幼年 · 小小的远航" style="--period:3.6s"><title>蓝鲸 · 幼年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#e6eff2"/><path d="M0 210Q85 182 170 218T420 208V280H0Z" fill="#d2e3e9"  /><path d="M30 60Q110 42 180 62M265 82Q320 70 382 79" fill="none" stroke="#fffdf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><g class="as-bubble" fill="none" stroke="#91b7b7" stroke-width="2"><circle cx="72" cy="105" r="5"/><circle cx="342" cy="140" r="7"/><circle cx="350" cy="110" r="3"/></g><g transform="translate(210 151) scale(0.74)"><g class="as-float"><g class="as-tail"><path d="M64 2Q100 3 111-17Q123-24 145-18L126-4 146 11Q127 15 112 2Q99 32 68 32Z" fill="#709ca9"  /></g><path d="M-116-15C-91-56 13-47 68-5L94 17Q52 58-47 42Q-117 37-116-15Z" fill="#8cabb5"  /><path d="M-112 12Q-49 42 68 14Q19 55-53 39Q-103 33-112 12" fill="#bacfd2"  /><path d="M-98 18Q-49 41 15 33M-91 26Q-48 43-3 37" fill="none" stroke="#8fadb4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /><g class="as-flipper"><path d="M-13 18Q1 68 30 63Q16 29 11 19" fill="#6d94a1"  /></g><path d="M52-11l5-17 12 23" fill="#7299a7"  /><g class="as-blink"><circle cx="-84" cy="3" r="3" fill="#354643"/><circle cx="-83" cy="2" r="0.9" fill="#fffdf6"/></g><path d="M-112 11Q-93 21-68 17" fill="none" stroke="#537b88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-66" cy="-20" r="3" fill="#aac5cb"/><circle cx="-48" cy="-25" r="2" fill="#aac5cb"/><circle cx="-38" cy="-18" r="2" fill="#aac5cb"/></g></g></svg>

@@ -1,0 +1,4217 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "endOfRecords": true,
+  "count": 12,
+  "results": [
+    {
+      "key": 5827417564,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T10:36:25.557+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114246/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/563114246",
+            "http://purl.org/dc/terms/rightsHolder": "percivalknight",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "563114246",
+            "http://purl.org/dc/terms/creator": "percivalknight",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:45-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114344/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/563114344",
+            "http://purl.org/dc/terms/rightsHolder": "percivalknight",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "563114344",
+            "http://purl.org/dc/terms/creator": "percivalknight",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:32-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114243/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/563114243",
+            "http://purl.org/dc/terms/rightsHolder": "percivalknight",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "563114243",
+            "http://purl.org/dc/terms/creator": "percivalknight",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:29-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "dateIdentified": "2025-09-06T14:01:20",
+      "decimalLatitude": 31.91989,
+      "decimalLongitude": -82.293376,
+      "coordinateUncertaintyInMeters": 29173.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.11_1",
+          "name": "Georgia"
+        },
+        "level2": {
+          "gid": "USA.11.1_1",
+          "name": "Appling"
+        }
+      },
+      "year": 2025,
+      "month": 7,
+      "day": 29,
+      "eventDate": "2025-07-29T16:08:45",
+      "startDayOfYear": 210,
+      "endDayOfYear": 210,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2025-12-01T04:01:49.000+00:00",
+      "lastInterpreted": "2026-11-26T10:36:25.557+00:00",
+      "references": "https://www.inaturalist.org/observations/311918395",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "311918395"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/563114246",
+          "created": "2025-07-29T23:08:45.000+00:00",
+          "creator": "percivalknight",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "percivalknight",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114246/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/563114344",
+          "created": "2025-07-29T23:08:32.000+00:00",
+          "creator": "percivalknight",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "percivalknight",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114344/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/563114243",
+          "created": "2025-07-29T23:08:29.000+00:00",
+          "creator": "percivalknight",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "percivalknight",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114243/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "percivalknight",
+      "identifiedBy": "percivalknight",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "percivalknight",
+      "identifier": "311918395",
+      "informationWithheld": "Coordinate uncertainty increased to 29173m to protect threatened taxon",
+      "http://unknown.org/nick": "percivalknight",
+      "verbatimEventDate": "2025-07-29 16:08:45",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Georgia, US",
+      "gbifID": "5827417564",
+      "occurrenceID": "https://www.inaturalist.org/observations/311918395",
+      "taxonID": "93591",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "311918395",
+      "institutionCode": "iNaturalist",
+      "eventTime": "16:08:45-04:00",
+      "identificationID": "693469653"
+    },
+    {
+      "key": 6133339264,
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "datasetCategory": [
+        "CitizenScience"
+      ],
+      "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+      "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-26T00:14:32.008+00:00",
+      "lastParsed": "2026-11-26T11:21:54.848+00:00",
+      "crawlId": 617,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130041/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/612130041",
+            "http://purl.org/dc/terms/rightsHolder": "Katy Lusk",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "612130041",
+            "http://purl.org/dc/terms/creator": "Katy Lusk",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:15-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130043/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/612130043",
+            "http://purl.org/dc/terms/rightsHolder": "Katy Lusk",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "612130043",
+            "http://purl.org/dc/terms/creator": "Katy Lusk",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:07-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          },
+          {
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://purl.org/dc/terms/publisher": "iNaturalist",
+            "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130036/original.jpg",
+            "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/612130036",
+            "http://purl.org/dc/terms/rightsHolder": "Katy Lusk",
+            "http://rs.tdwg.org/dwc/terms/catalogNumber": "612130036",
+            "http://purl.org/dc/terms/creator": "Katy Lusk",
+            "http://purl.org/dc/terms/created": "2025-07-29T16:08:18-07:00",
+            "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ]
+      },
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "dateIdentified": "2026-01-31T12:36:53",
+      "decimalLatitude": 32.164643,
+      "decimalLongitude": -82.228462,
+      "coordinateUncertaintyInMeters": 29146.0,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.11_1",
+          "name": "Georgia"
+        },
+        "level2": {
+          "gid": "USA.11.138_1",
+          "name": "Toombs"
+        }
+      },
+      "year": 2025,
+      "month": 7,
+      "day": 29,
+      "eventDate": "2025-07-29T16:08:15",
+      "startDayOfYear": 210,
+      "endDayOfYear": 210,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "TAXON_ID_NOT_FOUND"
+      ],
+      "modified": "2026-09-27T07:03:14.000+00:00",
+      "lastInterpreted": "2026-11-26T11:21:54.848+00:00",
+      "references": "https://www.inaturalist.org/observations/336806630",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "336806630"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/612130041",
+          "created": "2025-07-29T23:08:15.000+00:00",
+          "creator": "Katy Lusk",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Katy Lusk",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130041/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/612130043",
+          "created": "2025-07-29T23:08:07.000+00:00",
+          "creator": "Katy Lusk",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Katy Lusk",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130043/original.jpg"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "references": "https://www.inaturalist.org/photos/612130036",
+          "created": "2025-07-29T23:08:18.000+00:00",
+          "creator": "Katy Lusk",
+          "publisher": "iNaturalist",
+          "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+          "rightsHolder": "Katy Lusk",
+          "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/612130036/original.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "iNaturalist research-grade observations",
+      "recordedBy": "Katy Lusk",
+      "identifiedBy": "Katy Lusk",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Katy Lusk",
+      "identifier": "336806630",
+      "informationWithheld": "Coordinate uncertainty increased to 29146m at the request of the observer",
+      "http://unknown.org/nick": "ktlusk",
+      "verbatimEventDate": "2025-07-29 16:08:15",
+      "http://unknown.org/crawl_attempt": "617",
+      "http://unknown.org/status": "not_reviewed",
+      "collectionCode": "Observations",
+      "verbatimLocality": "Georgia, US",
+      "gbifID": "6133339264",
+      "occurrenceID": "https://www.inaturalist.org/observations/336806630",
+      "taxonID": "93591",
+      "http://unknown.org/captive_cultivated": "wild",
+      "catalogNumber": "336806630",
+      "institutionCode": "iNaturalist",
+      "eventTime": "16:08:15-04:00",
+      "occurrenceRemarks": "Obtained with proper permits",
+      "identificationID": "756571948"
+    },
+    {
+      "key": 1455992511,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:06:44.475+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m39b7ef4fe-3247-4c10-8066-568cb714746b",
+            "http://purl.org/dc/terms/title": "MOL 801396 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 801396 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934387&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3b8557a1f-5a5d-4474-aa1a-900259b4d205",
+            "http://purl.org/dc/terms/title": "MOL 801396 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 801396 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934394&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3c8a86997-7e36-4fde-a72c-487709b6716e",
+            "http://purl.org/dc/terms/title": "MOL 801396 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 801396 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934402&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3c9b8f116-b131-4714-a3e2-a4bc5a365179",
+            "http://purl.org/dc/terms/title": "MOL 801396 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 801396 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934409&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 2,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "stateProvince": "Georgia",
+      "gadm": {},
+      "higherGeography": "United States, Georgia, Telfair County and Wheeler County",
+      "year": 1979,
+      "month": 5,
+      "day": 28,
+      "eventDate": "1979-05-28",
+      "startDayOfYear": 148,
+      "endDayOfYear": 148,
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2025-04-15T11:17:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:06:44.475+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/31a8f790c-6519-4cbc-9a16-84df6af5e6c3"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 801396 002 internal, specimen and label",
+          "description": "MOL 801396 002 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934387&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 801396 002 external, specimen and label",
+          "description": "MOL 801396 002 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934394&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 801396 001 internal, specimen and label",
+          "description": "MOL 801396 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934402&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 801396 001 external, specimen and label",
+          "description": "MOL 801396 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934409&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "A. Clarke",
+      "preparations": "Dry; Alcohol (Ethanol)",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/31a8f790c-6519-4cbc-9a16-84df6af5e6c3",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "28 MAY 1979",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Scotland, Little Ocmulgee River",
+      "county": "Telfair County and Wheeler County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1455992511",
+      "occurrenceID": "http://n2t.net/ark:/65665/31a8f790c-6519-4cbc-9a16-84df6af5e6c3",
+      "catalogNumber": "USNM 801396",
+      "institutionCode": "USNM",
+      "locationID": "1668",
+      "occurrenceRemarks": "28 May 1979; Clarke, A. H.!",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 3883453719,
+      "datasetKey": "857bce66-f762-11e1-a439-00145eb45e9a",
+      "publishingOrgKey": "2d6e0e40-2aee-11d8-aa2d-b8a03c50a862",
+      "networkKeys": [
+        "80edc711-19b9-464c-a8b3-2cc15be80e26"
+      ],
+      "installationKey": "75c5d4ef-378e-4f25-984a-f32510926d7c",
+      "hostingOrganizationKey": "2d6e0e40-2aee-11d8-aa2d-b8a03c50a862",
+      "publishingCountry": "AT",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-19T06:25:22.318+00:00",
+      "lastParsed": "2026-11-19T15:57:56.160+00:00",
+      "crawlId": 374,
+      "extensions": {
+        "http://rs.gbif.org/terms/1.0/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://www.zobodat.at/bilder/belege/00204231.jpg"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "decimalLatitude": 31.315556,
+      "decimalLongitude": -81.285004,
+      "coordinateUncertaintyInMeters": 5000.0,
+      "continent": "NORTH_AMERICA",
+      "gadm": {},
+      "year": 1974,
+      "month": 10,
+      "day": 9,
+      "eventDate": "1974-10-09",
+      "startDayOfYear": 282,
+      "endDayOfYear": 282,
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "COLLECTION_MATCH_NONE"
+      ],
+      "modified": "2025-08-20T00:00:00.000+00:00",
+      "lastInterpreted": "2026-11-19T15:57:56.160+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "6615401"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "identifier": "https://www.zobodat.at/bilder/belege/00204231.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "b6d73ad2-2b45-45b0-9a72-6bc7f6251038",
+      "isInCluster": false,
+      "recordedBy": "Kemper Hessie",
+      "identifiedBy": "Seidl Fritz",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "EUROPE",
+      "identifier": "6615401",
+      "datasetTitle": "Biologiezentrum Linz",
+      "catalogNumber": "6615401",
+      "institutionID": "https://scientific-collections.gbif.org/institution/b6d73ad2-2b45-45b0-9a72-6bc7f6251038",
+      "http://unknown.org/crawl_attempt": "376",
+      "institutionCode": "LI",
+      "locality": "Altamaha River, 7mi N of Hazelhurst",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "ZOBODAT",
+      "gbifID": "3883453719",
+      "occurrenceID": "https://www.zobodat.at/belege.php?id=6615401"
+    },
+    {
+      "key": 1456150800,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:04:56.926+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m338a79adb-7209-4716-adba-81ce08215cb3",
+            "http://purl.org/dc/terms/title": "MOL 707224 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934616&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m34c765d35-948a-4ef9-b07e-ce88d3390787",
+            "http://purl.org/dc/terms/title": "MOL 707224 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934601&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m35d88ec17-1b8b-4802-b80c-d6accdf6a0be",
+            "http://purl.org/dc/terms/title": "MOL 707224 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934624&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m370398974-2e78-4e2f-a8bf-9ebe921a45f8",
+            "http://purl.org/dc/terms/title": "MOL 707224 002 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 002 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934585&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m378ec10e4-f7ec-4c44-8a5c-de529e71ee6f",
+            "http://purl.org/dc/terms/title": "MOL 707224 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934608&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m38f6d7c4b-c5ec-4495-9db5-9ce984c2caae",
+            "http://purl.org/dc/terms/title": "MOL 707224 003 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 003 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934578&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3940b38b7-d35e-4b1a-9846-c0a035f1c2cc",
+            "http://purl.org/dc/terms/title": "MOL 707224 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934593&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3f00a9681-dccd-43e2-91aa-599583abc6f7",
+            "http://purl.org/dc/terms/title": "MOL 707224 003 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 003 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934565&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3f114cd3b-6282-47e0-89bf-32171f1b9352",
+            "http://purl.org/dc/terms/title": "MOL 707224 003 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 707224 003 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934570&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 6,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "decimalLatitude": 31.3158,
+      "decimalLongitude": -81.2848,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {},
+      "higherGeography": "United States, Georgia",
+      "year": 1968,
+      "eventDate": "1968",
+      "issues": [
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2026-02-06T10:44:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:04:56.926+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/36462cb19-3810-4155-afbc-97b9fd5ff5ef"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 001 internal, specimen and label",
+          "description": "MOL 707224 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934616&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 002 external, specimen and label",
+          "description": "MOL 707224 002 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934601&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 001 external, specimen and label",
+          "description": "MOL 707224 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934624&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 002 dorsal, specimen and label",
+          "description": "MOL 707224 002 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934585&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 001 dorsal, specimen and label",
+          "description": "MOL 707224 001 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934608&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 003 external, specimen and label",
+          "description": "MOL 707224 003 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934578&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 002 internal, specimen and label",
+          "description": "MOL 707224 002 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934593&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 003 dorsal, specimen and label",
+          "description": "MOL 707224 003 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934565&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 707224 003 internal, specimen and label",
+          "description": "MOL 707224 003 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934570&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "J. Sickel",
+      "preparations": "Dry",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/36462cb19-3810-4155-afbc-97b9fd5ff5ef",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "-- --- 1968",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Altamaha River",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1456150800",
+      "occurrenceID": "http://n2t.net/ark:/65665/36462cb19-3810-4155-afbc-97b9fd5ff5ef",
+      "catalogNumber": "USNM 707224",
+      "institutionCode": "USNM",
+      "occurrenceRemarks": "1968; Altamaha River System Survey Project; JB Sickel, et al.; Ex. WD Burbank",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 1320472261,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:04:11.300+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m39d52bef3-eee7-4382-b162-fc87f0c0b576",
+            "http://purl.org/dc/terms/title": "MOL 853808 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 853808 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934239&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m39ff95d33-c13c-4838-b9eb-a2e89f20761c",
+            "http://purl.org/dc/terms/title": "MOL 853808 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 853808 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934223&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3a0118d89-f9f2-4a41-9542-e9fdf9214bb6",
+            "http://purl.org/dc/terms/title": "MOL 853808 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 853808 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16934231&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 2,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "decimalLatitude": 31.4014,
+      "decimalLongitude": -81.6333,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.11_1",
+          "name": "Georgia"
+        },
+        "level2": {
+          "gid": "USA.11.63_1",
+          "name": "Glynn"
+        }
+      },
+      "higherGeography": "United States, Georgia",
+      "issues": [
+        "CONTINENT_DERIVED_FROM_COORDINATES",
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2024-11-01T08:25:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:04:11.300+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/390a51e91-284e-4c45-9f61-fa1f61f2d7e5"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 853808 001 external, specimen and label",
+          "description": "MOL 853808 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934239&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 853808 001 dorsal, specimen and label",
+          "description": "MOL 853808 001 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934223&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 853808 001 internal, specimen and label",
+          "description": "MOL 853808 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16934231&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "W. Carpenter",
+      "preparations": "Dry",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/390a51e91-284e-4c45-9f61-fa1f61f2d7e5",
+      "catalogNumber": "USNM 853808",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "http://unknown.org/crawl_attempt": "535",
+      "institutionCode": "USNM",
+      "locality": "Altamaha River, 1.25 Mile N Of Everett City",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1320472261",
+      "occurrenceID": "http://n2t.net/ark:/65665/390a51e91-284e-4c45-9f61-fa1f61f2d7e5",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 1321622484,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:06:34.863+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Margaritana arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m304581b99-887b-4812-bee4-79a816aab464",
+            "http://purl.org/dc/terms/title": "MOL 86170 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 86170 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17063604&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Margaritana arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m30a8686ae-3440-441a-8b56-70b0550ce051",
+            "http://purl.org/dc/terms/title": "MOL 86170 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 86170 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17063602&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Margaritana arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m38d490687-7128-4759-9301-774acd39af7c",
+            "http://purl.org/dc/terms/title": "Margaritana arcula Lea, 1838 USNM 86170",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Nancy Lee",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "6204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "5237",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=13465104&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "NMNH - National Museum of Natural History",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Margaritana arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3ce9b3ec2-7001-47cb-9627-3d662ec12aca",
+            "http://purl.org/dc/terms/title": "MOL 86170 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 86170 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17063607&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Margaritana arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3d11dc2e1-e119-4e9b-8d36-192c94fd70a7",
+            "http://purl.org/dc/terms/title": "IZ MOL 86170, specimen and label (edited plate)",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "IZ MOL 86170, specimen and label (edited plate)",
+            "http://purl.org/dc/elements/1.1/creator": "MUSSEL Project Database",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1509",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "1841",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=91443&h=1841",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 2,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "3Y3XZ",
+            "name": "Margaritana arcula I. Lea, 1838",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "I. Lea, 1838",
+            "genericName": "Margaritana",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Margaritana</i> <i>arcula</i> I. Lea, 1838"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "7970599",
+            "name": "Margaritana arcula I.Lea, 1838",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "I.Lea, 1838",
+            "genericName": "Margaritana",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Margaritana</i> <i>arcula</i> I.Lea, 1838"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        }
+      },
+      "taxonKey": 7970599,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Margaritana arcula I.Lea, 1838",
+      "scientificNameAuthorship": "I.Lea, 1838",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Margaritana",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "SYNONYM",
+      "iucnRedListCategory": "NE",
+      "stateProvince": "Georgia",
+      "gadm": {},
+      "higherGeography": "United States, Georgia, Long County",
+      "typeStatus": "Type",
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2026-10-15T12:20:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:06:34.863+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3c37570c0-92af-440c-9cdd-760406223ab4"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 86170 001 internal, specimen and label",
+          "description": "MOL 86170 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17063604&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 86170 001 dorsal, specimen and label",
+          "description": "MOL 86170 001 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17063602&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Margaritana arcula Lea, 1838 USNM 86170",
+          "source": "NMNH - National Museum of Natural History",
+          "creator": "Nancy Lee",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=13465104&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 86170 001 external, specimen and label",
+          "description": "MOL 86170 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17063607&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "IZ MOL 86170, specimen and label (edited plate)",
+          "description": "IZ MOL 86170, specimen and label (edited plate)",
+          "creator": "MUSSEL Project Database",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=91443&h=1841"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "J. Barratt",
+      "preparations": "Dry",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3c37570c0-92af-440c-9cdd-760406223ab4",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "-- --- ----",
+      "http://unknown.org/crawl_attempt": "535",
+      "georeferenceProtocol": "http://geonames.usgs.gov",
+      "locality": "Altamaha River",
+      "county": "Long County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1321622484",
+      "occurrenceID": "http://n2t.net/ark:/65665/3c37570c0-92af-440c-9cdd-760406223ab4",
+      "catalogNumber": "USNM 86170",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 1456045977,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:04:45.186+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m334d9b13c-1097-45f3-97ee-796b04d6d317",
+            "http://purl.org/dc/terms/title": "MOL 123219 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 002 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936379&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3545eb775-3a11-49d6-8021-4f76d4f3369d",
+            "http://purl.org/dc/terms/title": "MOL 123219 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936400&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m381db9446-c590-4c97-b676-bef564ab7136",
+            "http://purl.org/dc/terms/title": "MOL 123219 002 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 002 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936365&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3c23102ee-8a00-46d6-bc3a-61718cc022ef",
+            "http://purl.org/dc/terms/title": "MOL 123219 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 002 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936371&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3e0766359-6df2-43c4-807e-9fb8910d3e34",
+            "http://purl.org/dc/terms/title": "MOL 123219 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936394&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3e2bf42fe-e11b-4781-bffa-d848133038b7",
+            "http://purl.org/dc/terms/title": "MOL 123219 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "MOL 123219 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=16936386&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 3,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "gadm": {},
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2025-04-15T11:17:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:04:45.186+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3337359aa-5402-4b0c-a8d7-d6fc296f0b02"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 002 external, specimen and label",
+          "description": "MOL 123219 002 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936379&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 001 external, specimen and label",
+          "description": "MOL 123219 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936400&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 002 dorsal, specimen and label",
+          "description": "MOL 123219 002 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936365&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 002 internal, specimen and label",
+          "description": "MOL 123219 002 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936371&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 001 internal, specimen and label",
+          "description": "MOL 123219 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936394&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "MOL 123219 001 dorsal, specimen and label",
+          "description": "MOL 123219 001 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=16936386&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "preparations": "Dry",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Bivalvia",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3337359aa-5402-4b0c-a8d7-d6fc296f0b02",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Locality Unknown",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1456045977",
+      "occurrenceID": "http://n2t.net/ark:/65665/3337359aa-5402-4b0c-a8d7-d6fc296f0b02",
+      "catalogNumber": "USNM 123219",
+      "institutionCode": "USNM",
+      "occurrenceRemarks": "Lea Coll.",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 1882169942,
+      "datasetKey": "7dd6e9f8-f252-42c9-bd34-221716095973",
+      "publishingOrgKey": "6ea87510-0561-11d8-b851-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "8e30b684-6a54-4aba-aa73-66201c2c736e"
+      ],
+      "installationKey": "cfbb523a-883c-48db-8258-dcfe32b11d64",
+      "hostingOrganizationKey": "a5486e02-d249-4809-9273-deac47fb11e0",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-11-30T13:02:44.313+00:00",
+      "lastParsed": "2026-11-30T13:07:46.101+00:00",
+      "crawlId": 489,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:101195:UMMZ-MOL-101181-101221/full/res:0/0/native.jpg",
+            "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-11-24 06:08:25",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:101195:UMMZ-MOL-101181-101221/full/res:0/0/native.jpg"
+          }
+        ],
+        "http://rs.tdwg.org/dwc/terms/Identification": [
+          {
+            "http://rs.tdwg.org/dwc/terms/specificEpithet": "arcula",
+            "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(I. Lea, 1838)",
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://rs.tdwg.org/dwc/terms/family": "Unionidae",
+            "http://rs.tdwg.org/dwc/terms/genus": "Alasmidonta",
+            "http://rs.tdwg.org/dwc/terms/class": "Bivalvia",
+            "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+            "http://rs.tdwg.org/dwc/terms/order": "Unionoida",
+            "http://rs.tdwg.org/dwc/terms/superfamily": "Unionoidea",
+            "http://rs.tdwg.org/dwc/terms/phylum": "Mollusca"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {},
+      "issues": [],
+      "modified": "2004-09-22T01:20:19.000+00:00",
+      "lastInterpreted": "2026-11-30T13:07:46.101+00:00",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "8b7f06dc-f91b-11e2-a5fb-782bcb84bc75"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:101195:UMMZ-MOL-101181-101221/full/res:0/0/native.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "2a508411-2acd-45df-8a8b-00094ac65f87",
+      "collectionKey": "86bac1aa-2edd-4155-82e5-741dbee14a11",
+      "isInCluster": false,
+      "otherCatalogNumbers": "14182",
+      "recordedBy": "orig. Wright Collection",
+      "preparations": "Dry - 9",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "The Regents of the University of Michigan",
+      "identifier": "8b7f06dc-f91b-11e2-a5fb-782bcb84bc75",
+      "institutionID": "https://scientific-collections.gbif.org/institution/2a508411-2acd-45df-8a8b-00094ac65f87",
+      "http://unknown.org/crawl_attempt": "489",
+      "locality": "Altamaha River, Seward",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "language": "en",
+      "collectionCode": "MOL",
+      "gbifID": "1882169942",
+      "occurrenceID": "8b7f06dc-f91b-11e2-a5fb-782bcb84bc75",
+      "type": "PhysicalObject",
+      "catalogNumber": "101195",
+      "institutionCode": "UMMZ",
+      "occurrenceRemarks": "Bryant Walker Collection| Cataloged by: Gasior, Robert",
+      "collectionID": "https://scientific-collections.gbif.org/collection/86bac1aa-2edd-4155-82e5-741dbee14a11"
+    },
+    {
+      "key": 1882198961,
+      "datasetKey": "7dd6e9f8-f252-42c9-bd34-221716095973",
+      "publishingOrgKey": "6ea87510-0561-11d8-b851-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "8e30b684-6a54-4aba-aa73-66201c2c736e"
+      ],
+      "installationKey": "cfbb523a-883c-48db-8258-dcfe32b11d64",
+      "hostingOrganizationKey": "a5486e02-d249-4809-9273-deac47fb11e0",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-11-30T13:02:44.313+00:00",
+      "lastParsed": "2026-11-30T13:07:47.784+00:00",
+      "crawlId": 489,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164141:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg",
+            "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-11-24 06:07:51",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164141:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg"
+          }
+        ],
+        "http://rs.tdwg.org/dwc/terms/Identification": [
+          {
+            "http://rs.tdwg.org/dwc/terms/specificEpithet": "arcula",
+            "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(I. Lea, 1838)",
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://rs.tdwg.org/dwc/terms/family": "Unionidae",
+            "http://rs.tdwg.org/dwc/terms/genus": "Alasmidonta",
+            "http://rs.tdwg.org/dwc/terms/class": "Bivalvia",
+            "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+            "http://rs.tdwg.org/dwc/terms/order": "Unionoida",
+            "http://rs.tdwg.org/dwc/terms/superfamily": "Unionoidea",
+            "http://rs.tdwg.org/dwc/terms/phylum": "Mollusca"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "decimalLatitude": 32.390793,
+      "decimalLongitude": -82.313232,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.11_1",
+          "name": "Georgia"
+        },
+        "level2": {
+          "gid": "USA.11.53_1",
+          "name": "Emanuel"
+        }
+      },
+      "waterBody": "Ohoopee River",
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "GEODETIC_DATUM_ASSUMED_WGS84"
+      ],
+      "modified": "2004-09-22T01:48:17.000+00:00",
+      "lastInterpreted": "2026-11-30T13:07:47.784+00:00",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "881adec1-f91b-11e2-a5fb-782bcb84bc75"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164141:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "2a508411-2acd-45df-8a8b-00094ac65f87",
+      "collectionKey": "86bac1aa-2edd-4155-82e5-741dbee14a11",
+      "isInCluster": false,
+      "recordedBy": "unknown",
+      "preparations": "Dry - 1",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "The Regents of the University of Michigan",
+      "identifier": "881adec1-f91b-11e2-a5fb-782bcb84bc75",
+      "institutionID": "https://scientific-collections.gbif.org/institution/2a508411-2acd-45df-8a8b-00094ac65f87",
+      "http://unknown.org/crawl_attempt": "489",
+      "georeferenceRemarks": "Point",
+      "locality": "Ohoopee River, 3.0 mi. from Leman [historical]",
+      "county": "Emanuel",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "language": "en",
+      "collectionCode": "MOL",
+      "gbifID": "1882198961",
+      "occurrenceID": "881adec1-f91b-11e2-a5fb-782bcb84bc75",
+      "type": "PhysicalObject",
+      "catalogNumber": "164141",
+      "institutionCode": "UMMZ",
+      "occurrenceRemarks": "Bryant Walker Collection| Cataloged by: Gasior, Robert",
+      "collectionID": "https://scientific-collections.gbif.org/collection/86bac1aa-2edd-4155-82e5-741dbee14a11",
+      "georeferenceSources": "approx."
+    },
+    {
+      "key": 1882198962,
+      "datasetKey": "7dd6e9f8-f252-42c9-bd34-221716095973",
+      "publishingOrgKey": "6ea87510-0561-11d8-b851-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "8e30b684-6a54-4aba-aa73-66201c2c736e"
+      ],
+      "installationKey": "cfbb523a-883c-48db-8258-dcfe32b11d64",
+      "hostingOrganizationKey": "a5486e02-d249-4809-9273-deac47fb11e0",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-11-30T13:02:44.313+00:00",
+      "lastParsed": "2026-11-30T13:07:47.739+00:00",
+      "crawlId": 489,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164142:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg",
+            "http://ns.adobe.com/xap/1.0/MetadataDate": "2026-11-24 06:08:20",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164142:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg"
+          }
+        ],
+        "http://rs.tdwg.org/dwc/terms/Identification": [
+          {
+            "http://rs.tdwg.org/dwc/terms/specificEpithet": "arcula",
+            "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(I. Lea, 1838)",
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://rs.tdwg.org/dwc/terms/family": "Unionidae",
+            "http://rs.tdwg.org/dwc/terms/genus": "Alasmidonta",
+            "http://rs.tdwg.org/dwc/terms/class": "Bivalvia",
+            "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+            "http://rs.tdwg.org/dwc/terms/order": "Unionoida",
+            "http://rs.tdwg.org/dwc/terms/superfamily": "Unionoidea",
+            "http://rs.tdwg.org/dwc/terms/phylum": "Mollusca"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "decimalLatitude": 31.965939,
+      "decimalLongitude": -83.925385,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "Georgia",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.11_1",
+          "name": "Georgia"
+        },
+        "level2": {
+          "gid": "USA.11.40_1",
+          "name": "Crisp"
+        }
+      },
+      "waterBody": "Flint River",
+      "issues": [
+        "COORDINATE_ROUNDED",
+        "GEODETIC_DATUM_ASSUMED_WGS84"
+      ],
+      "modified": "2005-01-25T10:32:14.000+00:00",
+      "lastInterpreted": "2026-11-30T13:07:47.739+00:00",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "8acfc01b-f91b-11e2-a5fb-782bcb84bc75"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "identifier": "https://quod.lib.umich.edu/cgi/i/image/api/image/mollusk1ic:164142:UMMZ-MOL-164121-164161/full/res:0/0/native.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "2a508411-2acd-45df-8a8b-00094ac65f87",
+      "collectionKey": "86bac1aa-2edd-4155-82e5-741dbee14a11",
+      "isInCluster": false,
+      "recordedBy": "unknown",
+      "preparations": "Dry - 1",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "The Regents of the University of Michigan",
+      "identifier": "8acfc01b-f91b-11e2-a5fb-782bcb84bc75",
+      "institutionID": "https://scientific-collections.gbif.org/institution/2a508411-2acd-45df-8a8b-00094ac65f87",
+      "http://unknown.org/crawl_attempt": "489",
+      "georeferenceRemarks": "Point",
+      "locality": "Flint River, 10.0 mi W of Cordele",
+      "county": "Crisp",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "language": "en",
+      "collectionCode": "MOL",
+      "gbifID": "1882198962",
+      "occurrenceID": "8acfc01b-f91b-11e2-a5fb-782bcb84bc75",
+      "type": "PhysicalObject",
+      "catalogNumber": "164142",
+      "institutionCode": "UMMZ",
+      "occurrenceRemarks": "Bryant Walker Collection| Cataloged by: OClair, Deanna",
+      "collectionID": "https://scientific-collections.gbif.org/collection/86bac1aa-2edd-4155-82e5-741dbee14a11",
+      "georeferenceSources": "approx."
+    },
+    {
+      "key": 4023230355,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:08:45.011+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m316282b3e-9836-44a6-9fe6-1fd3cba11ee2",
+            "http://purl.org/dc/terms/title": "IZ 1679209 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "IZ 1679209 001 external, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17053081&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m35d15ddb0-6aea-4ffa-9c77-e1f0a58caa5c",
+            "http://purl.org/dc/terms/title": "IZ 1679209 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "IZ 1679209 001 dorsal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17053067&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Alasmidonta arcula",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3eacacf00-6e42-43d7-9d03-11649af3bf9a",
+            "http://purl.org/dc/terms/title": "IZ 1679209 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "IZ 1679209 001 internal, specimen and label",
+            "http://purl.org/dc/elements/1.1/creator": "Pixel Acuity, DPO imaging project",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "14204",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "10652",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=17053074&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 2,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "BF7Y",
+            "name": "Alasmidonta arcula (I. Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I. Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I. Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "M2L",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "7NF3C",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "7NVXG",
+              "name": "Autobranchia",
+              "rank": "SUBCLASS"
+            },
+            {
+              "key": "7NVXR",
+              "name": "Heteroconchia",
+              "rank": "INFRACLASS"
+            },
+            {
+              "key": "7NF5J",
+              "name": "Palaeoheterodonta",
+              "rank": "SUBTERCLASS"
+            },
+            {
+              "key": "B6L8S",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7NM9Z",
+              "name": "Unioninae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "7NMBY",
+              "name": "Anodontini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "7NNFN",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "BF7Y",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "acceptedUsage": {
+            "key": "2287896",
+            "name": "Alasmidonta arcula (I.Lea, 1838)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "(I.Lea, 1838)",
+            "genericName": "Alasmidonta",
+            "specificEpithet": "arcula",
+            "formattedName": "<i>Alasmidonta</i> <i>arcula</i> (I.Lea, 1838)"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "52",
+              "name": "Mollusca",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "137",
+              "name": "Bivalvia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9301143",
+              "name": "Unionida",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3461",
+              "name": "Unionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2287884",
+              "name": "Alasmidonta",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2287896",
+              "name": "Alasmidonta arcula",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2287896,
+      "kingdomKey": 1,
+      "phylumKey": 52,
+      "classKey": 137,
+      "orderKey": 9301143,
+      "familyKey": 3461,
+      "genusKey": 2287884,
+      "speciesKey": 2287896,
+      "acceptedTaxonKey": 2287896,
+      "scientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "scientificNameAuthorship": "(I.Lea, 1838)",
+      "acceptedScientificName": "Alasmidonta arcula (I.Lea, 1838)",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "order": "Unionida",
+      "family": "Unionidae",
+      "genus": "Alasmidonta",
+      "species": "Alasmidonta arcula",
+      "genericName": "Alasmidonta",
+      "specificEpithet": "arcula",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "gadm": {},
+      "higherGeography": "United States",
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2024-12-23T15:00:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:08:45.011+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3fb7a1c8b-a30b-417e-b97b-25725aa85ec3"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "IZ 1679209 001 external, specimen and label",
+          "description": "IZ 1679209 001 external, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17053081&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "IZ 1679209 001 dorsal, specimen and label",
+          "description": "IZ 1679209 001 dorsal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17053067&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "IZ 1679209 001 internal, specimen and label",
+          "description": "IZ 1679209 001 internal, specimen and label",
+          "source": "Specimen from Department of Invertebrate Zoology, NMNH, Smithsonian Institution.",
+          "creator": "Pixel Acuity, DPO imaging project",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=17053074&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "preparations": "Dry",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Bivalvia",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3fb7a1c8b-a30b-417e-b97b-25725aa85ec3",
+      "catalogNumber": "USNM 1679209",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "http://unknown.org/crawl_attempt": "535",
+      "institutionCode": "USNM",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "4023230355",
+      "occurrenceID": "http://n2t.net/ark:/65665/3fb7a1c8b-a30b-417e-b97b-25725aa85ec3",
+      "higherClassification": "Animalia, Mollusca, Bivalvia, Unionoida, Unionidae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    }
+  ],
+  "facets": []
+}

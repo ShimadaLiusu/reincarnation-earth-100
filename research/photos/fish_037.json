@@ -1,0 +1,34 @@
+{
+  "id": "fish_037",
+  "scientific_name": "Catostomus insignis",
+  "candidates": [
+    {
+      "title": "File:Sonora sucker.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sonora_sucker.JPG",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sonora_sucker.JPG/960px-Sonora_sucker.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sonora_sucker.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Marine discovery",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "sonora sucker",
+      "categories": "Catostomus insignis|GFDL|Taken with Nikon Coolpix L12|License migration redundant|Self-published work",
+      "width": 3072,
+      "height": 2304,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Catostomus insignis 188560501.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catostomus_insignis_188560501.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Catostomus_insignis_188560501.jpg/960px-Catostomus_insignis_188560501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Catostomus_insignis_188560501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Alina Martin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Sonora Sucker (Catostomus insignis) in the United States",
+      "categories": "Catostomus insignis|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Media from GBIF",
+      "width": 2048,
+      "height": 1536,
+      "mime": "image/jpeg"
+    }
+  ]
+}

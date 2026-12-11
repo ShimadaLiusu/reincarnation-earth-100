@@ -1,0 +1,20 @@
+{
+  "id": "fish_029",
+  "scientific_name": "Cottus paulus",
+  "candidates": [
+    {
+      "title": "File:Pygmy-sculpin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pygmy-sculpin.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pygmy-sculpin.jpg/960px-Pygmy-sculpin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pygmy-sculpin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "AVNJ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Pygmy Sculpin (Cottus paulus)",
+      "categories": "Fish of the United States|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Media from GBIF",
+      "width": 2048,
+      "height": 1536,
+      "mime": "image/jpeg"
+    }
+  ]
+}

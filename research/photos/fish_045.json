@@ -1,0 +1,20 @@
+{
+  "id": "fish_045",
+  "scientific_name": "Cyprinella callisema",
+  "candidates": [
+    {
+      "title": "iNaturalist photo 744960992",
+      "source_url": "https://www.inaturalist.org/observations/405564966",
+      "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744960992/large.jpg",
+      "original_url": "https://www.inaturalist.org/photos/744960992",
+      "author": "Tayton Alvis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Cyprinella callisema; research-grade observation 405564966",
+      "categories": "",
+      "width": 2048,
+      "height": 1536,
+      "mime": "image/jpeg"
+    }
+  ]
+}

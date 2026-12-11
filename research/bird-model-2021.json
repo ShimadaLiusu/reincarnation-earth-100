@@ -1,0 +1,262 @@
+{
+  "source_url": "https://zenodo.org/records/4723365",
+  "authors": "Corey T. Callaghan; Shinichi Nakagawa; William K. Cornwell",
+  "license": "CC BY 4.0",
+  "file": "Tables/all_species_summary_table.csv",
+  "note": "选取名录对应的原始行用于复核；部分已被专项资料替换，不应直接导入权重。",
+  "rows": [
+    {
+      "Common name": "Eurasian Tree Sparrow",
+      "Scientific name": "Passer montanus",
+      "Order": "Passeriformes",
+      "Family": "Passeridae (Old World Sparrows)",
+      "95% Lower CI": "1491422",
+      "Abundance estimate": "47643490",
+      "95% Upper CI": "1676482760",
+      "Range adjusted": "TRUE",
+      "Training species": "TRUE"
+    },
+    {
+      "Common name": "Rock Pigeon",
+      "Scientific name": "Columba livia",
+      "Order": "Columbiformes",
+      "Family": "Columbidae (Pigeons and Doves)",
+      "95% Lower CI": "122250173",
+      "Abundance estimate": "285765338",
+      "95% Upper CI": "661240316",
+      "Range adjusted": "TRUE",
+      "Training species": "TRUE"
+    },
+    {
+      "Common name": "Barn Swallow",
+      "Scientific name": "Hirundo rustica",
+      "Order": "Passeriformes",
+      "Family": "Hirundinidae (Swallows)",
+      "95% Lower CI": "368223376",
+      "Abundance estimate": "1076122004",
+      "95% Upper CI": "3248000928",
+      "Range adjusted": "TRUE",
+      "Training species": "TRUE"
+    },
+    {
+      "Common name": "Carrion Crow",
+      "Scientific name": "Corvus corone",
+      "Order": "Passeriformes",
+      "Family": "Corvidae (Crows, Jays, and Magpies)",
+      "95% Lower CI": "519833",
+      "Abundance estimate": "44906864",
+      "95% Upper CI": "3975521169",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Mallard",
+      "Scientific name": "Anas platyrhynchos",
+      "Order": "Anseriformes",
+      "Family": "Anatidae (Ducks, Geese, and Waterfowl)",
+      "95% Lower CI": "2617837",
+      "Abundance estimate": "167717060",
+      "95% Upper CI": "12554374607",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Swan Goose",
+      "Scientific name": "Anser cygnoides",
+      "Order": "Anseriformes",
+      "Family": "Anatidae (Ducks, Geese, and Waterfowl)",
+      "95% Lower CI": "102522",
+      "Abundance estimate": "8363956",
+      "95% Upper CI": "759822351",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Whooper Swan",
+      "Scientific name": "Cygnus cygnus",
+      "Order": "Anseriformes",
+      "Family": "Anatidae (Ducks, Geese, and Waterfowl)",
+      "95% Lower CI": "266069",
+      "Abundance estimate": "9917676",
+      "95% Upper CI": "362719976",
+      "Range adjusted": "TRUE",
+      "Training species": "TRUE"
+    },
+    {
+      "Common name": "Red-crowned Crane",
+      "Scientific name": "Grus japonensis",
+      "Order": "Gruiformes",
+      "Family": "Gruidae (Cranes)",
+      "95% Lower CI": "28869",
+      "Abundance estimate": "2233069",
+      "95% Upper CI": "211607786",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Greater Flamingo",
+      "Scientific name": "Phoenicopterus roseus",
+      "Order": "Phoenicopteriformes",
+      "Family": "Phoenicopteridae (Flamingos)",
+      "95% Lower CI": "841512",
+      "Abundance estimate": "57318096",
+      "95% Upper CI": "4208167733",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Emperor Penguin",
+      "Scientific name": "Aptenodytes forsteri",
+      "Order": "Sphenisciformes",
+      "Family": "Spheniscidae (Penguins)",
+      "95% Lower CI": "6376",
+      "Abundance estimate": "551142",
+      "95% Upper CI": "51463801",
+      "Range adjusted": "FALSE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Adelie Penguin",
+      "Scientific name": "Pygoscelis adeliae",
+      "Order": "Sphenisciformes",
+      "Family": "Spheniscidae (Penguins)",
+      "95% Lower CI": "143891",
+      "Abundance estimate": "9592150",
+      "95% Upper CI": "623380156",
+      "Range adjusted": "FALSE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Common Ostrich",
+      "Scientific name": "Struthio camelus",
+      "Order": "Struthioniformes",
+      "Family": "Struthionidae (Ostriches)",
+      "95% Lower CI": "16328",
+      "Abundance estimate": "1473534",
+      "95% Upper CI": "128266252",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Emu",
+      "Scientific name": "Dromaius novaehollandiae",
+      "Order": "Casuariiformes",
+      "Family": "Casuariidae (Cassowaries and Emu)",
+      "95% Lower CI": "24355",
+      "Abundance estimate": "2128327",
+      "95% Upper CI": "195242855",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Bald Eagle",
+      "Scientific name": "Haliaeetus leucocephalus",
+      "Order": "Accipitriformes",
+      "Family": "Accipitridae (Hawks, Eagles, and Kites)",
+      "95% Lower CI": "109014",
+      "Abundance estimate": "9140160",
+      "95% Upper CI": "986456896",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Golden Eagle",
+      "Scientific name": "Aquila chrysaetos",
+      "Order": "Accipitriformes",
+      "Family": "Accipitridae (Hawks, Eagles, and Kites)",
+      "95% Lower CI": "38942",
+      "Abundance estimate": "3515253",
+      "95% Upper CI": "356424476",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Peregrine Falcon",
+      "Scientific name": "Falco peregrinus",
+      "Order": "Falconiformes",
+      "Family": "Falconidae (Falcons and Caracaras)",
+      "95% Lower CI": "99104",
+      "Abundance estimate": "8922996",
+      "95% Upper CI": "754139949",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Barn Owl",
+      "Scientific name": "Tyto alba",
+      "Order": "Strigiformes",
+      "Family": "Tytonidae (Barn-Owls)",
+      "95% Lower CI": "129233",
+      "Abundance estimate": "4114807",
+      "95% Upper CI": "122658234",
+      "Range adjusted": "TRUE",
+      "Training species": "TRUE"
+    },
+    {
+      "Common name": "Snowy Owl",
+      "Scientific name": "Bubo scandiacus",
+      "Order": "Strigiformes",
+      "Family": "Strigidae (Owls)",
+      "95% Lower CI": "64215",
+      "Abundance estimate": "5488581",
+      "95% Upper CI": "502183820",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Great Spotted Woodpecker",
+      "Scientific name": "Dendrocopos major",
+      "Order": "Piciformes",
+      "Family": "Picidae (Woodpeckers)",
+      "95% Lower CI": "224748",
+      "Abundance estimate": "19280315",
+      "95% Upper CI": "1784451583",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Red Junglefowl",
+      "Scientific name": "Gallus gallus",
+      "Order": "Galliformes",
+      "Family": "Phasianidae (Pheasants, Grouse, and Allies)",
+      "95% Lower CI": "75261",
+      "Abundance estimate": "6435471",
+      "95% Upper CI": "626172240",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Indian Peafowl",
+      "Scientific name": "Pavo cristatus",
+      "Order": "Galliformes",
+      "Family": "Phasianidae (Pheasants, Grouse, and Allies)",
+      "95% Lower CI": "176758",
+      "Abundance estimate": "14521152",
+      "95% Upper CI": "1396340807",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Golden Pheasant",
+      "Scientific name": "Chrysolophus pictus",
+      "Order": "Galliformes",
+      "Family": "Phasianidae (Pheasants, Grouse, and Allies)",
+      "95% Lower CI": "11643",
+      "Abundance estimate": "1119775",
+      "95% Upper CI": "100572748",
+      "Range adjusted": "TRUE",
+      "Training species": "FALSE"
+    },
+    {
+      "Common name": "Ruby-throated Hummingbird",
+      "Scientific name": "Archilochus colubris",
+      "Order": "Caprimulgiformes",
+      "Family": "Trochilidae (Hummingbirds)",
+      "95% Lower CI": "1446234",
+      "Abundance estimate": "38146029",
+      "95% Upper CI": "930828471",
+      "Range adjusted": "FALSE",
+      "Training species": "TRUE"
+    }
+  ]
+}

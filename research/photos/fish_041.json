@@ -1,0 +1,18 @@
+{
+  "id": "fish_041",
+  "scientific_name": "Cottus greenei",
+  "candidates": [
+    {
+      "title": "Museum specimen 18426",
+      "source_url": "https://www.gbif.org/occurrence/2266146596",
+      "download_url": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_lg.jpg",
+      "original_url": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00018/JFBM-FISH-0018426_lg.jpg",
+      "author": "bellfishes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Cottus greenei (Gilbert & Culver, 1898); Museum specimen photograph",
+      "categories": "museum specimen",
+      "mime": "image/jpeg"
+    }
+  ]
+}

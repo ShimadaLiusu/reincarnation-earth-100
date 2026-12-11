@@ -1,0 +1,18 @@
+{
+  "id": "invertebrate_050",
+  "scientific_name": "Elimia acuta",
+  "candidates": [
+    {
+      "title": "NMNH 1495210",
+      "source_url": "https://www.gbif.org/occurrence/2235857271",
+      "download_url": "https://collections.nmnh.si.edu/media/?i=12981762&h=1922",
+      "original_url": "https://collections.nmnh.si.edu/media/?i=12981762&h=1922",
+      "author": "Kamasky",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Elimia acuta (I.Lea, 1831); Museum specimen photograph",
+      "categories": "museum specimen",
+      "mime": "image/jpeg"
+    }
+  ]
+}

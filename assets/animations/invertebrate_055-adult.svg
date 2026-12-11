@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="切罗基棒腹蜻 · 成年 · 薄翼轻振" style="--period:5s"><title>切罗基棒腹蜻 · 成年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#f5ece7"/><circle cx="338" cy="59" r="26" fill="#e6d6aa"/><path d="M0 216Q95 191 196 218T420 213V280H0Z" fill="#e0e4ce"  /><path d="M0 227Q97 211 204 232T420 225V280H0Z" fill="#d4e3dd"  /><path d="M42 234L49 180M53 236L65 193M358 240L349 191" fill="none" stroke="#a9b49b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="210" cy="230" rx="87" ry="8" fill="#607970" opacity=".1"/><g transform="translate(210 151) scale(1)"><g class="as-float"><g class="as-flipper"><path d="M12 0Q-19 -74-40 -61Q-48 -43 12 0M25 0Q47 -66 64 -52Q68 -32 25 0" fill="#e2eee4" stroke="#9eb9b0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 0Q-19 74-40 61Q-48 43 12 0M25 0Q47 66 64 52Q68 32 25 0" fill="#e2eee4" stroke="#9eb9b0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M-83 0H26" fill="none" stroke="#74a09a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-74" cy="0" rx="14" ry="6.5" fill="#74a09a" /><path d="M-66 -5v10" fill="none" stroke="#5c786a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-48 -5v10" fill="none" stroke="#5c786a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-30 -5v10" fill="none" stroke="#5c786a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 -5v10" fill="none" stroke="#5c786a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="29" cy="0" rx="18" ry="12" fill="#74a09a" /><circle cx="47" cy="-9" r="7" fill="#7b9b89"/><circle cx="47" cy="9" r="7" fill="#7b9b89"/><g class="as-blink"><circle cx="49" cy="-9" r="3" fill="#354643"/><circle cx="50" cy="-10" r="0.9" fill="#fffdf6"/></g><g class="as-blink"><circle cx="49" cy="9" r="3" fill="#354643"/><circle cx="50" cy="8" r="0.9" fill="#fffdf6"/></g></g></g></svg>

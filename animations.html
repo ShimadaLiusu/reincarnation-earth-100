@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6f0"><title>生命小剧场 · 完整名录 SVG 动画</title><link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"><link rel="stylesheet" href="./styles/animations.css"></head>
+<body><header class="preview-header"><a href="./index.html" class="brand">◌ <span>投胎事务所<small>EARTH / LIFE STUDIES</small></span></a><a class="back" href="./index.html">返回游戏 ↗</a></header>
+<main><section class="preview-intro"><div><p class="overline">FIELD NOTES　/　01 — 100</p><h1>万物，<em>慢慢长大。</em></h1><p class="intro-copy">一百种生命，三段时光。<br>看一只企鹅长出礼服，看一头鲸从容游过。</p></div><aside class="edition"><b>300</b><span>幅会动的生命切片</span><small>原创 SVG 插画 · 完整名录</small></aside></section>
+<section class="controls" aria-label="动画预览控制"><div><span class="control-label">一起去往</span><div class="stage-tabs" id="global-stages" role="group" aria-label="切换全部动物阶段"><button data-stage="幼年" aria-pressed="false">幼年</button><button data-stage="成年" aria-pressed="true">成年</button><button data-stage="暮年" aria-pressed="false">暮年</button></div></div><button id="pause" aria-pressed="false">Ⅱ 暂停动画</button></section>
+<p class="preview-hint">也可以单独切换每张卡片的阶段。插画为风格化表现，暮年动作更舒缓；阶段以游戏叙事划分。</p>
+<section class="gallery-filters" aria-label="筛选预览"><label>查找物种 <input id="species-search" type="search" placeholder="名称、学名或编号"></label><label>类别 <select id="category-filter"><option value="all">全部类别</option><option value="invertebrate">无脊椎动物</option><option value="fish">鱼类</option><option value="bird">鸟类</option><option value="mammal">哺乳动物</option><option value="human">人类</option></select></label><label>绘制批次 <select id="batch-filter"><option value="all">全部批次</option><option value="3">本次新增 70 个</option><option value="2">第二批 20 个</option><option value="1">首批 10 个</option></select></label><span id="filter-count" role="status"></span></section>
+<p class="preview-hint">共 99 种非人类动物与 1 个人类条目。人类三阶段仅供插画预览，游戏仍在转生为人类时结束。同科物种共用绘图骨架，形态和色彩为风格化表现。</p>
+<p id="no-results" hidden>没有找到匹配的物种，请调整筛选条件。</p>
+<div id="gallery" class="animation-grid" aria-live="polite"></div>
+<footer><span>日子缓缓向前，生命各有姿态。</span><span>100 ENTRIES · 3 CHAPTERS</span></footer></main><noscript>请启用 JavaScript 查看动画预览。</noscript><script type="module" src="./src/animations-preview.js"></script></body></html>

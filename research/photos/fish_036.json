@@ -1,0 +1,62 @@
+{
+  "id": "fish_036",
+  "scientific_name": "Catostomus fumeiventris",
+  "candidates": [
+    {
+      "title": "File:Owens sucker.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Owens_sucker.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Owens_sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Owens_sucker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Joe Ferreira, California Department of Fish and Game",
+      "license": "Public domain",
+      "license_url": "",
+      "description": "Owens sucker Catostomus fumeiventris",
+      "categories": "Catostomus fumeiventris|PD USGS|PD-USGov missing SDC copyright status",
+      "width": 530,
+      "height": 321,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:OwensSuckerSide.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OwensSuckerSide.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/OwensSuckerSide.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/OwensSuckerSide.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "KainoaC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Side view of the Owens Sucker",
+      "categories": "Catostomus fumeiventris|Self-published work",
+      "width": 704,
+      "height": 464,
+      "mime": "image/png"
+    },
+    {
+      "title": "File:OwensSuckerBottom.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OwensSuckerBottom.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/OwensSuckerBottom.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/OwensSuckerBottom.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "KainoaC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "A bottom view of the Owens Sucker",
+      "categories": "Catostomus fumeiventris|Self-published work",
+      "width": 716,
+      "height": 468,
+      "mime": "image/png"
+    },
+    {
+      "title": "File:OwensSuckerDistribution.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OwensSuckerDistribution.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/OwensSuckerDistribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/OwensSuckerDistribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "KainoaC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Map made by CA Gov highlighting areas Owens Suckers are common in dark shades",
+      "categories": "Catostomus fumeiventris|Self-published work",
+      "width": 876,
+      "height": 996,
+      "mime": "image/png"
+    }
+  ]
+}

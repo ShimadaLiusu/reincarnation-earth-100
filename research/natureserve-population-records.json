@@ -1,0 +1,343 @@
+{
+  "attribution": "NatureServe Explorer. NatureServe, Arlington, Virginia. Accessed 2026-12-02. https://explorer.natureserve.org/",
+  "api_documentation": "https://explorer.natureserve.org/api-docs/",
+  "note": "只保留所选记录的结构化数量档位与评估日期供复核；实际点值优先采用正文调查说明。评估日期不等于数量统计年份。",
+  "records": [
+    {
+      "scientific_name": "Margaritifera hembeli",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.112056/Margaritifera_hembeli",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.112056",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2018-12-15"
+    },
+    {
+      "scientific_name": "Amnicola cora",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116372/Amnicola_cora",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.116372",
+      "global_abundance_band": "250 - 1000 individuals",
+      "assessment_reviewed_at": "2005-09-29"
+    },
+    {
+      "scientific_name": "Erinna newcombi",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.118386/Erinna_newcombi",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.118386",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2009-09-25"
+    },
+    {
+      "scientific_name": "Cicindela albissima",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116559/Cicindela_albissima",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.116559",
+      "global_abundance_band": "50 - 1000 individuals",
+      "assessment_reviewed_at": "2006-11-28"
+    },
+    {
+      "scientific_name": "Cicindela marginipennis",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109719/Cicindela_marginipennis",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.109719",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2022-02-05"
+    },
+    {
+      "scientific_name": "Cicindelidia floridana",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.115473/Cicindelidia_floridana",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.115473",
+      "global_abundance_band": "1 - 250 individuals",
+      "assessment_reviewed_at": "2014-09-30"
+    },
+    {
+      "scientific_name": "Ashmunella macromphala",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.107881/Ashmunella_macromphala",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.107881",
+      "global_abundance_band": "1 - 1000 individuals",
+      "assessment_reviewed_at": "2022-08-02"
+    },
+    {
+      "scientific_name": "Elliptio arctata",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.117786/Elliptio_arctata",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.117786",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2014-01-09"
+    },
+    {
+      "scientific_name": "Alasmidonta arcula",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.119192/Alasmidonta_arcula",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.119192",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-12-10"
+    },
+    {
+      "scientific_name": "Amblema elliottii",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.118231/Amblema_elliottii",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.118231",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2009-04-28"
+    },
+    {
+      "scientific_name": "Arcidens wheeleri",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116326/Arcidens_wheeleri",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.116326",
+      "global_abundance_band": "1000 - 2500 individuals",
+      "assessment_reviewed_at": "2018-11-29"
+    },
+    {
+      "scientific_name": "Dromus dromas",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110730/Dromus_dromas",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.110730",
+      "global_abundance_band": "1 - 1000 individuals",
+      "assessment_reviewed_at": "2020-09-29"
+    },
+    {
+      "scientific_name": "Elliptio ahenea",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.1066201/Elliptio_ahenea",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.1066201",
+      "global_abundance_band": "2500 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2006-10-17"
+    },
+    {
+      "scientific_name": "Hemistena lata",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109635/Hemistena_lata",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.109635",
+      "global_abundance_band": "50 - 1000 individuals",
+      "assessment_reviewed_at": "2009-04-29"
+    },
+    {
+      "scientific_name": "Lampsilis abrupta",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.114659/Lampsilis_abrupta",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.114659",
+      "global_abundance_band": "2500 - 100,000 individuals",
+      "assessment_reviewed_at": "2020-10-15"
+    },
+    {
+      "scientific_name": "Lemiox rimosus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110500/Lemiox_rimosus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.110500",
+      "global_abundance_band": "50 - 1000 individuals",
+      "assessment_reviewed_at": "2011-11-25"
+    },
+    {
+      "scientific_name": "Medionidus acutissimus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.120101/Medionidus_acutissimus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.120101",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2013-12-10"
+    },
+    {
+      "scientific_name": "Antrorbis breweri",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.107391/Antrorbis_breweri",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.107391",
+      "global_abundance_band": "50 - 2500 individuals",
+      "assessment_reviewed_at": "2008-10-16"
+    },
+    {
+      "scientific_name": "Elimia acuta",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106885/Elimia_acuta",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.106885",
+      "global_abundance_band": "50 - 2500 individuals",
+      "assessment_reviewed_at": "2008-10-30"
+    },
+    {
+      "scientific_name": "Ischnura gemina",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109487/Ischnura_gemina",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.109487",
+      "global_abundance_band": "1000 - 2500 individuals",
+      "assessment_reviewed_at": "2008-12-02"
+    },
+    {
+      "scientific_name": "Macromia margarita",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.113436/Macromia_margarita",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.113436",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2004-11-03"
+    },
+    {
+      "scientific_name": "Nehalennia minuta",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.637783/Nehalennia_minuta",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.637783",
+      "global_abundance_band": "1 - 1000 individuals",
+      "assessment_reviewed_at": "2008-03-26"
+    },
+    {
+      "scientific_name": "Phanogomphus diminutus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.113197/Phanogomphus_diminutus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.113197",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2009-05-28"
+    },
+    {
+      "scientific_name": "Stenogomphurus consanguis",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110197/Stenogomphurus_consanguis",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.110197",
+      "global_abundance_band": "1 - 1000 individuals",
+      "assessment_reviewed_at": "2008-07-01"
+    },
+    {
+      "scientific_name": "Stylurus notatus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110216/Stylurus_notatus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.110216",
+      "global_abundance_band": "1000 - 2500 individuals",
+      "assessment_reviewed_at": "2016-08-01"
+    },
+    {
+      "scientific_name": "Gammarus acherondytes",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.119081/Gammarus_acherondytes",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.119081",
+      "global_abundance_band": "1 - 1000 individuals",
+      "assessment_reviewed_at": "2008-09-18"
+    },
+    {
+      "scientific_name": "Acipenser desotoi",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104257/Acipenser_desotoi",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.104257",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2018-12-10"
+    },
+    {
+      "scientific_name": "Acipenser medirostris",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.105728/Acipenser_medirostris",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.105728",
+      "global_abundance_band": "250 - 10,000 individuals",
+      "assessment_reviewed_at": "2022-05-12"
+    },
+    {
+      "scientific_name": "Chasmistes brevirostris",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106479/Chasmistes_brevirostris",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.106479",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2022-02-23"
+    },
+    {
+      "scientific_name": "Cottus paulus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103831/Cottus_paulus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.103831",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2025-11-30"
+    },
+    {
+      "scientific_name": "Eremichthys acros",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102361/Eremichthys_acros",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.102361",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-30"
+    },
+    {
+      "scientific_name": "Acipenser brevirostrum",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.105033/Acipenser_brevirostrum",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.105033",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2015-05-21"
+    },
+    {
+      "scientific_name": "Ameiurus serracanthus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.101042/Ameiurus_serracanthus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.101042",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2025-07-09"
+    },
+    {
+      "scientific_name": "Catostomus fumeiventris",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102738/Catostomus_fumeiventris",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.102738",
+      "global_abundance_band": "2500 - 100,000 individuals",
+      "assessment_reviewed_at": "2013-09-02"
+    },
+    {
+      "scientific_name": "Catostomus insignis",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102739/Catostomus_insignis",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.102739",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-10-26"
+    },
+    {
+      "scientific_name": "Catostomus snyderi",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103584/Catostomus_snyderi",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.103584",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-11-01"
+    },
+    {
+      "scientific_name": "Chasmistes cujus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106051/Chasmistes_cujus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.106051",
+      "global_abundance_band": "100,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-11-02"
+    },
+    {
+      "scientific_name": "Cottus asperrimus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104855/Cottus_asperrimus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.104855",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2014-09-22"
+    },
+    {
+      "scientific_name": "Cottus greenei",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103351/Cottus_greenei",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.103351",
+      "global_abundance_band": "100,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2025-11-19"
+    },
+    {
+      "scientific_name": "Cottus marginatus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106148/Cottus_marginatus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.106148",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-10"
+    },
+    {
+      "scientific_name": "Crenichthys baileyi",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.101185/Crenichthys_baileyi",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.101185",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-11"
+    },
+    {
+      "scientific_name": "Crystallaria asprella",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.832871/Crystallaria_asprella",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.832871",
+      "global_abundance_band": "2500 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-14"
+    },
+    {
+      "scientific_name": "Cyprinella callisema",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104996/Cyprinella_callisema",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.104996",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-11-15"
+    },
+    {
+      "scientific_name": "Cyprinodon bovinus",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103789/Cyprinodon_bovinus",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.103789",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2011-11-18"
+    },
+    {
+      "scientific_name": "Cyprinodon eximius",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102508/Cyprinodon_eximius",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.102508",
+      "global_abundance_band": "10,000 - 1,000,000 individuals",
+      "assessment_reviewed_at": "2011-11-21"
+    },
+    {
+      "scientific_name": "Dionda diaboli",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102364/Dionda_diaboli",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.102364",
+      "global_abundance_band": "2500 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-23"
+    },
+    {
+      "scientific_name": "Elassoma alabamae",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106437/Elassoma_alabamae",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.106437",
+      "global_abundance_band": "2500 - 10,000 individuals",
+      "assessment_reviewed_at": "2011-11-28"
+    },
+    {
+      "scientific_name": "Empetrichthys latos",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103289/Empetrichthys_latos",
+      "api_url": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.103289",
+      "global_abundance_band": "10,000 - 100,000 individuals",
+      "assessment_reviewed_at": "2011-11-29"
+    }
+  ]
+}

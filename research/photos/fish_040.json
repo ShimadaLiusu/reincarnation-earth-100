@@ -1,0 +1,32 @@
+{
+  "id": "fish_040",
+  "scientific_name": "Cottus asperrimus",
+  "candidates": [
+    {
+      "title": "File:FMIB 35645 Cottus aspertima, new species Type.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FMIB_35645_Cottus_aspertima,_new_species_Type.jpeg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FMIB_35645_Cottus_aspertima%2C_new_species_Type.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FMIB_35645_Cottus_aspertima%2C_new_species_Type.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Cloudsley Rutter",
+      "license": "Public domain",
+      "license_url": "",
+      "description": "Cottus aspertima, new species. Type\nSubject: Cottus\nTag: Fish",
+      "categories": "Cottus asperrimus|Artworks without Wikidata item|Cloudsley Rutter|Artworks with known accession number|PD-UWASH-FMIB|Images from the Freshwater and Marine Image Bank|Cottidae illustrations",
+      "width": 651,
+      "height": 292,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "Museum specimen 22713",
+      "source_url": "https://www.gbif.org/occurrence/2266118440",
+      "download_url": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_lg.jpg",
+      "original_url": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_lg.jpg",
+      "author": "bellfishes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Cottus asperrimus Rutter, 1908; Museum specimen photograph",
+      "categories": "museum specimen",
+      "mime": "image/jpeg"
+    }
+  ]
+}

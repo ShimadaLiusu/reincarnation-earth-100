@@ -1,0 +1,34 @@
+{
+  "id": "invertebrate_054",
+  "scientific_name": "Phanogomphus diminutus",
+  "candidates": [
+    {
+      "title": "File:Phanogomphus diminutus - Jeff Clark - 497782624.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg/960px-Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Jeff Clark",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Phanogomphus diminutus in [[:en:North Carolina|North Carolina]]",
+      "categories": "INaturalist review needed|Media from iNaturalist|Creative Commons Attribution 4.0 missing SDC copyright license|Creative Commons Attribution missing SDC copyright status|Pages with local camera coordinates and missing SDC coordinates|Files with coordinates missing SDC location of creation|INaturalist images missing SDC depicts|Phanogomphus diminutus",
+      "width": 2048,
+      "height": 1540,
+      "mime": "image/jpeg"
+    },
+    {
+      "title": "File:Phanogomphus diminutus - iNaturalist 497150535.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phanogomphus_diminutus_-_iNaturalist_497150535.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Phanogomphus_diminutus_-_iNaturalist_497150535.jpg/960px-Phanogomphus_diminutus_-_iNaturalist_497150535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Phanogomphus_diminutus_-_iNaturalist_497150535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Jeff Clark",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Phanogomphus diminutus, Marston, NC, US",
+      "categories": "Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Media from GBIF|INaturalist images missing SDC depicts",
+      "width": 1536,
+      "height": 2048,
+      "mime": "image/jpeg"
+    }
+  ]
+}

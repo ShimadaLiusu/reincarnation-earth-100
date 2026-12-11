@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="伊利诺伊洞穴钩虾 · 成年 · 弯身划水" style="--period:5s"><title>伊利诺伊洞穴钩虾 · 成年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#e6eeeb"/><path d="M0 210Q85 182 170 218T420 208V280H0Z" fill="#cedfd9"  /><path d="M30 60Q110 42 180 62M265 82Q320 70 382 79" fill="none" stroke="#fffdf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><g class="as-bubble" fill="none" stroke="#91b7b7" stroke-width="2"><circle cx="72" cy="105" r="5"/><circle cx="342" cy="140" r="7"/><circle cx="350" cy="110" r="3"/></g><ellipse cx="75" cy="238" rx="55" ry="17" fill="#b4c2b7" /><ellipse cx="330" cy="235" rx="60" ry="18" fill="#b3c4be" /><g transform="translate(210 151) scale(1)"><g class="as-float"><path d="M-68 10C-53-56 52-58 70-2Q57 28 32 22C48-8-14-31-43 12Z" fill="#c7bcaa"  /><path d="M-40 -23l-4 20" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-22 -29.731767878463174l-4 20" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-4 -30.274379414605455l-4 20" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 -24.12896006447894l-4 20" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 -16.945580037536573l-4 20" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g class="as-flipper"><path d="M-28 3l-12 29 9 9" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-9 3l-12 29 9 9" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M10 3l-12 29 9 9" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M28 3l-12 29 9 9" fill="none" stroke="#a99b87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g class="as-nod"><g transform="translate(55 4) scale(1)"><ellipse cx="0" cy="0" rx="19" ry="16" fill="#c7bcaa" /><circle cx="7" cy="-3" r="1.5" fill="#a69f90"/><path d="M14 0q37-35 59-26M13 7q39-9 52 4" fill="none" stroke="#aa9e8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="as-tail"><path d="M-50 8l-30 8 11-18-18-4 24-7Z" fill="#c7bcaa"  /></g></g></g></svg>

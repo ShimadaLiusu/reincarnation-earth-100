@@ -1,0 +1,1144 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "endOfRecords": true,
+  "count": 4,
+  "results": [
+    {
+      "key": 1320931554,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:04:22.637+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Gammarus acherondytes",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3fbaa2f7e-540b-4366-a37f-bb9a953da4df",
+            "http://purl.org/dc/terms/title": "IZ 1011217 Label",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Marilyn Schotte",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "438",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Documentation",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "432",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=12157&h=432",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 3,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "KZX8B",
+              "name": "Crustacea",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "MC",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "B8TXX",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7ZJJV",
+              "name": "Senticaudata",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "VS48X",
+              "name": "Gammarida",
+              "rank": "INFRAORDER"
+            },
+            {
+              "key": "7ZJKK",
+              "name": "Gammaridira",
+              "rank": "PARVORDER"
+            },
+            {
+              "key": "7NGMS",
+              "name": "Gammaroidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "9J9GM",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7P34G",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "3F882",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "229",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1231",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "4434",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2218440",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2219854",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2219854,
+      "kingdomKey": 1,
+      "phylumKey": 54,
+      "classKey": 229,
+      "orderKey": 1231,
+      "familyKey": 4434,
+      "genusKey": 2218440,
+      "speciesKey": 2219854,
+      "acceptedTaxonKey": 2219854,
+      "scientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "scientificNameAuthorship": "Hubricht & Mackins, 1940",
+      "acceptedScientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "order": "Amphipoda",
+      "family": "Gammaridae",
+      "genus": "Gammarus",
+      "species": "Gammarus acherondytes",
+      "genericName": "Gammarus",
+      "specificEpithet": "acherondytes",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "stateProvince": "Illinois",
+      "gadm": {},
+      "higherGeography": "United States, Illinois, Monroe County",
+      "year": 1999,
+      "month": 7,
+      "day": 25,
+      "eventDate": "1999-07-25",
+      "startDayOfYear": 206,
+      "endDayOfYear": 206,
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2014-10-17T14:48:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:04:22.637+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3a4f221d5-fd59-415f-be1e-80bece1875d5"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "IZ 1011217 Label",
+          "creator": "Marilyn Schotte",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=12157&h=432"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "P. Moss & D. Tecic",
+      "identifiedBy": "Lewis, Julian J., J. Lewis and Associates Biological Consulting",
+      "preparations": "Alcohol (Ethanol)",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Malacostraca",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3a4f221d5-fd59-415f-be1e-80bece1875d5",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "25 June 1999",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Rose Hole, Waterloo, 3 miles WSW of Waterloo",
+      "county": "Monroe County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "1320931554",
+      "occurrenceID": "http://n2t.net/ark:/65665/3a4f221d5-fd59-415f-be1e-80bece1875d5",
+      "catalogNumber": "USNM 1011217",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Arthropoda, Crustacea, Malacostraca, Eumalacostraca, Peracarida, Amphipoda, Gammaridea, Gammaridae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 2592280070,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:08:34.625+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Gammarus acherondytes",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m323155938-24bc-4aa3-b150-13ab3c8e2b8e",
+            "http://purl.org/dc/terms/title": "Sta Holsinger 570 card",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Adam Stergis",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1486",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Documentation",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "888",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=14769071&h=888",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 14,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "KZX8B",
+              "name": "Crustacea",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "MC",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "B8TXX",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7ZJJV",
+              "name": "Senticaudata",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "VS48X",
+              "name": "Gammarida",
+              "rank": "INFRAORDER"
+            },
+            {
+              "key": "7ZJKK",
+              "name": "Gammaridira",
+              "rank": "PARVORDER"
+            },
+            {
+              "key": "7NGMS",
+              "name": "Gammaroidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "9J9GM",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7P34G",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "3F882",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "229",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1231",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "4434",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2218440",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2219854",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2219854,
+      "kingdomKey": 1,
+      "phylumKey": 54,
+      "classKey": 229,
+      "orderKey": 1231,
+      "familyKey": 4434,
+      "genusKey": 2218440,
+      "speciesKey": 2219854,
+      "acceptedTaxonKey": 2219854,
+      "scientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "scientificNameAuthorship": "Hubricht & Mackins, 1940",
+      "acceptedScientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "order": "Amphipoda",
+      "family": "Gammaridae",
+      "genus": "Gammarus",
+      "species": "Gammarus acherondytes",
+      "genericName": "Gammarus",
+      "specificEpithet": "acherondytes",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "stateProvince": "Illinois",
+      "gadm": {},
+      "higherGeography": "United States, Illinois, St. Clair County",
+      "year": 1965,
+      "month": 6,
+      "day": 13,
+      "eventDate": "1965-06-13",
+      "startDayOfYear": 164,
+      "endDayOfYear": 164,
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2020-05-22T14:36:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:08:34.625+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3ae10fbc7-e882-4e53-82b6-934502f70308"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Sta Holsinger 570 card",
+          "creator": "Adam Stergis",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=14769071&h=888"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "J. Holsinger & R. Norton",
+      "identifiedBy": "Holsinger, John R., Old Dominion University (UNITED STATES)",
+      "preparations": "Alcohol (Ethanol)",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Malacostraca",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3ae10fbc7-e882-4e53-82b6-934502f70308",
+      "recordNumber": "H-570",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "13 JUN 1965",
+      "http://unknown.org/crawl_attempt": "535",
+      "georeferenceProtocol": "Getty Thesaurus of Geographic Names, May 2002",
+      "georeferenceRemarks": "Stemplers Cave, 2.0 miles south of Bluffside",
+      "locality": "Stempler's Cave",
+      "county": "St. Clair County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "2592280070",
+      "occurrenceID": "http://n2t.net/ark:/65665/3ae10fbc7-e882-4e53-82b6-934502f70308",
+      "catalogNumber": "USNM 1580199",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Arthropoda, Crustacea, Malacostraca, Eumalacostraca, Peracarida, Amphipoda, Gammaridea, Gammaridae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 2592301486,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:05:20.678+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Gammarus acherondytes",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3b6477b98-829e-4dc5-8219-cb425c6fa8fb",
+            "http://purl.org/dc/terms/title": "Sta Holsinger 4549 card",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Adam Stergis",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1486",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Documentation",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "885",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=14775451&h=885",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 1,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "KZX8B",
+              "name": "Crustacea",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "MC",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "B8TXX",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7ZJJV",
+              "name": "Senticaudata",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "VS48X",
+              "name": "Gammarida",
+              "rank": "INFRAORDER"
+            },
+            {
+              "key": "7ZJKK",
+              "name": "Gammaridira",
+              "rank": "PARVORDER"
+            },
+            {
+              "key": "7NGMS",
+              "name": "Gammaroidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "9J9GM",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7P34G",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "3F882",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "229",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1231",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "4434",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2218440",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2219854",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2219854,
+      "kingdomKey": 1,
+      "phylumKey": 54,
+      "classKey": 229,
+      "orderKey": 1231,
+      "familyKey": 4434,
+      "genusKey": 2218440,
+      "speciesKey": 2219854,
+      "acceptedTaxonKey": 2219854,
+      "scientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "scientificNameAuthorship": "Hubricht & Mackins, 1940",
+      "acceptedScientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "order": "Amphipoda",
+      "family": "Gammaridae",
+      "genus": "Gammarus",
+      "species": "Gammarus acherondytes",
+      "genericName": "Gammarus",
+      "specificEpithet": "acherondytes",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "stateProvince": "Illinois",
+      "gadm": {},
+      "higherGeography": "United States, Illinois, Monroe County",
+      "year": 1965,
+      "month": 6,
+      "day": 25,
+      "eventDate": "1965-06-25",
+      "startDayOfYear": 176,
+      "endDayOfYear": 176,
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2020-05-22T14:35:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:05:20.678+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3ebecd1c2-9d1e-4cb7-ac25-2ac800d1da86"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Sta Holsinger 4549 card",
+          "creator": "Adam Stergis",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=14775451&h=885"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "S. Peck",
+      "identifiedBy": "Holsinger, John R., Old Dominion University (UNITED STATES)",
+      "preparations": "Alcohol (Ethanol)",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Malacostraca",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3ebecd1c2-9d1e-4cb7-ac25-2ac800d1da86",
+      "recordNumber": "H-4549",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Fogelpole Cave",
+      "county": "Monroe County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "2592301486",
+      "occurrenceID": "http://n2t.net/ark:/65665/3ebecd1c2-9d1e-4cb7-ac25-2ac800d1da86",
+      "catalogNumber": "USNM 1580196",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Arthropoda, Crustacea, Malacostraca, Eumalacostraca, Peracarida, Amphipoda, Gammaridea, Gammaridae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    },
+    {
+      "key": 2592211032,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:05:26.739+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Gammarus acherondytes",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m394f4deda-7917-44a4-8407-c4721a342398",
+            "http://purl.org/dc/terms/title": "Sta Holsinger 569 card",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Adam Stergis",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1486",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Documentation",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "895",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=14769070&h=895",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 4,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "3F882",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "KZX8B",
+              "name": "Crustacea",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "MC",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "B8TXX",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7ZJJV",
+              "name": "Senticaudata",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "VS48X",
+              "name": "Gammarida",
+              "rank": "INFRAORDER"
+            },
+            {
+              "key": "7ZJKK",
+              "name": "Gammaridira",
+              "rank": "PARVORDER"
+            },
+            {
+              "key": "7NGMS",
+              "name": "Gammaroidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "9J9GM",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7P34G",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "3F882",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "acceptedUsage": {
+            "key": "2219854",
+            "name": "Gammarus acherondytes Hubricht & Mackins, 1940",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Hubricht & Mackins, 1940",
+            "genericName": "Gammarus",
+            "specificEpithet": "acherondytes",
+            "formattedName": "<i>Gammarus</i> <i>acherondytes</i> Hubricht & Mackins, 1940"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "229",
+              "name": "Malacostraca",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1231",
+              "name": "Amphipoda",
+              "rank": "ORDER"
+            },
+            {
+              "key": "4434",
+              "name": "Gammaridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2218440",
+              "name": "Gammarus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2219854",
+              "name": "Gammarus acherondytes",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "EN",
+          "issues": []
+        }
+      },
+      "taxonKey": 2219854,
+      "kingdomKey": 1,
+      "phylumKey": 54,
+      "classKey": 229,
+      "orderKey": 1231,
+      "familyKey": 4434,
+      "genusKey": 2218440,
+      "speciesKey": 2219854,
+      "acceptedTaxonKey": 2219854,
+      "scientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "scientificNameAuthorship": "Hubricht & Mackins, 1940",
+      "acceptedScientificName": "Gammarus acherondytes Hubricht & Mackins, 1940",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "order": "Amphipoda",
+      "family": "Gammaridae",
+      "genus": "Gammarus",
+      "species": "Gammarus acherondytes",
+      "genericName": "Gammarus",
+      "specificEpithet": "acherondytes",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "EN",
+      "stateProvince": "Illinois",
+      "gadm": {},
+      "higherGeography": "United States, Illinois, Monroe County",
+      "year": 1965,
+      "month": 10,
+      "day": 27,
+      "eventDate": "1965-10-27",
+      "startDayOfYear": 300,
+      "endDayOfYear": 300,
+      "issues": [
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2021-11-10T14:15:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:05:26.739+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/30eead279-1409-4a22-92bd-71a3ca0fc747"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Sta Holsinger 569 card",
+          "creator": "Adam Stergis",
+          "publisher": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=14769070&h=895"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "0174f5b3-da29-4967-b8dc-ce75ed53e35d",
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "S. Peck",
+      "identifiedBy": "Holsinger, John R., Old Dominion University (UNITED STATES)",
+      "preparations": "Alcohol (Ethanol)",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "class": "Malacostraca",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/30eead279-1409-4a22-92bd-71a3ca0fc747",
+      "recordNumber": "H-569",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "http://unknown.org/crawl_attempt": "535",
+      "locality": "Pautler Cave",
+      "county": "Monroe County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "IZ",
+      "gbifID": "2592211032",
+      "occurrenceID": "http://n2t.net/ark:/65665/30eead279-1409-4a22-92bd-71a3ca0fc747",
+      "catalogNumber": "USNM 1580198",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Arthropoda, Crustacea, Malacostraca, Eumalacostraca, Peracarida, Amphipoda, Gammaridea, Gammaridae",
+      "collectionID": "urn:uuid:f14c21a9-8cbf-4c8b-817f-d19d427e2dd6"
+    }
+  ],
+  "facets": []
+}

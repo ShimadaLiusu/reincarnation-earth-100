@@ -1,0 +1,26 @@
+const { chromium } = require('C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+(async () => {
+  const browser = await chromium.launch({ headless:true, channel:'msedge' });
+  const page = await browser.newPage({ viewport:{width:1280,height:900} });
+  const errors=[];
+  page.on('pageerror', e=>errors.push(e.message));
+  page.on('response', r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
+  await page.goto('http://127.0.0.1:4173/photos.html');
+  await page.locator('article').last().waitFor();
+  await page.evaluate(()=>document.querySelectorAll('img').forEach(img=>img.loading='eager'));
+  await page.waitForFunction(()=>[...document.images].every(img=>img.complete));
+  const gallery=await page.evaluate(()=>({cards:document.querySelectorAll('article').length,images:document.images.length,broken:[...document.images].filter(img=>!img.naturalWidth).map(img=>img.src)}));
+  if(gallery.cards!==100||gallery.images!==95||gallery.broken.length)throw Error(JSON.stringify(gallery));
+  await page.screenshot({path:'research/photos/gallery-desktop.png'});
+  await page.goto('http://127.0.0.1:4173/');
+  await page.locator('[data-action="collection"]').first().click();
+  await page.locator('[data-id="invertebrate_001"]').click();
+  await page.locator('.collection-detail img').waitFor();
+  await page.screenshot({path:'research/photos/game-photo-desktop.png'});
+  await page.setViewportSize({width:390,height:844});
+  await page.screenshot({path:'research/photos/game-photo-mobile.png'});
+  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+  if(overflow||errors.length)throw Error(JSON.stringify({overflow,errors}));
+  await browser.close();
+  console.log(JSON.stringify({gallery,errors,overflow}));
+})().catch(e=>{console.error(e);process.exitCode=1;});

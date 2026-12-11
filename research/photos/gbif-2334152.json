@@ -1,0 +1,1077 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "endOfRecords": true,
+  "count": 3,
+  "results": [
+    {
+      "key": 2266118440,
+      "datasetKey": "93c707dc-4708-47fc-93d8-424702116442",
+      "publishingOrgKey": "927f1e70-cf74-11d8-bf68-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "0479d6b2-a4f4-4307-8346-0b80e8c88c66",
+        "1f2c0cbe-40df-43f6-ba07-e76133e78c31"
+      ],
+      "installationKey": "998fa743-e3d2-41bd-8cd3-754e22581224",
+      "hostingOrganizationKey": "927f1e70-cf74-11d8-bf68-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "DWC_ARCHIVE",
+      "lastCrawled": "2026-11-03T19:37:39.615+00:00",
+      "lastParsed": "2026-11-06T02:19:28.386+00:00",
+      "crawlId": 369,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://purl.org/dc/terms/identifier": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_lg.jpg",
+            "http://ns.adobe.com/xap/1.0/rights/Owner": "bellfishes",
+            "http://ns.adobe.com/xap/1.0/MetadataDate": "2016-09-13 15:18:09",
+            "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://bellatlas.umn.edu/collections/individual/index.php?occid=203880",
+            "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+            "http://purl.org/dc/terms/format": "image/jpeg",
+            "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:53a4e3cd-713a-4fe1-841f-669a79a0defa",
+            "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_tn.jpg",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "Users are required to adhere to Bell Museum collections policy. Questions may be directed to the curator in charge.",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_lg.jpg",
+            "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+            "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713.jpg",
+            "http://purl.org/dc/terms/rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC0 1.0 (Public-domain)",
+            "http://purl.org/dc/terms/type": "StillImage"
+          }
+        ],
+        "http://rs.tdwg.org/dwc/terms/Identification": [
+          {
+            "http://rs.tdwg.org/dwc/terms/specificEpithet": "asperrimus",
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrimus",
+            "http://purl.org/dc/terms/modified": "2025-04-02 14:14:43",
+            "http://portal.idigbio.org/terms/recordID": "acd6423c-7b19-470e-82d9-97f523073763",
+            "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+            "http://rs.tdwg.org/dwc/terms/genus": "Cottus",
+            "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d."
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYFL",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "YYFL",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYFL",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334152",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_ID_NOT_FOUND"
+          ]
+        }
+      },
+      "taxonKey": 2334152,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334152,
+      "acceptedTaxonKey": 2334152,
+      "scientificName": "Cottus asperrimus Rutter, 1908",
+      "scientificNameAuthorship": "Rutter, 1908",
+      "acceptedScientificName": "Cottus asperrimus Rutter, 1908",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus asperrimus",
+      "genericName": "Cottus",
+      "specificEpithet": "asperrimus",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "stateProvince": "California",
+      "gadm": {},
+      "year": 1974,
+      "month": 8,
+      "day": 9,
+      "eventDate": "1974-08-09",
+      "startDayOfYear": 221,
+      "endDayOfYear": 221,
+      "issues": [
+        "TAXON_ID_NOT_FOUND",
+        "AMBIGUOUS_COLLECTION"
+      ],
+      "modified": "2025-08-06T09:45:30.000+00:00",
+      "lastInterpreted": "2026-11-06T02:19:28.386+00:00",
+      "references": "https://bellatlas.umn.edu/collections/individual/index.php?occid=203880",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "203880"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "rightsHolder": "bellfishes",
+          "identifier": "https://bellatlas-images.s3.msi.umn.edu/JFBM_Fishes/00022/JFBM-FISH-0022713_lg.jpg"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "283b0179-5657-4959-9547-a64470481c77",
+      "isInCluster": false,
+      "recordedBy": "Daniels; Geary",
+      "preparations": "70% Ethanol - 4",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "rightsHolder": "Bell Museum, University of Minnesota",
+      "identifier": "203880",
+      "verbatimEventDate": "8/9/74",
+      "http://unknown.org/crawl_attempt": "369",
+      "http://unknown.org/recordID": "8d51403e-6413-11e3-81f0-12313d0829ba",
+      "locality": "Spring Creek, Fall River Basin",
+      "county": "Shasta",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "Fishes",
+      "gbifID": "2266118440",
+      "occurrenceID": "8d51403e-6413-11e3-81f0-12313d0829ba",
+      "taxonID": "13512",
+      "catalogNumber": "22713",
+      "institutionCode": "JFBM",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "occurrenceRemarks": "JFBM 22713 Cottus asperrimus collected 9 August and 9 September 1974. JFBM 23955 Cottus klamathensis collected 9 August 1974.",
+      "accessRights": "Users are required to adhere to Bell Museum collections policy. Questions may be directed to the curator in charge.",
+      "collectionID": "9aa052ca-6413-11e3-81f0-12313d0829ba"
+    },
+    {
+      "key": 1321492032,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:06:26.351+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m34fa2711a-aaa3-441c-a435-d766fcba5875",
+            "http://purl.org/dc/terms/title": "Cottus asperrima USNM 58500 holotype radiograph dorsal view",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Raredon, Sandra J.",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1987",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "653",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5013230&h=653",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3742301b1-fb66-4eb1-ae8c-be970a1ec414",
+            "http://purl.org/dc/terms/title": "Cottus asperrima RAD112107-001",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1698",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4271",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11030937&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m379c53077-7373-4b23-9443-f6b12324afad",
+            "http://purl.org/dc/terms/title": "Cottus asperrima USNM 58500 holotype radiograph lateral view",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Raredon, Sandra J.",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "2078",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "624",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5013231&h=624",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m37d0a5a27-bdaf-4888-9a9b-1420635c55b8",
+            "http://purl.org/dc/terms/title": "Cottus asperrima USNM 058500 holotype photograph lateral view",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Raredon, Sandra J.",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "2546",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "717",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5013233&h=717",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3cf28c55c-294b-4a38-91cd-9a6d3ddf2212",
+            "http://purl.org/dc/terms/title": "Uranidea asperrima P04475 illustration",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/terms/description": "Accession # 239954. Scanned with funding from Seidell Grant.",
+            "http://purl.org/dc/elements/1.1/creator": "Baldwin, Albertus H.",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "450",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "183",
+            "http://purl.org/dc/elements/1.1/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5009480&h=183",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "Usage Conditions Apply",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://www.si.edu/termsofuse"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3e0624fed-f4ea-4ea2-81ef-aadbe1607b1f",
+            "http://purl.org/dc/terms/title": "Cottus asperrima USNM 58500 holotype photograph ventral view",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Raredon, Sandra J.",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "2665",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "811",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5013234&h=811",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3fa5c7630-ad9b-4858-9723-5797b28db7fd",
+            "http://purl.org/dc/terms/title": "Cottus asperrima USNM 58500 holotype photograph dorsal view",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Raredon, Sandra J.",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "2601",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "945",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=5013232&h=945",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "PRESERVED_SPECIMEN",
+      "individualCount": 1,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYFK",
+            "name": "Cottus asperrima Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrima",
+            "formattedName": "<i>Cottus</i> <i>asperrima</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "YYFL",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYFL",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334152",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_MATCH_FUZZY"
+          ]
+        }
+      },
+      "taxonKey": 2334152,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334152,
+      "acceptedTaxonKey": 2334152,
+      "scientificName": "Cottus asperrimus Rutter, 1908",
+      "scientificNameAuthorship": "Rutter, 1908",
+      "acceptedScientificName": "Cottus asperrimus Rutter, 1908",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus asperrimus",
+      "genericName": "Cottus",
+      "specificEpithet": "asperrimus",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "decimalLatitude": 41.1027,
+      "decimalLongitude": -121.549,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "California",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.5_1",
+          "name": "California"
+        },
+        "level2": {
+          "gid": "USA.5.45_1",
+          "name": "Shasta"
+        }
+      },
+      "higherGeography": "North America, United States, California, Shasta County",
+      "year": 1898,
+      "month": 8,
+      "day": 28,
+      "eventDate": "1898-08-28",
+      "startDayOfYear": 240,
+      "endDayOfYear": 240,
+      "typeStatus": "Holotype",
+      "issues": [
+        "GEODETIC_DATUM_INVALID",
+        "GEODETIC_DATUM_ASSUMED_WGS84",
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2017-10-18T11:20:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:06:26.351+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3bdb0df03-a11f-4748-aa34-d0eb80e17885"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima USNM 58500 holotype radiograph dorsal view",
+          "creator": "Raredon, Sandra J.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5013230&h=653"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima RAD112107-001",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11030937&h=2000"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima USNM 58500 holotype radiograph lateral view",
+          "creator": "Raredon, Sandra J.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5013231&h=624"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima USNM 058500 holotype photograph lateral view",
+          "creator": "Raredon, Sandra J.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5013233&h=717"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Uranidea asperrima P04475 illustration",
+          "description": "Accession # 239954. Scanned with funding from Seidell Grant.",
+          "creator": "Baldwin, Albertus H.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "Usage Conditions Apply",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5009480&h=183"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima USNM 58500 holotype photograph ventral view",
+          "creator": "Raredon, Sandra J.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5013234&h=811"
+        },
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima USNM 58500 holotype photograph dorsal view",
+          "creator": "Raredon, Sandra J.",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=5013232&h=945"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "institutionKey": "586ee56e-b0fe-4dff-b7f9-aeb104f3308a",
+      "collectionKey": "fc904fab-a33c-4ca8-bd23-698ddb026f26",
+      "isInCluster": true,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "C. Rutter & F. Chamberlain",
+      "preparations": "Radiograph; Illustration; Photograph",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3bdb0df03-a11f-4748-aa34-d0eb80e17885",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "1898 Aug 28 - 0000 00 00",
+      "http://unknown.org/crawl_attempt": "535",
+      "georeferenceProtocol": "FishNet 2 (2015, January 13). Collaborative Georeferencing Project: Repatriation Phase. http://fishnet2.net/repatriation.html",
+      "locality": "Fall River, Dana, California",
+      "county": "Shasta County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "FISH",
+      "gbifID": "1321492032",
+      "occurrenceID": "http://n2t.net/ark:/65665/3bdb0df03-a11f-4748-aa34-d0eb80e17885",
+      "catalogNumber": "USNM 58500",
+      "institutionCode": "USNM",
+      "higherClassification": "Animalia, Chordata, Vertebrata, Osteichthyes, Actinopterygii, Neopterygii, Acanthopterygii, Scorpaeniformes, Cottoidei, Cottidae",
+      "collectionID": "urn:uuid:09c9cf5f-f5d3-48cc-b5c8-cd9b9fbd631f"
+    },
+    {
+      "key": 1322843502,
+      "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+      "publishingOrgKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "networkKeys": [
+        "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+        "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+      ],
+      "installationKey": "b2ff19b5-d74f-40d2-82f1-ec5db01e8e31",
+      "hostingOrganizationKey": "bc092ff0-02e4-11dc-991f-b8a03c50a862",
+      "publishingCountry": "US",
+      "protocol": "EML",
+      "lastCrawled": "2026-12-02T11:13:28.292+00:00",
+      "lastParsed": "2026-12-02T12:06:42.561+00:00",
+      "crawlId": 535,
+      "extensions": {
+        "http://rs.tdwg.org/ac/terms/Multimedia": [
+          {
+            "http://rs.tdwg.org/dwc/terms/scientificName": "Cottus asperrima",
+            "http://purl.org/dc/terms/identifier": "http://n2t.net/ark:/65665/m3742301b1-fb66-4eb1-ae8c-be970a1ec414",
+            "http://purl.org/dc/terms/title": "Cottus asperrima RAD112107-001",
+            "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+            "http://purl.org/dc/elements/1.1/creator": "Division of Fishes",
+            "http://rs.tdwg.org/ac/terms/licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+            "http://rs.tdwg.org/ac/terms/providerLiteral": "Smithsonian Institution, NMNH, Fishes",
+            "http://ns.adobe.com/exif/1.0/PixelXDimension": "1698",
+            "http://rs.tdwg.org/ac/terms/subjectCategoryVocabulary": "Specimen/Object",
+            "http://ns.adobe.com/exif/1.0/PixelYDimension": "4271",
+            "http://purl.org/dc/elements/1.1/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+            "http://rs.tdwg.org/ac/terms/accessURI": "https://collections.nmnh.si.edu/media/?i=11030937&h=2000",
+            "http://purl.org/dc/elements/1.1/type": "image",
+            "http://purl.org/dc/elements/1.1/source": "Division of Fishes NMNH Smithsonian Institution",
+            "http://purl.org/dc/terms/rights": "CC0",
+            "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "basisOfRecord": "MACHINE_OBSERVATION",
+      "individualCount": 1,
+      "occurrenceStatus": "DETECTED",
+      "classifications": {
+        "7ddf754f-d193-4cc9-b351-99906754a03b": {
+          "usage": {
+            "key": "YYFK",
+            "name": "Cottus asperrima Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrima",
+            "formattedName": "<i>Cottus</i> <i>asperrima</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "YYFL",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "SYNONYM",
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "8VR36",
+              "name": "Actinopterygii",
+              "rank": "GIGACLASS"
+            },
+            {
+              "key": "KTWM8",
+              "name": "Actinopteri",
+              "rank": "SUPERCLASS"
+            },
+            {
+              "key": "8V4VD",
+              "name": "Teleostei",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PC",
+              "name": "Perciformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "KV662",
+              "name": "Cottoidei",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KV2G7",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "KV668",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "YYFL",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NE",
+          "issues": []
+        },
+        "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+          "usage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "acceptedUsage": {
+            "key": "2334152",
+            "name": "Cottus asperrimus Rutter, 1908",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "authorship": "Rutter, 1908",
+            "genericName": "Cottus",
+            "specificEpithet": "asperrimus",
+            "formattedName": "<i>Cottus</i> <i>asperrimus</i> Rutter, 1908"
+          },
+          "taxonomicStatus": "ACCEPTED",
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "590",
+              "name": "Scorpaeniformes",
+              "rank": "ORDER"
+            },
+            {
+              "key": "8621",
+              "name": "Cottidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2334066",
+              "name": "Cottus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2334152",
+              "name": "Cottus asperrimus",
+              "rank": "SPECIES"
+            }
+          ],
+          "iucnRedListCategoryCode": "NT",
+          "issues": [
+            "TAXON_MATCH_FUZZY"
+          ]
+        }
+      },
+      "taxonKey": 2334152,
+      "kingdomKey": 1,
+      "phylumKey": 44,
+      "orderKey": 590,
+      "familyKey": 8621,
+      "genusKey": 2334066,
+      "speciesKey": 2334152,
+      "acceptedTaxonKey": 2334152,
+      "scientificName": "Cottus asperrimus Rutter, 1908",
+      "scientificNameAuthorship": "Rutter, 1908",
+      "acceptedScientificName": "Cottus asperrimus Rutter, 1908",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "order": "Scorpaeniformes",
+      "family": "Cottidae",
+      "genus": "Cottus",
+      "species": "Cottus asperrimus",
+      "genericName": "Cottus",
+      "specificEpithet": "asperrimus",
+      "taxonRank": "SPECIES",
+      "taxonomicStatus": "ACCEPTED",
+      "iucnRedListCategory": "NT",
+      "decimalLatitude": 41.1027,
+      "decimalLongitude": -121.549,
+      "continent": "NORTH_AMERICA",
+      "stateProvince": "California",
+      "gadm": {
+        "level0": {
+          "gid": "USA",
+          "name": "United States"
+        },
+        "level1": {
+          "gid": "USA.5_1",
+          "name": "California"
+        },
+        "level2": {
+          "gid": "USA.5.45_1",
+          "name": "Shasta"
+        }
+      },
+      "higherGeography": "North America, United States, California, Shasta County",
+      "year": 1898,
+      "month": 8,
+      "day": 28,
+      "eventDate": "1898-08-28",
+      "startDayOfYear": 240,
+      "endDayOfYear": 240,
+      "issues": [
+        "GEODETIC_DATUM_INVALID",
+        "GEODETIC_DATUM_ASSUMED_WGS84",
+        "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT"
+      ],
+      "modified": "2018-10-25T14:18:00.000+00:00",
+      "lastInterpreted": "2026-12-02T12:06:42.561+00:00",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "isSequenced": false,
+      "identifiers": [
+        {
+          "identifier": "http://n2t.net/ark:/65665/3f994a123-0560-4681-8bf0-3b2519f4d839"
+        }
+      ],
+      "media": [
+        {
+          "type": "StillImage",
+          "format": "image/jpeg",
+          "title": "Cottus asperrima RAD112107-001",
+          "source": "Division of Fishes NMNH Smithsonian Institution",
+          "creator": "Division of Fishes",
+          "publisher": "Smithsonian Institution, NMNH, Fishes",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "identifier": "https://collections.nmnh.si.edu/media/?i=11030937&h=2000"
+        }
+      ],
+      "facts": [],
+      "relations": [],
+      "isInCluster": false,
+      "datasetName": "NMNH Extant Biology",
+      "recordedBy": "C. Rutter & F. Chamberlain",
+      "preparations": "Polyester",
+      "dnaSequenceID": [],
+      "nucleotideSequence": [],
+      "geodeticDatum": "WGS84",
+      "countryCode": "US",
+      "recordedByIDs": [],
+      "identifiedByIDs": [],
+      "gbifRegion": "NORTH_AMERICA",
+      "country": "United States of America",
+      "publishedByGbifRegion": "NORTH_AMERICA",
+      "identifier": "http://n2t.net/ark:/65665/3f994a123-0560-4681-8bf0-3b2519f4d839",
+      "institutionID": "urn:lsid:biocol.org:col:34871",
+      "verbatimEventDate": "1898 Aug 28 - 0000 00 00",
+      "http://unknown.org/crawl_attempt": "535",
+      "georeferenceProtocol": "FishNet 2 (2015, January 13). Collaborative Georeferencing Project: Repatriation Phase. http://fishnet2.net/repatriation.html",
+      "locality": "Fall River, Dana, California",
+      "county": "Shasta County",
+      "http://unknown.org/allowCoordinatesFlipping": "true",
+      "collectionCode": "FISH",
+      "gbifID": "1322843502",
+      "occurrenceID": "http://n2t.net/ark:/65665/3f994a123-0560-4681-8bf0-3b2519f4d839",
+      "catalogNumber": "USNM RAD112107",
+      "institutionCode": "USNM",
+      "occurrenceRemarks": "Radiograph is of a holotype; The Smithsonian NMNH Division of Fishes uses the convention of maintaining the original species name for type specimens designated at the time of description. The currently accepted name for this species is Cottus asperrimus.",
+      "higherClassification": "Animalia, Chordata, Vertebrata, Osteichthyes, Actinopterygii, Neopterygii, Acanthopterygii, Scorpaeniformes, Cottoidei, Cottidae",
+      "collectionID": "urn:uuid:09c9cf5f-f5d3-48cc-b5c8-cd9b9fbd631f"
+    }
+  ],
+  "facets": []
+}
