@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="红原鸡 · 暮年 · 安静栖息" style="--period:7.5s"><title>红原鸡 · 暮年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#edf2e7"/><circle cx="338" cy="59" r="26" fill="#e6d6aa"/><path d="M0 216Q95 191 196 218T420 213V280H0Z" fill="#e0e4ce"  /><g class="as-leaf" stroke="#9fb697" stroke-width="7"><path d="M54 236V66M81 244V98M357 240V66" fill="none" stroke="#9fb697" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g><g fill="#7f9f7f"><path d="M55 111Q17 77 26 70Q58 74 55 111M81 155Q119 111 126 126Q115 151 81 155M356 122Q319 87 320 107Q330 128 356 122" fill="#8eaa87"  /></g><ellipse cx="210" cy="230" rx="87" ry="8" fill="#607970" opacity=".1"/><g transform="translate(210 164) scale(0.94)"><g class="as-breathe"><path d="M-13 24v29h12" fill="none" stroke="#b5a075" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 24v29h12" fill="none" stroke="#b5a075" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><g class="as-tail"><path d="M-25 9Q-109-79-93-12Q-83-44-75 9Q-74-12-46 26Z" fill="#5d8074"  /></g><ellipse cx="0" cy="4" rx="42" ry="30" fill="#b69458" /><ellipse cx="-9" cy="3" rx="27" ry="19" fill="#9b714a" /><g class="as-nod"><g transform="translate(32 -29) scale(1)"><path d="M-16 39L-18-1Q0-25 15-2L20 23Z" fill="#b98d56"  /><path d="M-16-9Q-24-28-13-26Q-11-44-2-27Q11-43 14-15Z" fill="#b76855"  /><ellipse cx="15" cy="15" rx="7" ry="12" fill="#b76855" /><path d="M4 -3q3 3 6 0" fill="none" stroke="#354643" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 3l19 7-19 3Z" fill="#b5a06d"  /></g></g></g></g><path d="M298 174q6-8 12 0m-4-10q5-7 10 0" fill="none" stroke="#94a89d" stroke-width="2" stroke-linecap="round" opacity=".6"/></svg>

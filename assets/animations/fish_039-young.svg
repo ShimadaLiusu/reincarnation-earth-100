@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" class="animal-scene " role="img" aria-label="崔乌伊吸口鱼 · 幼年 · 小鱼试游" style="--period:3.6s"><title>崔乌伊吸口鱼 · 幼年</title><style>
+.animal-scene .as-float{animation:as-float var(--period,5s) ease-in-out infinite}
+.animal-scene .as-breathe{animation:as-breathe var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-tail{animation:as-tail calc(var(--period,5s)*.65) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 50%}
+.animal-scene .as-flipper{animation:as-fin calc(var(--period,5s)*.8) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-nod{animation:as-nod var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-blink{animation:as-blink 6s infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-bubble{animation:as-bubble 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.animal-scene .as-leaf{animation:as-leaf 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-hammer{animation:as-hammer 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.animal-scene .as-shell{animation:as-shell var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0%}
+.animal-scene .as-wave{animation:as-wave var(--period,5s) ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.animal-scene.is-paused *, .is-paused .animal-scene *{animation-play-state:paused!important}
+@keyframes as-float{0%,100%{transform:translate(-5px,1px)}50%{transform:translate(6px,-5px)}}
+@keyframes as-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.025)}}
+@keyframes as-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@keyframes as-fin{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes as-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(4deg)}}
+@keyframes as-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes as-bubble{0%,100%{transform:translateY(4px);opacity:.2}50%{transform:translateY(-12px);opacity:.65}}
+@keyframes as-leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes as-hammer{0%,40%,100%{transform:translateY(0)}25%{transform:translateY(-7px)}35%{transform:translateY(2px)}}
+@keyframes as-shell{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
+@keyframes as-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.animal-scene *{animation:none!important}}
+</style><rect width="420" height="280" rx="24" fill="#e6eeeb"/><path d="M0 210Q85 182 170 218T420 208V280H0Z" fill="#cedfd9"  /><path d="M30 60Q110 42 180 62M265 82Q320 70 382 79" fill="none" stroke="#fffdf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><g class="as-bubble" fill="none" stroke="#91b7b7" stroke-width="2"><circle cx="72" cy="105" r="5"/><circle cx="342" cy="140" r="7"/><circle cx="350" cy="110" r="3"/></g><ellipse cx="75" cy="238" rx="55" ry="17" fill="#b4c2b7" /><ellipse cx="330" cy="235" rx="60" ry="18" fill="#b3c4be" /><g transform="translate(210 151) scale(0.74)"><g class="as-float"><g class="as-tail"><path d="M-64 0L-102-25Q-91 3 -102 28L-64 14Z" fill="#8c9c87"  /></g><path d="M-37 -31Q-18 -66 8 -37Q26 -62 39 -33Z" fill="#8c9c87"  /><path d="M-76 0Q-34.2 -57 41.800000000000004 -38Q94 -12 76 12Q30.400000000000002 55 -76 12Z" fill="#8c9c87"  /><path d="M-53 18Q4 53 70 15Q15 44 -53 18Z" fill="#d8deca"  /><path d="M-50 -9q9 8 0 16M-41 6q9 8 0 16" fill="none" stroke="#d1d7c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-30 -9q9 8 0 16M-21 6q9 8 0 16" fill="none" stroke="#d1d7c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 -9q9 8 0 16M-1 6q9 8 0 16" fill="none" stroke="#d1d7c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M10 -9q9 8 0 16M19 6q9 8 0 16" fill="none" stroke="#d1d7c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 -9q9 8 0 16M39 6q9 8 0 16" fill="none" stroke="#d1d7c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><g class="as-flipper"><path d="M14 9Q-2 39-18 28L1 7Z" fill="#799a8b"  /></g><g class="as-blink"><circle cx="54.72" cy="-9" r="3" fill="#354643"/><circle cx="55.72" cy="-10" r="0.9" fill="#fffdf6"/></g><path d="M40.28-9q-6 12 0 24" fill="none" stroke="#5f7e6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="75" cy="15" rx="8" ry="4" fill="#7d8e74" /><ellipse cx="75" cy="15" rx="4" ry="2" fill="#d7d6ba" /></g></g></svg>

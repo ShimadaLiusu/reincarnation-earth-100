@@ -1,0 +1,4537 @@
+[
+  {
+    "id": "invertebrate_001",
+    "name": "南极磷虾",
+    "category": "invertebrate",
+    "scientific_name": "Euphausia superba",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_001.jpg",
+    "photo_credit": {
+      "author": "Uwe Kils",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg",
+      "title": "File:Antarctic krill (Euphausia superba).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 780000000000000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_excluding_eggs_larvae",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.bas.ac.uk/project/krillbase/",
+        "https://tnaqa.mirrorweb.com/ukgwa/20260702060453mp_/https%3A/www.bas.ac.uk/project/krillbase/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "BAS KRILLBASE 给出约 780 万亿个体，不含卵和幼体；页面未给该总数对应的单一统计年。样本网格的密度指标不能另行直接加总。",
+      "followup_search_query": "南极磷虾 Euphausia superba global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_031",
+    "name": "豪勋爵岛竹节虫",
+    "category": "invertebrate",
+    "scientific_name": "Dryococelus australis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_031.jpg",
+    "photo_credit": {
+      "author": "Granitethighs",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Island_stick_insect_Dryococelus_australis_10June2011_PalmNursery.jpg",
+      "title": "File:Lord Howe Island stick insect Dryococelus australis 10June2011 PalmNursery.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 25,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": null,
+      "lower_bound": 20,
+      "upper_bound": 30,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.zoo.org.au/fighting-extinction/threatened-species/lord-howe-island-stick-insect/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Zoos Victoria 正文给唯一野生种群 20–30 只；页尾另列 9–35，保留正文口径并披露冲突。仅野生，不含全球保育繁殖个体；页面未标统计年。点值是取整区间中点。",
+      "followup_search_query": "Dryococelus australis global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Island_stick_insect_Dryococelus_australis_10June2011_PalmNursery.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_032",
+    "name": "路易斯安那珍珠蚌",
+    "category": "invertebrate",
+    "scientific_name": "Margaritifera hembeli",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_032.jpg",
+    "photo_credit": {
+      "author": "Tony Brady / USFWS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Margaritifera_hembeli.jpg",
+      "title": "File:Margaritifera hembeli.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 78132,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_surveyed",
+      "reference_period": "2007–2009 surveys",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.112056/Margaritifera_hembeli"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "2007–2009 年全分布区调查汇总，共 78132；历史调查值，不是查询日实时总量。",
+      "followup_search_query": "Margaritifera hembeli global population abundance individuals",
+      "source_assessment_reviewed_at": "2018-12-15"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Louisiana Pearlshell",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Margaritifera_hembeli.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_033",
+    "name": "福希洞穴螺",
+    "category": "invertebrate",
+    "scientific_name": "Amnicola cora",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": null,
+    "photo_credit": null,
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 500,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_known_wild",
+      "reference_period": "2002; published 2003",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116372/Amnicola_cora"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "仅发现于一个洞穴；2002 年唯一已知地点总体估计 500。覆盖已知野生分布，但不能排除未发现种群。",
+      "followup_search_query": "Amnicola cora global population abundance individuals",
+      "source_assessment_reviewed_at": "2005-09-29"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Foushee Cavesnail",
+    "photo_reference": {
+      "status": "reference_only",
+      "source_url": "https://www.inaturalist.org/photos/713238319",
+      "taxon_url": "https://www.inaturalist.org/taxa/93858",
+      "image_url": "https://static.inaturalist.org/photos/713238319/medium.jpg",
+      "author": "Dustin Lynch",
+      "license": "All rights reserved",
+      "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_034",
+    "name": "纽科姆淡水螺",
+    "category": "invertebrate",
+    "scientific_name": "Erinna newcombi",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_034.jpg",
+    "photo_credit": {
+      "author": "Adams & Adams, 1855",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.236951_-_Erinna_newcombi_Adams_%26_Adams,_1855_-_Lymnaeidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - RMNH.MOL.236951 - Erinna newcombi Adams & Adams, 1855 - Lymnaeidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6500,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_known_wild",
+      "reference_period": "USFWS 2004/2006",
+      "lower_bound": 6000,
+      "upper_bound": 7000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.118386/Erinna_newcombi"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "USFWS 2004/2006 汇总六个已知种群为 6000–7000；不使用单点密度或样本数。 点值为原始范围的取整算术中点。",
+      "followup_search_query": "Erinna newcombi global population abundance individuals",
+      "source_assessment_reviewed_at": "2009-09-25"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Newcomb's Bugle",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.236951_-_Erinna_newcombi_Adams_%26_Adams,_1855_-_Lymnaeidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_035",
+    "name": "珊瑚粉沙丘虎甲",
+    "category": "invertebrate",
+    "scientific_name": "Cicindela albissima",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_035.jpg",
+    "photo_credit": {
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cicindela_albissima.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_albissima.jpg",
+      "title": "File:Cicindela albissima.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 900,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_adult_peak",
+      "reference_period": "1992 spring",
+      "lower_bound": 300,
+      "upper_bound": 1500,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116559/Cicindela_albissima"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "采用 1992 年春季整个狭小分布区成虫高峰估计 300–1500；此后有显著波动和下降，不标作当前值。 点值为原始范围的取整算术中点。",
+      "followup_search_query": "Cicindela albissima global population abundance individuals",
+      "source_assessment_reviewed_at": "2006-11-28"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Coral Pink Sand Dune Tiger Beetle",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_albissima.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_036",
+    "name": "卵石滩虎甲",
+    "category": "invertebrate",
+    "scientific_name": "Cicindela marginipennis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_036.jpg",
+    "photo_credit": {
+      "author": "David McCorquodale",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_marginipennis_50113436.jpg",
+      "title": "File:Cicindela marginipennis 50113436.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109719/Cicindela_marginipennis"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。加拿大 2007–2008 年数量不是全球数量；此处只采用全分布区评估档位，精确全球普查不足。",
+      "followup_search_query": "Cicindela marginipennis global population abundance individuals",
+      "source_assessment_reviewed_at": "2022-02-05"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Cobblestone Tiger Beetle",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_marginipennis_50113436.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_037",
+    "name": "迈阿密虎甲",
+    "category": "invertebrate",
+    "scientific_name": "Cicindelidia floridana",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_037.jpg",
+    "photo_credit": {
+      "author": "U.S. Fish and Wildlife Service Southeast Region",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miami_tiger_beetle.jpg",
+      "title": "File:Miami tiger beetle.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 126,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 250,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.115473/Cicindelidia_floridana"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。历史监测记录为成虫观察数量，评估档位很宽，不以观察到的几十只直接当总数。",
+      "followup_search_query": "Cicindelidia floridana global population abundance individuals",
+      "source_assessment_reviewed_at": "2014-09-30"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Miami Tiger Beetle",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miami_tiger_beetle.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_038",
+    "name": "库克峰林蜗牛",
+    "category": "invertebrate",
+    "scientific_name": "Ashmunella macromphala",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": null,
+    "photo_credit": null,
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.107881/Ashmunella_macromphala"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。基于有限岩坡调查；范围和数量仍需复查，1–1000 的中点不表示实际有 501 只。",
+      "followup_search_query": "Ashmunella macromphala global population abundance individuals",
+      "source_assessment_reviewed_at": "2022-08-02"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Cook's Peak Woodlandsnail",
+    "photo_reference": {
+      "status": "reference_only",
+      "source_url": "https://www.inaturalist.org/photos/699296431",
+      "taxon_url": "https://www.inaturalist.org/taxa/214411",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699296431/medium.jpg",
+      "author": "Thomas Everest",
+      "license": "cc-by-nc",
+      "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_039",
+    "name": "弧形椭圆蚌",
+    "category": "invertebrate",
+    "scientific_name": "Elliptio arctata",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_039.jpg",
+    "photo_credit": {
+      "author": "Conrad, 1834",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419228_-_Elliptio_arctata_(Conrad,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.419228 - Elliptio arctata (Conrad, 1834) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.117786/Elliptio_arctata"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。历史记录曾混入其他 Elliptio 种；采用数据库当前物种档位，保留分类与调查不确定性。",
+      "followup_search_query": "Elliptio arctata global population abundance individuals",
+      "source_assessment_reviewed_at": "2014-01-09"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Delicate Spike",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419228_-_Elliptio_arctata_(Conrad,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_040",
+    "name": "阿尔塔马哈弓蚌",
+    "category": "invertebrate",
+    "scientific_name": "Alasmidonta arcula",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_040.jpg",
+    "photo_credit": {
+      "author": "Nancy Lee",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.gbif.org/occurrence/1321622484",
+      "title": "Margaritana arcula Lea, 1838 USNM 86170",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.119192/Alasmidonta_arcula"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。仅有零散站点调查，全球档位跨度很大，不能视为精确资源量。",
+      "followup_search_query": "Alasmidonta arcula global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-12-10"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Altamaha Arcmussel",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.gbif.org/occurrence/1321622484",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_041",
+    "name": "库萨五脊蚌",
+    "category": "invertebrate",
+    "scientific_name": "Amblema elliottii",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_041.jpg",
+    "photo_credit": {
+      "author": "Lea, 1856",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419047_1_-_Amblema_elliottii_(Lea,_1856)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.419047 1 - Amblema elliottii (Lea, 1856) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 10000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.118231/Amblema_elliottii"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。来源说明当地丰度资料不足；保留评估档位，不把近年采得的少量个体直接当总数。",
+      "followup_search_query": "Amblema elliottii global population abundance individuals",
+      "source_assessment_reviewed_at": "2009-04-28"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Coosa Fiveridge",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419047_1_-_Amblema_elliottii_(Lea,_1856)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_042",
+    "name": "沃希托岩袋蚌",
+    "category": "invertebrate",
+    "scientific_name": "Arcidens wheeleri",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_042.jpg",
+    "photo_credit": {
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Arkansia_wheeleri.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arkansia_wheeleri.jpg",
+      "title": "File:Arkansia wheeleri.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1750,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1000,
+      "upper_bound": 2500,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.116326/Arcidens_wheeleri"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。调查密度及适生面积定义不同，历史区域估计不能直接相加；采用全球评估档位。",
+      "followup_search_query": "Arcidens wheeleri global population abundance individuals",
+      "source_assessment_reviewed_at": "2018-11-29"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Ouachita Rock Pocketbook",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arkansia_wheeleri.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_043",
+    "name": "驼峰珍珠蚌",
+    "category": "invertebrate",
+    "scientific_name": "Dromus dromas",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_043.jpg",
+    "photo_credit": {
+      "author": "Lea, 1834",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418124_-_Dromus_dromas_(Lea,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.418124 - Dromus dromas (Lea, 1834) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110730/Dromus_dromas"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。剩余种群持续下降且繁殖情况差，正文只说明可能不足千只；点值仅来自全球评估档位中点。",
+      "followup_search_query": "Dromus dromas global population abundance individuals",
+      "source_assessment_reviewed_at": "2020-09-29"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Dromedary Pearlymussel",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418124_-_Dromus_dromas_(Lea,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_044",
+    "name": "南方矛形蚌",
+    "category": "invertebrate",
+    "scientific_name": "Elliptio ahenea",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_044.jpg",
+    "photo_credit": {
+      "author": "Lea, 1845",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419151_-_Elliptio_ahenea_(Lea,_1845)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.419151 - Elliptio ahenea (Lea, 1845) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.1066201/Elliptio_ahenea"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。全分布区调查不充分，全球档位区间很宽。",
+      "followup_search_query": "Elliptio ahenea global population abundance individuals",
+      "source_assessment_reviewed_at": "2006-10-17"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Southern Lance",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419151_-_Elliptio_ahenea_(Lea,_1845)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_045",
+    "name": "裂壳珍珠蚌",
+    "category": "invertebrate",
+    "scientific_name": "Hemistena lata",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_045.jpg",
+    "photo_credit": {
+      "author": "Rafinesque, 1820",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418100_-_Hemistena_lata_(Rafinesque,_1820)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.418100 - Hemistena lata (Rafinesque, 1820) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 525,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 50,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109635/Hemistena_lata"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。残存地点数量很低；保留全球档位，不能把不足千只的说明变成精确点值。",
+      "followup_search_query": "Hemistena lata global population abundance individuals",
+      "source_assessment_reviewed_at": "2009-04-29"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Cracking Pearlymussel",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418100_-_Hemistena_lata_(Rafinesque,_1820)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_046",
+    "name": "粉红袋蚌",
+    "category": "invertebrate",
+    "scientific_name": "Lampsilis abrupta",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_046.jpg",
+    "photo_credit": {
+      "author": "Craig Stihler / USFWS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lampsilis_abrupta.jpg",
+      "title": "File:Lampsilis abrupta.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 51250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.114659/Lampsilis_abrupta"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。已有数量估计多限单条河流，采用数据库全分布区评估档位，不拼接区域值。",
+      "followup_search_query": "Lampsilis abrupta global population abundance individuals",
+      "source_assessment_reviewed_at": "2020-10-15"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Pink Mucket",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lampsilis_abrupta.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_047",
+    "name": "鸟翼珍珠蚌",
+    "category": "invertebrate",
+    "scientific_name": "Lemiox rimosus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_047.jpg",
+    "photo_credit": {
+      "author": "Rafinesque, 1831",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418092_-_Lemiox_rimosus_(Rafinesque,_1831)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "title": "File:Naturalis Biodiversity Center - ZMA.MOLL.418092 - Lemiox rimosus (Rafinesque, 1831) - Unionidae - Mollusc shell.jpeg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 525,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 50,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110500/Lemiox_rimosus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。历史移植只数不等于现存总数，点值来自全球档位，调查资料年份不一。",
+      "followup_search_query": "Lemiox rimosus global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-25"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Birdwing Pearlymussel",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418092_-_Lemiox_rimosus_(Rafinesque,_1831)_-_Unionidae_-_Mollusc_shell.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_048",
+    "name": "阿拉巴马鞋壳蚌",
+    "category": "invertebrate",
+    "scientific_name": "Medionidus acutissimus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_048.jpg",
+    "photo_credit": {
+      "author": "Harry Lee & Henry McCullagh",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Medionidus_acutissimus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medionidus_acutissimus.jpg",
+      "title": "File:Medionidus acutissimus.jpg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 10000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.120101/Medionidus_acutissimus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。全分布区有多处稀疏种群，局部密度不外推；采用全球评估档位。",
+      "followup_search_query": "Medionidus acutissimus global population abundance individuals",
+      "source_assessment_reviewed_at": "2013-12-10"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Alabama Moccasinshell",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medionidus_acutissimus.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_049",
+    "name": "马尼图洞穴螺",
+    "category": "invertebrate",
+    "scientific_name": "Antrorbis breweri",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_049.jpg",
+    "photo_credit": {
+      "author": "Turner Brockman",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antrorbis_breweri_-_Turner_Brockman_-_752023439.jpeg",
+      "title": "File:Antrorbis breweri - Turner Brockman - 752023439.jpeg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1275,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 50,
+      "upper_bound": 2500,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.107391/Antrorbis_breweri"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。数量档位基于极有限采集资料，缺少精确全种调查。",
+      "followup_search_query": "Antrorbis breweri global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-10-16"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Manitou Cavesnail",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antrorbis_breweri_-_Turner_Brockman_-_752023439.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_050",
+    "name": "尖形伊螺",
+    "category": "invertebrate",
+    "scientific_name": "Elimia acuta",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_050.jpg",
+    "photo_credit": {
+      "author": "Kamasky",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.gbif.org/occurrence/2235857271",
+      "title": "NMNH 1495210",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1275,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 50,
+      "upper_bound": 2500,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106885/Elimia_acuta"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。正文仅称极罕见，采用全球评估档位；资料陈旧，需后续调查。",
+      "followup_search_query": "Elimia acuta global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-10-30"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Acute Elimia",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.gbif.org/occurrence/2235857271",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_051",
+    "name": "旧金山叉尾豆娘",
+    "category": "invertebrate",
+    "scientific_name": "Ischnura gemina",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_051.jpg",
+    "photo_credit": {
+      "author": "JS Young",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ischnura_gemina.jpg",
+      "title": "File:Ischnura gemina.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1750,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1000,
+      "upper_bound": 2500,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.109487/Ischnura_gemina"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。以各地点可能数量支持全球档位，缺少同步全种普查。",
+      "followup_search_query": "Ischnura gemina global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-12-02"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "San Francisco Forktail",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ischnura_gemina.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_052",
+    "name": "山溪大蜻",
+    "category": "invertebrate",
+    "scientific_name": "Macromia margarita",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_052.jpg",
+    "photo_credit": {
+      "author": "Alesjif",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macromia_margarita.jpg",
+      "title": "File:Macromia margarita.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 10000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.113436/Macromia_margarita"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。成虫难以捕获，依据各溪流少量种群的专家评估，可信度有限。",
+      "followup_search_query": "Macromia margarita global population abundance individuals",
+      "source_assessment_reviewed_at": "2004-11-03"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Mountain River Cruiser",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macromia_margarita.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_053",
+    "name": "热带小豆娘",
+    "category": "invertebrate",
+    "scientific_name": "Nehalennia minuta",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_053.jpg",
+    "photo_credit": {
+      "author": "Lon Brehmer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.inaturalist.org/observations/386376021",
+      "title": "iNaturalist photo 707422204",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.637783/Nehalennia_minuta"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。单地点观察 16 只不是全球总数，此处记录的是数据库全球数量档位。",
+      "followup_search_query": "Nehalennia minuta global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-03-26"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Tropical Sprite",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.inaturalist.org/observations/386376021",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_054",
+    "name": "微小棒腹蜻",
+    "category": "invertebrate",
+    "scientific_name": "Phanogomphus diminutus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_054.jpg",
+    "photo_credit": {
+      "author": "Jeff Clark",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg",
+      "title": "File:Phanogomphus diminutus - Jeff Clark - 497782624.jpeg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.113197/Phanogomphus_diminutus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。各地点数量为概略推测；使用全球评估档位，不声称已完成普查。",
+      "followup_search_query": "Phanogomphus diminutus global population abundance individuals",
+      "source_assessment_reviewed_at": "2009-05-28"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Diminutive Clubtail",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_055",
+    "name": "切罗基棒腹蜻",
+    "category": "invertebrate",
+    "scientific_name": "Stenogomphurus consanguis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_055.jpg",
+    "photo_credit": {
+      "author": "Dan Vickers",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.inaturalist.org/observations/248167194",
+      "title": "iNaturalist photo 443365187",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110197/Stenogomphurus_consanguis"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。成虫与水生幼虫生活史不同，页面无法给出统一全龄口径，保留年龄未指定。",
+      "followup_search_query": "Stenogomphurus consanguis global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-07-01"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Cherokee Clubtail",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.inaturalist.org/observations/248167194",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_056",
+    "name": "隐踪棒腹蜻",
+    "category": "invertebrate",
+    "scientific_name": "Stylurus notatus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_056.jpg",
+    "photo_credit": {
+      "author": "Cathy Perkins",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stylurus_notatus_317476116.jpg",
+      "title": "File:Stylurus notatus 317476116.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1750,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1000,
+      "upper_bound": 2500,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.110216/Stylurus_notatus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。来源按约 16 个出现地点推测总数量级，并提示因成虫难捕获而可能低估。",
+      "followup_search_query": "Stylurus notatus global population abundance individuals",
+      "source_assessment_reviewed_at": "2016-08-01"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Elusive Clubtail",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stylurus_notatus_317476116.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_057",
+    "name": "伊利诺伊洞穴钩虾",
+    "category": "invertebrate",
+    "scientific_name": "Gammarus acherondytes",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": null,
+    "photo_credit": null,
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 501,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 1,
+      "upper_bound": 1000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.119081/Gammarus_acherondytes"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。部分洞穴难以进入，样本数不等于存量；采用全球评估档位。",
+      "followup_search_query": "Gammarus acherondytes global population abundance individuals",
+      "source_assessment_reviewed_at": "2008-09-18"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Illinois Cave Amphipod",
+    "photo_reference": {
+      "status": "reference_only",
+      "source_url": "https://www.inaturalist.org/photos/440597560",
+      "taxon_url": "https://www.inaturalist.org/taxa/101213",
+      "image_url": "https://static.inaturalist.org/photos/440597560/medium.jpeg",
+      "author": "Bob Weck",
+      "license": "All rights reserved",
+      "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_058",
+    "name": "清教徒虎甲",
+    "category": "invertebrate",
+    "scientific_name": "Cicindela puritana",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_058.jpg",
+    "photo_credit": {
+      "author": "Rabbitspawn",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Day_3_058.jpg",
+      "title": "File:Day 3 058.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 5000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2010 report",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://mgaleg.maryland.gov/2010rs/fnotes/bil_0005/hb0295.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "马里兰州议会财政政策说明明确给全球估计 5000，州内约 3000–4000；只取全球值。历史粗估，不是 2026 年现存数量。",
+      "followup_search_query": "Cicindela puritana global population abundance individuals"
+    },
+    "name_status": "translated_display_name",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Day_3_058.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "invertebrate_059",
+    "name": "塔斯马尼亚胎生海星",
+    "category": "invertebrate",
+    "scientific_name": "Parvulastra vivipara",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/invertebrate_059.jpg",
+    "photo_credit": {
+      "author": "Kiran Liversage, Maria Byrne",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parvulastra_vivipara_at_Pitt_Water.jpg",
+      "title": "File:Parvulastra vivipara at Pitt Water.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 41629,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_known_wild",
+      "reference_period": "2024 publication; surveys through 2022",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://doi.org/10.3354/esr01346"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Strain 等 2024 全种保护现状研究给约 41629 个体；是已知分布区密度与面积推算，不是逐只计数。未充分调查的地点仍存在遗漏可能。",
+      "followup_search_query": "Parvulastra vivipara global population abundance individuals"
+    },
+    "name_status": "translated_display_name",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parvulastra_vivipara_at_Pitt_Water.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_026",
+    "name": "墨西哥湾鲟",
+    "category": "fish",
+    "scientific_name": "Acipenser desotoi",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_026.jpg",
+    "photo_credit": {
+      "author": "Kevin Lee McIver/U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrhynchus_desotoi_on_side.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrhynchus_desotoi_on_side.jpg",
+      "title": "File:Acipenser oxyrhynchus desotoi on side.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 15000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_mixed_survey_years",
+      "reference_period": "surveys summarized by Sulak et al. 2016",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104257/Acipenser_desotoi"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "来源汇总各河流 2007–2013 年等不同年份调查，约 15000；采用数据库的独立种分类，历史文献常列为亚种。",
+      "followup_search_query": "Acipenser desotoi global population abundance individuals",
+      "source_assessment_reviewed_at": "2018-12-10"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Gulf Sturgeon",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrhynchus_desotoi_on_side.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_027",
+    "name": "绿鲟",
+    "category": "fish",
+    "scientific_name": "Acipenser medirostris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_027.jpg",
+    "photo_credit": {
+      "author": "Garth Harwood",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_medirostris_104757978.jpg",
+      "title": "File:Acipenser medirostris 104757978.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 3000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_mixed_age",
+      "reference_period": "Mora et al. 2018; assessment 2022",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.105728/Acipenser_medirostris"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 对南北两个种群评估取约 3000；南方成体、北方估计的年龄口径不完全相同，仅保留评估近似值。",
+      "followup_search_query": "Acipenser medirostris global population abundance individuals",
+      "source_assessment_reviewed_at": "2022-05-12"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Green Sturgeon",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_medirostris_104757978.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_028",
+    "name": "短吻吸口鱼",
+    "category": "fish",
+    "scientific_name": "Chasmistes brevirostris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_028.jpg",
+    "photo_credit": {
+      "author": "USFWS Fish and Aquatic Conservation",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Short-Nose_Sucker.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Short-Nose_Sucker.jpg",
+      "title": "File:Short-Nose Sucker.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 70000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2019",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106479/Chasmistes_brevirostris"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "USFWS 2019 对三个湖泊及湖边水域的总估计约 70000；该物种局限于这些水系。",
+      "followup_search_query": "Chasmistes brevirostris global population abundance individuals",
+      "source_assessment_reviewed_at": "2022-02-23"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Shortnose Sucker",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Short-Nose_Sucker.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_029",
+    "name": "侏儒杜父鱼",
+    "category": "fish",
+    "scientific_name": "Cottus paulus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_029.jpg",
+    "photo_credit": {
+      "author": "AVNJ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pygmy-sculpin.jpg",
+      "title": "File:Pygmy-sculpin.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 22662,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_known_wild",
+      "reference_period": "2021-12; cited USFWS 2024",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103831/Cottus_paulus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "已知分布仅 Coldwater Spring 及出水河段，采用 2021 年 12 月 22662 的调查点值，不能把 2020–2021 年变动范围当置信区间。",
+      "followup_search_query": "Cottus paulus global population abundance individuals",
+      "source_assessment_reviewed_at": "2025-11-30"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Pygmy Sculpin",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pygmy-sculpin.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_030",
+    "name": "魔鬼洞鳉",
+    "category": "fish",
+    "scientific_name": "Cyprinodon diabolis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_030.jpg",
+    "photo_credit": {
+      "author": "Presumably Olin Feuerbacher",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Blue_Devils_Hole_pupfish_(NPS).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Devils_Hole_pupfish_(NPS).jpg",
+      "title": "File:Blue Devils Hole pupfish (NPS).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 137,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_native_wild_observed",
+      "reference_period": "2026-10-10",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.nps.gov/deva/learn/news/rare-devils-hole-pupfish-count-more-than-doubles-since-fall-2025.htm"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NPS 2026 秋季对唯一自然野生栖息地观测到 137 尾；不含人工保育种群，也不保证发现隐蔽个体。",
+      "followup_search_query": "Cyprinodon diabolis global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Devils_Hole_pupfish_(NPS).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_031",
+    "name": "沙漠雅罗鱼",
+    "category": "fish",
+    "scientific_name": "Eremichthys acros",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": null,
+    "photo_credit": null,
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 75000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "1977; cited USFWS 1997",
+      "lower_bound": 50000,
+      "upper_bound": 100000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102361/Eremichthys_acros"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "1977 年该狭域种历史估计为 50000–100000；页面没有近期全种点估计，不冒充当前值。 点值为原始范围的取整算术中点。",
+      "followup_search_query": "Eremichthys acros global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-30"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Desert Dace",
+    "photo_reference": {
+      "status": "reference_only",
+      "source_url": "https://www.inaturalist.org/photos/582287257",
+      "taxon_url": "https://www.inaturalist.org/taxa/100327",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582287257/medium.jpg",
+      "author": "Yinan Li",
+      "license": "cc-by-nc",
+      "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_032",
+    "name": "俄勒冈鲦",
+    "category": "fish",
+    "scientific_name": "Oregonichthys crameri",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_032.jpg",
+    "photo_credit": {
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Oregonichthys_crameri.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oregonichthys_crameri.jpg",
+      "title": "File:Oregonichthys crameri.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 159663,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_adult",
+      "reference_period": "2013; published 2015",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.fws.gov/sites/default/files/federal_register_document/2015-02951.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "联邦公报表 1 汇总 77 个已知种群 159663 尾成体，正文约写为 160000；包含恢复引入的野生种群。",
+      "followup_search_query": "Oregonichthys crameri global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oregonichthys_crameri.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_033",
+    "name": "硼砂湖鲦",
+    "category": "fish",
+    "scientific_name": "Siphateles boraxobius",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_033.jpg",
+    "photo_credit": {
+      "author": "U.S. Fish & Wildlife Service - Pacific Region's",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Borax_lake_chub.jpg",
+      "title": "File:Borax lake chub.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 44933,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_known_wild",
+      "reference_period": "2019; published 2020",
+      "lower_bound": 41083,
+      "upper_bound": 49148,
+      "method": "source_point_with_95pct_interval",
+      "source_urls": [
+        "https://www.fws.gov/sites/default/files/federal_register_document/2020-10861.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "硼砂湖特有种；2019 标记重捕估计 44933，95% CI 为 41083–49148。历史估计有显著年际波动。",
+      "followup_search_query": "Siphateles boraxobius global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Borax_lake_chub.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_034",
+    "name": "短鼻鲟",
+    "category": "fish",
+    "scientific_name": "Acipenser brevirostrum",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_034.jpg",
+    "photo_credit": {
+      "author": "Nancey Haley",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Shortnose_sturgeon_at_surface.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shortnose_sturgeon_at_surface.jpg",
+      "title": "File:Shortnose sturgeon at surface.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.105033/Acipenser_brevirostrum"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。各河流调查时间和方法不同，全球档位很宽，不能视作精确总量。",
+      "followup_search_query": "Acipenser brevirostrum global population abundance individuals",
+      "source_assessment_reviewed_at": "2015-05-21"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Shortnose Sturgeon",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shortnose_sturgeon_at_surface.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_035",
+    "name": "斑点牛头鲶",
+    "category": "fish",
+    "scientific_name": "Ameiurus serracanthus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": null,
+    "photo_credit": null,
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.101042/Ameiurus_serracanthus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。部分地区采样不足，保留全球评估档位，不以单河流采集量代替。",
+      "followup_search_query": "Ameiurus serracanthus global population abundance individuals",
+      "source_assessment_reviewed_at": "2025-07-09"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Spotted Bullhead",
+    "photo_reference": {
+      "status": "reference_only",
+      "source_url": "https://www.inaturalist.org/photos/549667665",
+      "taxon_url": "https://www.inaturalist.org/taxa/93846",
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549667665/medium.jpg",
+      "author": "Kenneth Manole",
+      "license": "cc-by-nc",
+      "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_036",
+    "name": "欧文斯吸口鱼",
+    "category": "fish",
+    "scientific_name": "Catostomus fumeiventris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_036.jpg",
+    "photo_credit": {
+      "author": "Joe Ferreira, California Department of Fish and Game",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Owens_sucker.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Owens_sucker.jpg",
+      "title": "File:Owens sucker.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 51250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102738/Catostomus_fumeiventris"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。正文明确总成体数未知，只判断至少数千；点值仅为全球档位中点。",
+      "followup_search_query": "Catostomus fumeiventris global population abundance individuals",
+      "source_assessment_reviewed_at": "2013-09-02"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Owens Sucker",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Owens_sucker.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_037",
+    "name": "索诺拉吸口鱼",
+    "category": "fish",
+    "scientific_name": "Catostomus insignis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_037.jpg",
+    "photo_credit": {
+      "author": "Alina Martin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catostomus_insignis_188560501.jpg",
+      "title": "File:Catostomus insignis 188560501.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102739/Catostomus_insignis"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。正文只推测超过万尾成体，点值并非实测全球总数。",
+      "followup_search_query": "Catostomus insignis global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-10-26"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Sonora Sucker",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catostomus_insignis_188560501.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_038",
+    "name": "克拉马斯大鳞吸口鱼",
+    "category": "fish",
+    "scientific_name": "Catostomus snyderi",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_038.jpg",
+    "photo_credit": {
+      "author": "Ravenxswogger",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klamath_Largescale_Sucker.jpg",
+      "title": "File:Klamath Largescale Sucker.jpg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103584/Catostomus_snyderi"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。累计标记数不是总数；采用全球数量评估档位。",
+      "followup_search_query": "Catostomus snyderi global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-01"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Klamath Largescale Sucker",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klamath_Largescale_Sucker.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_039",
+    "name": "崔乌伊吸口鱼",
+    "category": "fish",
+    "scientific_name": "Chasmistes cujus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_039.jpg",
+    "photo_credit": {
+      "author": "Photo by Ron Nichols, USDA Natural Resources Conservation Service.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:NRCSNV00004_-_Nevada_(5493)(NRCS_Photo_Gallery).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NRCSNV00004_-_Nevada_(5493)(NRCS_Photo_Gallery).jpg",
+      "title": "File:NRCSNV00004 - Nevada (5493)(NRCS Photo Gallery).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 550000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 100000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106051/Chasmistes_cujus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。繁殖洄游数量受年景影响，不等于全龄数量；此值仅为全球评估档位中点。",
+      "followup_search_query": "Chasmistes cujus global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-02"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Cui-ui",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NRCSNV00004_-_Nevada_(5493)(NRCS_Photo_Gallery).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_040",
+    "name": "粗糙杜父鱼",
+    "category": "fish",
+    "scientific_name": "Cottus asperrimus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_040.jpg",
+    "photo_credit": {
+      "author": "bellfishes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.gbif.org/occurrence/2266118440",
+      "title": "Museum specimen 22713",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104855/Cottus_asperrimus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。总成体数未知，只判断在狭小分布内较丰富；点值为全球档位粗估。",
+      "followup_search_query": "Cottus asperrimus global population abundance individuals",
+      "source_assessment_reviewed_at": "2014-09-22"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Rough Sculpin",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.gbif.org/occurrence/2266118440",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_041",
+    "name": "肖肖尼杜父鱼",
+    "category": "fish",
+    "scientific_name": "Cottus greenei",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_041.jpg",
+    "photo_credit": {
+      "author": "bellfishes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.gbif.org/occurrence/2266146596",
+      "title": "Museum specimen 18426",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 550000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 100000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103351/Cottus_greenei"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。不同泉池调查年份、体长阈值不同，不能相加成当前普查；采用全种档位。",
+      "followup_search_query": "Cottus greenei global population abundance individuals",
+      "source_assessment_reviewed_at": "2025-11-19"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Shoshone Sculpin",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.gbif.org/occurrence/2266146596",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_042",
+    "name": "缘边杜父鱼",
+    "category": "fish",
+    "scientific_name": "Cottus marginatus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_042.jpg",
+    "photo_credit": {
+      "author": "California Academy of Sciences, Ichthyology collection (CAS-SU 1953)",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.gbif.org/occurrence/3426452401",
+      "title": "101953-p",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106148/Cottus_marginatus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。总成体数未知，局部常见；全球档位仅用于数量级参考。",
+      "followup_search_query": "Cottus marginatus global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-10"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Margined Sculpin",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.gbif.org/occurrence/3426452401",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_043",
+    "name": "白河泉鱼",
+    "category": "fish",
+    "scientific_name": "Crenichthys baileyi",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_043.jpg",
+    "photo_credit": {
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Crenichthys_baileyi_moapae.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crenichthys_baileyi_moapae.jpg",
+      "title": "File:Crenichthys baileyi moapae.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.101185/Crenichthys_baileyi"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。全种评估含各亚种；各泉调查时期不同，采用全种档位，不把某亚种的数量当全种。",
+      "followup_search_query": "Crenichthys baileyi global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-11"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "White River Springfish",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crenichthys_baileyi_moapae.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_044",
+    "name": "水晶镖鲈",
+    "category": "fish",
+    "scientific_name": "Crystallaria asprella",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_044.jpg",
+    "photo_credit": {
+      "author": "Steven Wang",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crystallaria_asprella_606086264.jpg",
+      "title": "File:Crystallaria asprella 606086264.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 51250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.832871/Crystallaria_asprella"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。常规渔具容易漏检，精确总成体数未知；仅保存全球档位中点。",
+      "followup_search_query": "Crystallaria asprella global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-14"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Crystal Darter",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crystallaria_asprella_606086264.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_045",
+    "name": "奥克马尔吉亮鲦",
+    "category": "fish",
+    "scientific_name": "Cyprinella callisema",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_045.jpg",
+    "photo_credit": {
+      "author": "Tayton Alvis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.inaturalist.org/observations/405564966",
+      "title": "iNaturalist photo 744960992",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104996/Cyprinella_callisema"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。总成体数未知，只推测超过万尾；不是统计完成后的真实点值。",
+      "followup_search_query": "Cyprinella callisema global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-15"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Ocmulgee Shiner",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://www.inaturalist.org/observations/405564966",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_046",
+    "name": "莱昂泉鳉",
+    "category": "fish",
+    "scientific_name": "Cyprinodon bovinus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_046.jpg",
+    "photo_credit": {
+      "author": "Matthew Patterson/USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Leon_springs_pupfish_Cyprinodon_bovinus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leon_springs_pupfish_Cyprinodon_bovinus.jpg",
+      "title": "File:Leon springs pupfish Cyprinodon bovinus.jpg",
+      "subject_type": "specimen",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 10000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103789/Cyprinodon_bovinus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。狭域种的正文数量只给低于万尾成体；此点值取自全球评估档位。",
+      "followup_search_query": "Cyprinodon bovinus global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-18"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Leon Springs Pupfish",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leon_springs_pupfish_Cyprinodon_bovinus.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_047",
+    "name": "孔乔斯鳉",
+    "category": "fish",
+    "scientific_name": "Cyprinodon eximius",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_047.jpg",
+    "photo_credit": {
+      "author": "Turner Brockman",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cyprinodon_eximius_-_Turner_Brockman_-_587849311.jpeg",
+      "title": "File:Cyprinodon eximius - Turner Brockman - 587849311.jpeg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 505000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 1000000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102508/Cyprinodon_eximius"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。全种包括美国和墨西哥分布；采用全球评估档位，不拿美国引入点代表全种。",
+      "followup_search_query": "Cyprinodon eximius global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-21"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Conchos Pupfish",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cyprinodon_eximius_-_Turner_Brockman_-_587849311.jpeg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_048",
+    "name": "魔鬼河鲦",
+    "category": "fish",
+    "scientific_name": "Dionda diaboli",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_048.jpg",
+    "photo_credit": {
+      "author": "Hagerty, Ryan/USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dionda_diaboli.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dionda_diaboli.jpg",
+      "title": "File:Dionda diaboli.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 51250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102364/Dionda_diaboli"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。总成体数未知，只推测至少数千；保留全球评估档位。",
+      "followup_search_query": "Dionda diaboli global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-23"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Devils River Minnow",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dionda_diaboli.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_049",
+    "name": "泉生侏儒太阳鱼",
+    "category": "fish",
+    "scientific_name": "Elassoma alabamae",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_049.jpg",
+    "photo_credit": {
+      "author": "Jwade30",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_spring_pygmy_Sunfish.jpg",
+      "title": "File:Male spring pygmy Sunfish.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6250,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 2500,
+      "upper_bound": 10000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106437/Elassoma_alabamae"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。一年生活史会带来显著波动，各地点过千不等于精确全种数；采用全球档位。",
+      "followup_search_query": "Elassoma alabamae global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-28"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Spring Pygmy Sunfish",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_spring_pygmy_Sunfish.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "fish_050",
+    "name": "帕伦普池鱼",
+    "category": "fish",
+    "scientific_name": "Empetrichthys latos",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/fish_050.jpg",
+    "photo_credit": {
+      "author": "USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Empetrichthys_latos.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empetrichthys_latos.jpg",
+      "title": "File:Empetrichthys latos.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 55000,
+    "population_details": {
+      "status": "assessment_band_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_assessment_age_unspecified",
+      "reference_period": null,
+      "lower_bound": 10000,
+      "upper_bound": 100000,
+      "method": "rounded_assessment_band_midpoint",
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103289/Empetrichthys_latos"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NatureServe 全球数量评估档位的取整中点，属于粗略数量级参考，不是实测全球总数或来源发表的点估计；不作为真实抽卡权重。原生地点消失后保留在多个恢复种群中；全球档位包括恢复种群，非单一泉池数。",
+      "followup_search_query": "Empetrichthys latos global population abundance individuals",
+      "source_assessment_reviewed_at": "2011-11-29"
+    },
+    "name_status": "translated_display_name",
+    "english_name": "Pahrump Poolfish",
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empetrichthys_latos.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_001",
+    "name": "麻雀",
+    "category": "bird",
+    "scientific_name": "Passer montanus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_001.jpg",
+    "photo_credit": {
+      "author": "Laitche",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "title": "File:Tree Sparrow August 2007 Osaka Japan.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 47643490,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 1491422,
+      "upper_bound": 1676482760,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。 麻雀在此明确为树麻雀 Passer montanus，不使用家麻雀 Passer domesticus 数量。",
+      "followup_search_query": "麻雀 Passer montanus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_002",
+    "name": "原鸽",
+    "category": "bird",
+    "scientific_name": "Columba livia",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_002.jpg",
+    "photo_credit": {
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London,_United_Kingdom_01.jpg",
+      "title": "File:Common pigeon at Waterlow Park, London, United Kingdom 01.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 140000000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_free_living_including_feral",
+      "reference_period": "2021",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://datazone.birdlife.org/species/factsheet/rock-dove-columba-livia"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "含非原生与野化种群；纯野生原生种群未知，不含全部人工饲养家鸽。",
+      "followup_search_query": "原鸽 Columba livia global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London,_United_Kingdom_01.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_003",
+    "name": "家燕",
+    "category": "bird",
+    "scientific_name": "Hirundo rustica",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_003.jpg",
+    "photo_credit": {
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
+      "title": "File:Rauchschwalbe Hirundo rustica.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 388500000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_mature",
+      "reference_period": "2016",
+      "lower_bound": 290000000,
+      "upper_bound": 487000000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://datazone.birdlife.org/species/factsheet/barn-swallow-hirundo-rustica"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "仅成熟个体，初步范围外推，不能当作含幼鸟总数。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "家燕 Hirundo rustica global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_025",
+    "name": "蓝松鸦",
+    "category": "bird",
+    "scientific_name": "Cyanocitta cristata",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_025.jpg",
+    "photo_credit": {
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg",
+      "title": "File:Blue jay in PP (30960).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 17000000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_breeding",
+      "reference_period": "PIF 2020 cited",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Blue_Jay/lifehistory"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Cornell 引用 Partners in Flight 全球繁殖个体估计 1700 万；不含所有幼鸟。",
+      "followup_search_query": "Cyanocitta cristata global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_005",
+    "name": "小嘴乌鸦",
+    "category": "bird",
+    "scientific_name": "Corvus corone",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_005.jpg",
+    "photo_credit": {
+      "author": "Ian Kirk from Broadstone, Dorset, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-near_Canford_Cliffs,_Poole,_England-8.jpg",
+      "title": "File:Corvus corone -near Canford Cliffs, Poole, England-8.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 44906864,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 519833,
+      "upper_bound": 3975521169,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "小嘴乌鸦 Corvus corone global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-near_Canford_Cliffs,_Poole,_England-8.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_006",
+    "name": "绿头鸭",
+    "category": "bird",
+    "scientific_name": "Anas platyrhynchos",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_006.jpg",
+    "photo_credit": {
+      "author": "Commonists",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Male)_on_the_ground.jpg",
+      "title": "File:Anas platyrhynchos (Male) on the ground.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 27697000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2023/2024",
+      "lower_bound": 26152000,
+      "upper_bound": 29242000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://datazone.birdlife.org/species/factsheet/mallard-anas-platyrhynchos"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "采用页面正文的全球个体数，不采用摘要的成熟个体数；不含家鸭养殖。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "绿头鸭 Anas platyrhynchos global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Male)_on_the_ground.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_007",
+    "name": "鸿雁",
+    "category": "bird",
+    "scientific_name": "Anser cygnoides",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_007.jpg",
+    "photo_credit": {
+      "author": "grihahasanov",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anser_cygnoides,_Ozero_Stepnoye,_Ivolginskiy,_Buryatia_Republic,_Russia_1.jpg",
+      "title": "File:Anser cygnoides, Ozero Stepnoye, Ivolginskiy, Buryatia Republic, Russia 1.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 54400,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_wintering_estimate",
+      "reference_period": "2020-01",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://afcow.org/wp-content/uploads/References/Damba-et-al.-2020-Wildfowl-swan-geese.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "东亚越冬种群合计，涵盖该种主要全球越冬范围；不包括驯化家鹅。未监测个体可能遗漏。",
+      "followup_search_query": "鸿雁 Anser cygnoides global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anser_cygnoides,_Ozero_Stepnoye,_Ivolginskiy,_Buryatia_Republic,_Russia_1.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_008",
+    "name": "大天鹅",
+    "category": "bird",
+    "scientific_name": "Cygnus cygnus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_008.jpg",
+    "photo_credit": {
+      "author": "Pascal Aleixandre",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_070416_IOL.jpg",
+      "title": "File:Cygnus cygnus 070416 IOL.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 180000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2002",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://wwfcn.awsassets.panda.org/downloads/sgf_bro_2001_2007.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "WWF 项目摘要引用 Wetlands International 2002 的历史全球估计；并非当前数量。后续 2015 资料仅给超过约 18 万，专家组分区统计年份不一，暂不拼接成新的同步总数。",
+      "followup_search_query": "大天鹅 Cygnus cygnus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_070416_IOL.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_009",
+    "name": "丹顶鹤",
+    "category": "bird",
+    "scientific_name": "Grus japonensis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_009.jpg",
+    "photo_credit": {
+      "author": "Alastair Rae from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_-Hokkaido,_Japan_-several-8_(1).jpg",
+      "title": "File:Grus japonensis -Hokkaido, Japan -several-8 (1).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 4500,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://savingcranes.org/species/red-crowned-crane/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "国际鹤类基金会物种页约 4500 只；页面未标明此点值统计年，不能记成 2026 年普查。",
+      "followup_search_query": "丹顶鹤 Grus japonensis global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_-Hokkaido,_Japan_-several-8_(1).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_010",
+    "name": "大红鹳",
+    "category": "bird",
+    "scientific_name": "Phoenicopterus roseus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_010.jpg",
+    "photo_credit": {
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:009_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+      "title": "File:009 Greater flamingos male and female in the Camargue during mating season Photo by Giles Laurent.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 800000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2024",
+      "lower_bound": 690000,
+      "upper_bound": 910000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.birdlife.org.za/red-data-book/red-list/greater-flamingo/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "采用正文全球数量而非南非区域成熟个体数；引用 Salvador 等 2024。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "大红鹳 Phoenicopterus roseus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:009_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_011",
+    "name": "帝企鹅",
+    "category": "bird",
+    "scientific_name": "Aptenodytes forsteri",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_011.jpg",
+    "photo_credit": {
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg",
+      "title": "File:Penguin in Antarctica jumping out of the water.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 637500,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2021 report",
+      "lower_bound": 625000,
+      "upper_bound": 650000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2021-08-04/pdf/2021-15949.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "采用文件给出的全球个体数；同文的繁殖对数不是个体总数。后续地区下降研究不能直接推算新的全球数量。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "帝企鹅 Aptenodytes forsteri global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_012",
+    "name": "阿德利企鹅",
+    "category": "bird",
+    "scientific_name": "Pygoscelis adeliae",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_012.jpg",
+    "photo_credit": {
+      "author": "Nanosmile = Reinhard Jahn, Mannheim",
+      "license": "CC BY-SA 2.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adeliepinguin-01.jpg",
+      "title": "File:Adeliepinguin-01.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 15000000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2017 report",
+      "lower_bound": 14000000,
+      "upper_bound": 16000000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.antarctica.gov.au/news/2017/millions-of-adelie-penguins-call-antarctica-home/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "包含繁殖和非繁殖个体；由东南极调查外推全球，非同步全球逐只普查。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "阿德利企鹅 Pygoscelis adeliae global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adeliepinguin-01.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_013",
+    "name": "鸵鸟",
+    "category": "bird",
+    "scientific_name": "Struthio camelus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_013.jpg",
+    "photo_credit": {
+      "author": "William Warby",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_portrait_Whipsnade_Zoo.jpg",
+      "title": "File:Struthio camelus portrait Whipsnade Zoo.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1473534,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 16328,
+      "upper_bound": 128266252,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "鸵鸟 Struthio camelus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_portrait_Whipsnade_Zoo.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_014",
+    "name": "鸸鹋",
+    "category": "bird",
+    "scientific_name": "Dromaius novaehollandiae",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_014.jpg",
+    "photo_credit": {
+      "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+      "title": "File:Emu 1 - Tidbinbilla.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 2128327,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 24355,
+      "upper_bound": 195242855,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "鸸鹋 Dromaius novaehollandiae global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_015",
+    "name": "白头海雕",
+    "category": "bird",
+    "scientific_name": "Haliaeetus leucocephalus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_015.jpg",
+    "photo_credit": {
+      "author": "Andy  Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg",
+      "title": "File:Bald Eagle (Haliaeetus leucocephalus) Kachemak Bay, Alaska.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 200000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_breeding",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Bald_Eagle/lifehistory"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Partners in Flight 全球繁殖个体估计；不含所有未成熟个体。页面另列美国本土全龄 316000 多只，两个口径不可替换。",
+      "followup_search_query": "白头海雕 Haliaeetus leucocephalus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_016",
+    "name": "金雕",
+    "category": "bird",
+    "scientific_name": "Aquila chrysaetos",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_016.jpg",
+    "photo_credit": {
+      "author": "Juan lacruz",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chrysaetos_La_Ca%C3%B1ada_20120114_1.jpg",
+      "title": "File:Chrysaetos La Cañada 20120114 1.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 130000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_breeding",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Golden_Eagle/lifehistory"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Partners in Flight 全球繁殖个体估计，非所有年龄总数。",
+      "followup_search_query": "金雕 Aquila chrysaetos global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chrysaetos_La_Ca%C3%B1ada_20120114_1.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_017",
+    "name": "游隼",
+    "category": "bird",
+    "scientific_name": "Falco peregrinus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_017.jpg",
+    "photo_credit": {
+      "author": "Creepanta",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peregrine_Falcon_Nepal.jpg",
+      "title": "File:Peregrine Falcon Nepal.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 363000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_mature",
+      "reference_period": "CoP20 2025 report",
+      "lower_bound": 248000,
+      "upper_bound": 478000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.traffic.org/site/assets/files/28130/iucn_traffic_cop20_full_analyses.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "IUCN/TRAFFIC CoP20 分析中的全球成熟个体范围，不含幼鸟；替换宽区间的跨物种模型推算。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "游隼 Falco peregrinus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peregrine_Falcon_Nepal.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_018",
+    "name": "仓鸮",
+    "category": "bird",
+    "scientific_name": "Tyto alba",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_018.jpg",
+    "photo_credit": {
+      "author": "User:Alun Williams333",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg",
+      "title": "File:Tyto alba tylluan wen detail.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 2600000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_mature",
+      "reference_period": "2021; assessment 2025",
+      "lower_bound": 1960000,
+      "upper_bound": 3240000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://datazone.birdlife.org/species/factsheet/common-barn-owl-tyto-alba"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "成熟个体；采用页面结构化区间，正文另给约 200–300 万。按 BirdLife 2025 的广义 Tyto alba 分类口径，后续拆种须重算。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "仓鸮 Tyto alba global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_019",
+    "name": "雪鸮",
+    "category": "bird",
+    "scientific_name": "Bubo scandiacus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_019.jpg",
+    "photo_credit": {
+      "author": "Bill Bouton from San Luis Obispo, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg",
+      "title": "File:Bubo scandiacus male Muskegon.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 21000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_breeding",
+      "reference_period": null,
+      "lower_bound": 14000,
+      "upper_bound": 28000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.mass.gov/info-details/snowy-owl"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "较新国际评估的全球繁殖成体范围，非所有年龄总数。页面未标明该范围的单一统计年。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "雪鸮 Bubo scandiacus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_020",
+    "name": "大斑啄木鸟",
+    "category": "bird",
+    "scientific_name": "Dendrocopos major",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_020.jpg",
+    "photo_credit": {
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg",
+      "title": "File:Dendrocopos major EM1B2679 (35219263071).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 19280315,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 224748,
+      "upper_bound": 1784451583,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "大斑啄木鸟 Dendrocopos major global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_021",
+    "name": "红原鸡",
+    "category": "bird",
+    "scientific_name": "Gallus gallus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_021.jpg",
+    "photo_credit": {
+      "author": "Lip Kee Yap",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_-Kaziranga_National_Park,_Assam,_India-8.jpg",
+      "title": "File:Gallus gallus -Kaziranga National Park, Assam, India-8.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6435471,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 75261,
+      "upper_bound": 626172240,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。 仅研究中的 Red Junglefowl；不能使用全球家鸡养殖存栏代替。",
+      "followup_search_query": "红原鸡 Gallus gallus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_-Kaziranga_National_Park,_Assam,_India-8.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_022",
+    "name": "蓝孔雀",
+    "category": "bird",
+    "scientific_name": "Pavo cristatus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_022.jpg",
+    "photo_credit": {
+      "author": "BS Thurner Hof",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pfau_imponierend.jpg",
+      "title": "File:Pfau imponierend.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 14521152,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 176758,
+      "upper_bound": 1396340807,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "蓝孔雀 Pavo cristatus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pfau_imponierend.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_023",
+    "name": "红腹锦鸡",
+    "category": "bird",
+    "scientific_name": "Chrysolophus pictus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_023.jpg",
+    "photo_credit": {
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve,_Sichuan.jpg",
+      "title": "File:Golden Pheasant, Tangjiahe Nature Reserve, Sichuan.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1119775,
+    "population_details": {
+      "status": "model_estimate",
+      "unit": "individuals",
+      "scope": "global_free_living",
+      "reference_period": "2010-01/2019-05; published 2021",
+      "lower_bound": 11643,
+      "upper_bound": 100572748,
+      "method": "published_model_median",
+      "source_urls": [
+        "https://zenodo.org/records/4723365",
+        "https://doi.org/10.1073/pnas.2023170118"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Callaghan 等 2021 年模型的物种中位数，保留表中 95% 区间；不是普查，区间很宽，不能视为当前精确数量或直接用于真实比例。按研究当时分类口径。",
+      "followup_search_query": "红腹锦鸡 Chrysolophus pictus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve,_Sichuan.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "bird_024",
+    "name": "红喉北蜂鸟",
+    "category": "bird",
+    "scientific_name": "Archilochus colubris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/bird_024.jpg",
+    "photo_credit": {
+      "author": "Pslawinski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_Ruby-Throated_Hummingbird_Hovering.jpg",
+      "title": "File:Male Ruby-Throated Hummingbird Hovering.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 36000000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_breeding",
+      "reference_period": "PIF 2020 cited",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/lifehistory"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Partners in Flight 全球繁殖个体估计，非所有年龄总数。",
+      "followup_search_query": "红喉北蜂鸟 Archilochus colubris global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_Ruby-Throated_Hummingbird_Hovering.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_001",
+    "name": "虎",
+    "category": "mammal",
+    "scientific_name": "Panthera tigris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_001.jpg",
+    "photo_credit": {
+      "author": "Appaloosa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg",
+      "title": "File:P.t.altaica Tomak Male.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 5574,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2023",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://globaltigerforum.org/wp-content/uploads/2023/07/Press-release_Global-Tiger-Day2023_GTF.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Global Tiger Forum 2023 野生虎估计，不含圈养。",
+      "followup_search_query": "虎 Panthera tigris global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_002",
+    "name": "狮",
+    "category": "mammal",
+    "scientific_name": "Panthera leo",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_002.jpg",
+    "photo_credit": {
+      "author": "Sumit.pamnani at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg",
+      "title": "File:Lion in masai mara.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 23500,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild_adult_subadult",
+      "reference_period": "2023; amended 2024",
+      "lower_bound": 22000,
+      "upper_bound": 25000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T15951A266696959.en"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "IUCN 修订说明为成体加亚成体；不可标作全部年龄或仅成熟个体。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "狮 Panthera leo global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_003",
+    "name": "大熊猫",
+    "category": "mammal",
+    "scientific_name": "Ailuropoda melanoleuca",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_003.jpg",
+    "photo_credit": {
+      "author": "Jeff Kubina",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg",
+      "title": "File:Giant Panda 2004-03-2.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 1900,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2024 report",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.forestry.gov.cn/search/544447"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "国家林草局 2024 发布近 1900 只野生大熊猫。粗略值不含同文的 728 只圈养个体，后者不与不同年份值混加。",
+      "followup_search_query": "大熊猫 Ailuropoda melanoleuca global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_021",
+    "name": "黑犀",
+    "category": "mammal",
+    "scientific_name": "Diceros bicornis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_021.jpg",
+    "photo_credit": {
+      "author": "Zoo Krefeld",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3.Nane_und_Nabila_by_V.Gorissen.jpg",
+      "title": "File:3.Nane und Nabila by V.Gorissen.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6788,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2024 year end; report 2025",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://rhinos.org/wp-content/uploads/2025/09/State-of-the-Rhino-2025-v4.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "IRF 2025 报告引用 IUCN 野生种群估计，不含圈养。",
+      "followup_search_query": "Diceros bicornis global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3.Nane_und_Nabila_by_V.Gorissen.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_005",
+    "name": "雪豹",
+    "category": "mammal",
+    "scientific_name": "Panthera uncia",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_005.jpg",
+    "photo_credit": {
+      "author": "Bernard Landgraf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+      "title": "File:Uncia uncia.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 5250,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": null,
+      "lower_bound": 4000,
+      "upper_bound": 6500,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://globalsnowleopard.org/the-snow-leopard/cat-facts/snow-leopard-habitat/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "GSLEP 明确称为高度不确定的粗略估计，非最新同步普查。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "雪豹 Panthera uncia global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_006",
+    "name": "灰狼",
+    "category": "mammal",
+    "scientific_name": "Canis lupus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_006.jpg",
+    "photo_credit": {
+      "author": "User:Mas3cf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+      "title": "File:Eurasian wolf 2.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 225000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2018 estimate",
+      "lower_bound": 200000,
+      "upper_bound": 250000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://ielc.libguides.com/sdzg/factsheets/graywolf/population-conservation"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "San Diego Zoo Wildlife Alliance 引用 Boitani 等 2018；不含家犬，部分区域数量未知。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "灰狼 Canis lupus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_022",
+    "name": "白犀",
+    "category": "mammal",
+    "scientific_name": "Ceratotherium simum",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_022.jpg",
+    "photo_credit": {
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:075_White_rhinoceros_mother_and_her_newborn_baby_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
+      "title": "File:075 White rhinoceros mother and her newborn baby in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 15752,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2024 year end; report 2025",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://rhinos.org/wp-content/uploads/2025/09/State-of-the-Rhino-2025-v4.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "IRF 2025 报告引用 IUCN 野生种群估计；按报告物种口径，不把已单列的圈养北方白犀混入。",
+      "followup_search_query": "Ceratotherium simum global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:075_White_rhinoceros_mother_and_her_newborn_baby_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_023",
+    "name": "印度犀",
+    "category": "mammal",
+    "scientific_name": "Rhinoceros unicornis",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_023.jpg",
+    "photo_credit": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_1.jpg",
+      "title": "File:Indian rhinoceros (Rhinoceros unicornis) 1.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 4075,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2025 report",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://rhinos.org/wp-content/uploads/2025/09/State-of-the-Rhino-2025-v4.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "IRF 2025 报告全球野生估计，覆盖印度及尼泊尔，不含圈养。",
+      "followup_search_query": "Rhinoceros unicornis global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_1.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_024",
+    "name": "婆罗洲猩猩",
+    "category": "mammal",
+    "scientific_name": "Pongo pygmaeus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_024.jpg",
+    "photo_credit": {
+      "author": "Ridwan0810",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg",
+      "title": "File:Orangutan Kalimantan.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 104700,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.worldwildlife.org/stories/where-do-orangutans-live-and-eight-other-orangutan-facts"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "WWF 物种说明约 104700；不合并苏门答腊和塔潘努里猩猩。页面未给此数对应的单一调查年。",
+      "followup_search_query": "Pongo pygmaeus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_010",
+    "name": "北极熊",
+    "category": "mammal",
+    "scientific_name": "Ursus maritimus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_010.jpg",
+    "photo_credit": {
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
+      "title": "File:Polar Bear - Alaska (cropped).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 26000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2016 estimate; reaffirmed 2024",
+      "lower_bound": 22000,
+      "upper_bound": 31000,
+      "method": "source_point_with_95pct_interval",
+      "source_urls": [
+        "https://www.iucn-pbsg.org/wp-content/uploads/2024/11/PBSG-Status-Criteria-and-Report_Final_2024Oct7.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "采用专家组引用的点估计 26000，不用区间中点替代；95% CI 为 22000–31000，含缺失及陈旧的亚种群资料。",
+      "followup_search_query": "北极熊 Ursus maritimus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_011",
+    "name": "亚洲象",
+    "category": "mammal",
+    "scientific_name": "Elephas maximus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_011.jpg",
+    "photo_credit": {
+      "author": "Yathin S Krishnappa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
+      "title": "File:Elephas maximus (Bandipur).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 50002,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2018",
+      "lower_bound": 48323,
+      "upper_bound": 51680,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.asesg.org/PDFfiles/Asian%20Elephant%20Red%20List%20Assessment%202020.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "全球野生个体汇总，含部分依赖访谈或专家意见的疑似估计；不含圈养。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "亚洲象 Elephas maximus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_012",
+    "name": "长颈鹿",
+    "category": "mammal",
+    "scientific_name": "Giraffa spp.",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_012.jpg",
+    "photo_credit": {
+      "author": "Byrdyak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+      "title": "File:Three giraffes 01.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 140000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_species_group",
+      "reference_period": "State of Giraffe 2025",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://giraffeconservation.org/giraffe-conservation-status/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "长颈鹿在此按全属四种合计处理，不伪装成一个单一物种的数量。后续如拆分卡片须分别使用四种数据。",
+      "followup_search_query": "长颈鹿 Giraffa spp. global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_013",
+    "name": "河马",
+    "category": "mammal",
+    "scientific_name": "Hippopotamus amphibius",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_013.jpg",
+    "photo_credit": {
+      "author": "Muhammad Mahdi Karim",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
+      "title": "File:Portrait Hippopotamus in the water.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 122500,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2017",
+      "lower_bound": 115000,
+      "upper_bound": 130000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://hipposg.org/common-hippopotamus"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "专家组引用 Lewison 与 Pluhacek 2017 的野生总数；圈养及后续引入种群另计。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "河马 Hippopotamus amphibius global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_014",
+    "name": "非洲水牛",
+    "category": "mammal",
+    "scientific_name": "Syncerus caffer",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_014.jpg",
+    "photo_credit": {
+      "author": "Paul M Rae",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:African_Buffalo.JPG",
+      "title": "File:African Buffalo.JPG",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 571000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2019 estimate",
+      "lower_bound": 569000,
+      "upper_bound": 573000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/51A6999A7395C3E02E931A3AF3D30225/S0030605324000784a.pdf/humanafrican_buffalo_conflict_perceptions_of_damage_and_mitigation_strategies_in_villages_bordering_ngorongoro_conservation_area_tanzania.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "Oryx 研究转引 IUCN 2019 的全球全龄估计；同文成熟个体 398000–401000，不与全龄范围混用。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "非洲水牛 Syncerus caffer global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:African_Buffalo.JPG",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_015",
+    "name": "家猫",
+    "category": "mammal",
+    "scientific_name": "Felis catus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_015.jpg",
+    "photo_credit": {
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+      "title": "File:Cat November 2010-1a.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 800000000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_domestic_including_free_roaming",
+      "reference_period": "2023 literature synthesis",
+      "lower_bound": 600000000,
+      "upper_bound": 1000000000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10668736/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "2023 论文引言转述全球家猫宽范围，含不同饲养状态；不同综述范围冲突，低置信度，不是统一全球普查。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "家猫 Felis catus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_016",
+    "name": "家犬",
+    "category": "mammal",
+    "scientific_name": "Canis lupus familiaris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_016.jpg",
+    "photo_credit": {
+      "author": "Markus Trienke",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greenland_467_(35130903436)_(cropped).jpg",
+      "title": "File:Greenland 467 (35130903436) (cropped).jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 850000000,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_domestic_including_free_roaming",
+      "reference_period": "2022 literature synthesis",
+      "lower_bound": 700000000,
+      "upper_bound": 1000000000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.nature.com/articles/s41598-022-15049-1"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "2022 论文引用全球有主、无主、收容及自由活动家犬范围；粗略背景估计。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "家犬 Canis lupus familiaris global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greenland_467_(35130903436)_(cropped).jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_017",
+    "name": "海獭",
+    "category": "mammal",
+    "scientific_name": "Enhydra lutris",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_017.jpg",
+    "photo_credit": {
+      "author": "Mike Baird from Morro Bay, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_otter_cropped.jpg",
+      "title": "File:Sea otter cropped.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 125800,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2004–2012 surveys; cited 2022",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "COSEWIC 明确称非常粗略全球估计；调查年份和方法不同，不代表 2022 年同步普查。",
+      "followup_search_query": "海獭 Enhydra lutris global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_otter_cropped.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_018",
+    "name": "蓝鲸",
+    "category": "mammal",
+    "scientific_name": "Balaenoptera musculus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_018.jpg",
+    "photo_credit": {
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "title": "File:Anim1755 - Flickr - NOAA Photo Library.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 17500,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": "2008 estimate; cited 2018",
+      "lower_bound": 10000,
+      "upper_bound": 25000,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://media.fisheries.noaa.gov/dam-migration/draft-blue-whale-recovery-plan-revision.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "NOAA 2018 草案引用 Reilly 等 2008 全球范围，历史估计；不能视为当前全球普查。 点值为上下限算术中点四舍五入，并非来源另行给出的点估计。",
+      "followup_search_query": "蓝鲸 Balaenoptera musculus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_025",
+    "name": "黑猩猩",
+    "category": "mammal",
+    "scientific_name": "Pan troglodytes",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_025.jpg",
+    "photo_credit": {
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "title": "File:013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 236200,
+    "population_details": {
+      "status": "range_midpoint",
+      "unit": "individuals",
+      "scope": "global_wild",
+      "reference_period": null,
+      "lower_bound": 172700,
+      "upper_bound": 299700,
+      "method": "rounded_range_midpoint",
+      "source_urls": [
+        "https://www.worldwildlife.org/species/chimpanzee/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "WWF 给出全种 172700–299700 的宽范围，点值为取整中点，不是普查精确数量。",
+      "followup_search_query": "Pan troglodytes global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "mammal_026",
+    "name": "猎豹",
+    "category": "mammal",
+    "scientific_name": "Acinonyx jubatus",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/mammal_026.jpg",
+    "photo_credit": {
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg",
+      "title": "File:Cheetah (Acinonyx jubatus) female 2.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 6500,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_wild_age_unspecified",
+      "reference_period": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://www.worldwildlife.org/species/cheetah/"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "WWF 当前页面给约 6500；页面未统一说明年龄口径及单一统计年，不能当作精确全龄全球普查。",
+      "followup_search_query": "Acinonyx jubatus global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg",
+      "checked_at": "2026-12-03"
+    }
+  },
+  {
+    "id": "human_001",
+    "name": "人类",
+    "category": "human",
+    "scientific_name": "Homo sapiens",
+    "population_weight": null,
+    "lifespan_text": null,
+    "tags": [],
+    "fun_fact": null,
+    "photo_path": "assets/photos/human_001.jpg",
+    "photo_credit": {
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Two-Chinese-at-Xinghai-Bay-01.jpg",
+      "title": "File:Dalian Liaoning China Two-Chinese-at-Xinghai-Bay-01.jpg",
+      "subject_type": "animal",
+      "checked_at": "2026-12-03",
+      "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
+    },
+    "data_status": "draft",
+    "lifespan_years": null,
+    "population_estimate": 8200000000,
+    "population_details": {
+      "status": "estimate",
+      "unit": "individuals",
+      "scope": "global_all",
+      "reference_period": "2024",
+      "lower_bound": null,
+      "upper_bound": null,
+      "method": "source_point",
+      "source_urls": [
+        "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf"
+      ],
+      "checked_at": "2026-12-02",
+      "notes": "联合国 WPP 2024 摘要中的约 82 亿人；是 2024 年粗略估计，不标作查询当天实时人口。",
+      "followup_search_query": "人类 Homo sapiens global population abundance individuals"
+    },
+    "photo_reference": {
+      "status": "downloaded",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Two-Chinese-at-Xinghai-Bay-01.jpg",
+      "checked_at": "2026-12-03"
+    }
+  }
+]
