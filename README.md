@@ -36,7 +36,7 @@ npm run build
 
 **39 条评估档位中点仅是粗略数量级参考**：来源中不少物种仍缺乏精确全球总数，不能称为普查结果；这类记录标为 `assessment_band_midpoint`，单独保留范围、评估日期及局限说明。其他数量也包含历史统计和不同年龄口径，不是同一时点、同一标准的全球总量。按用户于 2026-12-03 确定的规则，这些现有参考值也参与抽卡；其粗略性质与来源说明保持不变。
 
-每条记录的 `population_estimate` 与 `population_details` 保存数量参考、来源、统计时期、上下限、口径、计算方法及限制说明。新物种均绑定明确学名；部分少见物种中文名为英文俗名译写，标为 `name_status: translated_display_name`，不声称是正式中文分类名。寿命、冷知识等仍待建设，整体 `data_status` 仍为 `draft`。鸟类模型原始行保留于 `research/bird-model-2021.json`；NatureServe 所选记录的结构化复核信息在 `research/natureserve-population-records.json`，完整替换对照在 `research/roster-replacements-2026-12-02.json`。
+每条记录的 `population_estimate` 与 `population_details` 保存数量参考、来源、统计时期、上下限、口径、计算方法及限制说明。新物种均绑定明确学名；部分少见物种中文名为英文俗名译写，标为 `name_status: translated_display_name`，不声称是正式中文分类名。寿命资料已逐条检索，部分条目仍待查证。冷知识等仍在补充，整体 `data_status` 仍为 `draft`。鸟类模型原始行保留于 `research/bird-model-2021.json`；NatureServe 所选记录的结构化复核信息在 `research/natureserve-population-records.json`，完整替换对照在 `research/roster-replacements-2026-12-02.json`。
 
 数量评估数据引用 NatureServe Explorer，NatureServe, Arlington, Virginia，访问日期 2026-12-02：https://explorer.natureserve.org/ 。各条目的具体链接位于 JSON。`research/find-candidates.py` 通过其公开只读 API 辅助筛选候选，不修改游戏名录。
 
@@ -93,7 +93,7 @@ tests/game.test.mjs     游戏行为契约测试
 
 在 `src/config.js` 修改 `TIME_CONFIG.REAL_SECONDS_PER_YEAR`，默认值 `15`，即现实 15 秒对应生命 1 年。年龄显示为“X 年 X 个月”，12 个月进位为 1 年。事件倒计时使用现实秒，独立于年龄倍率。
 
-在 `data/species.json` 填写 `lifespan_years`（支持小数，例如 0.5 表示半年）；本版仍为 `null`，统一使用 `TIME_CONFIG.DEMO_LIFESPAN_YEARS = 10` 支撑试玩，并在界面标注“试玩占位”。这不是任何物种的真实寿命。寿命在本世出生时写入存档，数据修改从下一世起应用。
+寿命资料记录在 `data/species.json`。优先采用有明确口径的报告均值或预期寿命，也收录典型值及区间中点。月份按 12 个月折合为一年。野外、圈养、特定地区和成年条件分别注明。图鉴显示原始区间、计算口径及来源。仅有最高纪录、下限或部分生命阶段数据的条目保留参考，资料缺失的条目标为待查证。这些条目沿用 10 年试玩值。寿命在本世出生时写入存档，数据修改从下一世起应用。
 
 `data/events.json` 是事件库，每条事件新增 `countdown_seconds`，当前样例为 6、8、10、12 秒。开始生命或上一事件结束后，提前抽选并保存下一事件及其生死随机数；倒计时归零才展示，不会因刷新重抽。缺少该字段时，引擎兜底使用 `DEFAULT_EVENT_COUNTDOWN_SECONDS`，数据校验要求正式事件明确填写。
 

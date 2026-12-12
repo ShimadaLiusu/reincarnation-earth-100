@@ -5,7 +5,7 @@
     "category": "invertebrate",
     "scientific_name": "Euphausia superba",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 6 年（野外，范围中点，原范围 5–7 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_001.jpg",
@@ -20,7 +20,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 6,
     "population_estimate": 780000000000000,
     "population_details": {
       "status": "estimate",
@@ -42,6 +42,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 5,
+      "source_upper": 7,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Euphausia_superba/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -50,7 +59,7 @@
     "category": "invertebrate",
     "scientific_name": "Dryococelus australis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 15 个月（人工饲养，自孵化起，范围中点，原范围 12–18 个月）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_031.jpg",
@@ -65,7 +74,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1.25,
     "population_estimate": 25,
     "population_details": {
       "status": "range_midpoint",
@@ -86,6 +95,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Island_stick_insect_Dryococelus_australis_10June2011_PalmNursery.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "人工饲养，自孵化起",
+      "source_lower": 12,
+      "source_upper": 18,
+      "source_unit": "月",
+      "source_url": "https://animals.sandiegozoo.org/animals/lord-howe-island-stick-insect",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -94,7 +112,7 @@
     "category": "invertebrate",
     "scientific_name": "Margaritifera hembeli",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（各研究地点的估计最高年龄 45–75 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_032.jpg",
@@ -133,6 +151,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Margaritifera_hembeli.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "各研究地点的估计最高年龄",
+      "source_lower": 45,
+      "source_upper": 75,
+      "source_unit": "年",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.112056/Margaritifera_hembeli",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -141,7 +168,7 @@
     "category": "invertebrate",
     "scientific_name": "Amnicola cora",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": null,
@@ -176,6 +203,15 @@
       "license": "All rights reserved",
       "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -184,7 +220,7 @@
     "category": "invertebrate",
     "scientific_name": "Erinna newcombi",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_034.jpg",
@@ -223,6 +259,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.236951_-_Erinna_newcombi_Adams_%26_Adams,_1855_-_Lymnaeidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "恢复计划未给出平均值",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://ecos.fws.gov/docs/recovery_plan/060918b.pdf#page=13",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -231,7 +276,7 @@
     "category": "invertebrate",
     "scientific_name": "Cicindela albissima",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（野外完整生活史，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_035.jpg",
@@ -246,7 +291,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 900,
     "population_details": {
       "status": "range_midpoint",
@@ -270,6 +315,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_albissima.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外完整生活史",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://courses.cit.cornell.edu/icb344/abstracts/BeachTiger.htm",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -278,7 +332,7 @@
     "category": "invertebrate",
     "scientific_name": "Cicindela marginipennis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（推测的完整生活史，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_036.jpg",
@@ -293,7 +347,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 55000,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -317,6 +371,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cicindela_marginipennis_50113436.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "推测的完整生活史",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.naturetrust.nb.ca/en/cobblestone-tiger-beetle",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -325,7 +388,7 @@
     "category": "invertebrate",
     "scientific_name": "Cicindelidia floridana",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（成虫可存活数周至 2 个月）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_037.jpg",
@@ -364,6 +427,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Miami_tiger_beetle.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "partial",
+      "scope": "野外成虫期，不含卵和幼虫",
+      "source_lower": null,
+      "source_upper": 2,
+      "source_unit": "月",
+      "source_url": "https://www.fws.gov/species/cicindela-floridana-cicindela-floridana",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -372,7 +444,7 @@
     "category": "invertebrate",
     "scientific_name": "Ashmunella macromphala",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": null,
@@ -407,6 +479,15 @@
       "license": "cc-by-nc",
       "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -415,7 +496,7 @@
     "category": "invertebrate",
     "scientific_name": "Elliptio arctata",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_039.jpg",
@@ -454,6 +535,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419228_-_Elliptio_arctata_(Conrad,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -462,7 +552,7 @@
     "category": "invertebrate",
     "scientific_name": "Alasmidonta arcula",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_040.jpg",
@@ -501,6 +591,15 @@
       "status": "downloaded",
       "source_url": "https://www.gbif.org/occurrence/1321622484",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -509,7 +608,7 @@
     "category": "invertebrate",
     "scientific_name": "Amblema elliottii",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_041.jpg",
@@ -548,6 +647,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419047_1_-_Amblema_elliottii_(Lea,_1856)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -556,7 +664,7 @@
     "category": "invertebrate",
     "scientific_name": "Arcidens wheeleri",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_042.jpg",
@@ -595,6 +703,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Arkansia_wheeleri.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -603,7 +720,7 @@
     "category": "invertebrate",
     "scientific_name": "Dromus dromas",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_043.jpg",
@@ -642,6 +759,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418124_-_Dromus_dromas_(Lea,_1834)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -650,7 +776,7 @@
     "category": "invertebrate",
     "scientific_name": "Elliptio ahenea",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_044.jpg",
@@ -689,6 +815,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.419151_-_Elliptio_ahenea_(Lea,_1845)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -697,7 +832,7 @@
     "category": "invertebrate",
     "scientific_name": "Hemistena lata",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_045.jpg",
@@ -736,6 +871,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418100_-_Hemistena_lata_(Rafinesque,_1820)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "保护资料无定量寿命记录",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/sites/default/files/documents/NiSourceHCPfinalappndxF_ConsFrameworks.pdf#page=69",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -744,7 +888,7 @@
     "category": "invertebrate",
     "scientific_name": "Lampsilis abrupta",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_046.jpg",
@@ -783,6 +927,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lampsilis_abrupta.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -791,7 +944,7 @@
     "category": "invertebrate",
     "scientific_name": "Lemiox rimosus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_047.jpg",
@@ -830,6 +983,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.418092_-_Lemiox_rimosus_(Rafinesque,_1831)_-_Unionidae_-_Mollusc_shell.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -838,7 +1000,7 @@
     "category": "invertebrate",
     "scientific_name": "Medionidus acutissimus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（研究报道寿命上限 5 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_048.jpg",
@@ -877,6 +1039,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Medionidus_acutissimus.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "研究报道寿命上限",
+      "source_lower": 5,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://research.fs.usda.gov/download/treesearch/38401.pdf#page=7",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -885,7 +1056,7 @@
     "category": "invertebrate",
     "scientific_name": "Antrorbis breweri",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_049.jpg",
@@ -924,6 +1095,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Antrorbis_breweri_-_Turner_Brockman_-_752023439.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -932,7 +1112,7 @@
     "category": "invertebrate",
     "scientific_name": "Elimia acuta",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_050.jpg",
@@ -971,6 +1151,15 @@
       "status": "downloaded",
       "source_url": "https://www.gbif.org/occurrence/2235857271",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -979,7 +1168,7 @@
     "category": "invertebrate",
     "scientific_name": "Ischnura gemina",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外成虫期，雌雄均值 6.5–23.3 天）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_051.jpg",
@@ -1018,6 +1207,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ischnura_gemina.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "partial",
+      "scope": "野外成虫期，雌雄均值",
+      "source_lower": 6.5,
+      "source_upper": 23.3,
+      "source_unit": "天",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28309756/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1026,7 +1224,7 @@
     "category": "invertebrate",
     "scientific_name": "Macromia margarita",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（生活史推测至少 2 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_052.jpg",
@@ -1065,6 +1263,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Macromia_margarita.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "minimum",
+      "scope": "野外生活史的推测下限",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.113436/Macromia_margarita",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1073,7 +1280,7 @@
     "category": "invertebrate",
     "scientific_name": "Nehalennia minuta",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_053.jpg",
@@ -1112,6 +1319,15 @@
       "status": "downloaded",
       "source_url": "https://www.inaturalist.org/observations/386376021",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1120,7 +1336,7 @@
     "category": "invertebrate",
     "scientific_name": "Phanogomphus diminutus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_054.jpg",
@@ -1159,6 +1375,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Phanogomphus_diminutus_-_Jeff_Clark_-_497782624.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1167,7 +1392,7 @@
     "category": "invertebrate",
     "scientific_name": "Stenogomphurus consanguis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_055.jpg",
@@ -1206,6 +1431,15 @@
       "status": "downloaded",
       "source_url": "https://www.inaturalist.org/observations/248167194",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1214,7 +1448,7 @@
     "category": "invertebrate",
     "scientific_name": "Stylurus notatus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_056.jpg",
@@ -1253,6 +1487,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Stylurus_notatus_317476116.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1261,13 +1504,13 @@
     "category": "invertebrate",
     "scientific_name": "Gammarus acherondytes",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 15 个月（野外研究观察区间，范围中点，原范围 14–16 个月）",
     "tags": [],
     "fun_fact": null,
     "photo_path": null,
     "photo_credit": null,
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1.25,
     "population_estimate": 501,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -1296,6 +1539,15 @@
       "license": "All rights reserved",
       "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外研究观察区间",
+      "source_lower": 14,
+      "source_upper": 16,
+      "source_unit": "月",
+      "source_url": "https://www.fws.gov/species/illinois-cave-amphipod-gammarus-acherondytes",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1304,7 +1556,7 @@
     "category": "invertebrate",
     "scientific_name": "Cicindela puritana",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（野外完整生活史，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_058.jpg",
@@ -1319,7 +1571,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 5000,
     "population_details": {
       "status": "estimate",
@@ -1341,6 +1593,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Day_3_058.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外完整生活史",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/species/puritan-tiger-beetle-cicindela-puritana",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1349,7 +1610,7 @@
     "category": "invertebrate",
     "scientific_name": "Parvulastra vivipara",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/invertebrate_059.jpg",
@@ -1386,6 +1647,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Parvulastra_vivipara_at_Pitt_Water.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "塔斯马尼亚物种保护资料",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://nre.tas.gov.au/Documents/Tasmanian-Live-bearing-Seastar-Listing-Statement.pdf#page=2",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1394,7 +1664,7 @@
     "category": "fish",
     "scientific_name": "Acipenser desotoi",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 22.5 年（野外资料给出的平均预期寿命范围，范围中点，原范围 20–25 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_026.jpg",
@@ -1409,7 +1679,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 22.5,
     "population_estimate": 15000,
     "population_details": {
       "status": "estimate",
@@ -1433,6 +1703,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrhynchus_desotoi_on_side.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外资料给出的平均预期寿命范围",
+      "source_lower": 20,
+      "source_upper": 25,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/apps/carp/carp/sites/default/files/documents/2025-05/msfo-dkey_standing_analysis_may-2025.pdf#page=46",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1441,7 +1720,7 @@
     "category": "fish",
     "scientific_name": "Acipenser medirostris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 65 年（NOAA 公布的寿命范围，范围中点，原范围 60–70 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_027.jpg",
@@ -1456,7 +1735,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 65,
     "population_estimate": 3000,
     "population_details": {
       "status": "estimate",
@@ -1480,6 +1759,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Acipenser_medirostris_104757978.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "NOAA 公布的寿命范围",
+      "source_lower": 60,
+      "source_upper": 70,
+      "source_unit": "年",
+      "source_url": "https://www.fisheries.noaa.gov/species/green-sturgeon",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1488,7 +1776,7 @@
     "category": "fish",
     "scientific_name": "Chasmistes brevirostris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 12 年（野外预期寿命，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_028.jpg",
@@ -1503,7 +1791,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 12,
     "population_estimate": 70000,
     "population_details": {
       "status": "estimate",
@@ -1527,6 +1815,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Short-Nose_Sucker.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外预期寿命",
+      "source_lower": 12,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/species/short-nose-sucker-chasmistes-brevirostris",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1535,7 +1832,7 @@
     "category": "fish",
     "scientific_name": "Cottus paulus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外最高记录 2 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_029.jpg",
@@ -1574,6 +1871,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Pygmy-sculpin.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "野外最高记录",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.genomics.senescence.info/species/entry.php?species=Cottus_paulus",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1582,7 +1888,7 @@
     "category": "fish",
     "scientific_name": "Cyprinodon diabolis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 12 个月（野外，范围中点，原范围 10–14 个月）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_030.jpg",
@@ -1597,7 +1903,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1,
     "population_estimate": 137,
     "population_details": {
       "status": "estimate",
@@ -1618,6 +1924,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Devils_Hole_pupfish_(NPS).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 10,
+      "source_upper": 14,
+      "source_unit": "月",
+      "source_url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014WR015511",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1626,13 +1941,13 @@
     "category": "fish",
     "scientific_name": "Eremichthys acros",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（野外估计，范围中点，原范围 1–3 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": null,
     "photo_credit": null,
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 75000,
     "population_details": {
       "status": "range_midpoint",
@@ -1661,6 +1976,15 @@
       "license": "cc-by-nc",
       "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外估计",
+      "source_lower": 1,
+      "source_upper": 3,
+      "source_unit": "年",
+      "source_url": "https://ecos.fws.gov/docs/recovery_plan/970527.pdf#page=16",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1669,7 +1993,7 @@
     "category": "fish",
     "scientific_name": "Oregonichthys crameri",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外最高寿命参考 9 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_032.jpg",
@@ -1705,6 +2029,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Oregonichthys_crameri.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "野外最高寿命参考",
+      "source_lower": 9,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://odfwnfi.forestry.oregonstate.edu/sites/default/files/2010%20DeHaan%20et%20al%20USFWS%20-%20Oregon%20chub%20reintroduction%20genetics.pdf#page=3",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1713,7 +2046,7 @@
     "category": "fish",
     "scientific_name": "Siphateles boraxobius",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 1 年（野外，鲜有超过此年龄，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_033.jpg",
@@ -1728,7 +2061,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1,
     "population_estimate": 44933,
     "population_details": {
       "status": "estimate",
@@ -1749,6 +2082,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Borax_lake_chub.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外，鲜有超过此年龄",
+      "source_lower": 1,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://scholarsarchive.byu.edu/gbn/vol43/iss3/5/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1757,7 +2099,7 @@
     "category": "fish",
     "scientific_name": "Acipenser brevirostrum",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外最高记录 67 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_034.jpg",
@@ -1796,6 +2138,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Shortnose_sturgeon_at_surface.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "野外最高记录",
+      "source_lower": 67,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fishbase.org/summary/2590",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1804,7 +2155,7 @@
     "category": "fish",
     "scientific_name": "Ameiurus serracanthus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": null,
@@ -1839,6 +2190,15 @@
       "license": "cc-by-nc",
       "notes": "已找到真实照片；许可为非商业用途或保留所有权利，仅保留来源链接，未下载到游戏素材。",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1847,7 +2207,7 @@
     "category": "fish",
     "scientific_name": "Catostomus fumeiventris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_036.jpg",
@@ -1886,6 +2246,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Owens_sucker.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1894,7 +2263,7 @@
     "category": "fish",
     "scientific_name": "Catostomus insignis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_037.jpg",
@@ -1933,6 +2302,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Catostomus_insignis_188560501.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1941,7 +2319,7 @@
     "category": "fish",
     "scientific_name": "Catostomus snyderi",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_038.jpg",
@@ -1980,6 +2358,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Klamath_Largescale_Sucker.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "检索后未查到可核实的整生平均或典型寿命",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": null,
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -1988,7 +2375,7 @@
     "category": "fish",
     "scientific_name": "Chasmistes cujus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外最高寿命参考 40 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_039.jpg",
@@ -2027,6 +2414,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:NRCSNV00004_-_Nevada_(5493)(NRCS_Photo_Gallery).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "minimum",
+      "scope": "野外最高寿命参考",
+      "source_lower": 40,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106051/Chasmistes_cujus",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2035,7 +2431,7 @@
     "category": "fish",
     "scientific_name": "Cottus asperrimus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（加州研究中的最高记录 5 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_040.jpg",
@@ -2074,6 +2470,15 @@
       "status": "downloaded",
       "source_url": "https://www.gbif.org/occurrence/2266118440",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "加州研究中的最高记录",
+      "source_lower": 5,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.nativefishlab.net/library/textpdf/13934.pdf#page=12",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2082,7 +2487,7 @@
     "category": "fish",
     "scientific_name": "Cottus greenei",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 3 年（野外通常可活至此年龄，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_041.jpg",
@@ -2097,7 +2502,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 3,
     "population_estimate": 550000,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2121,6 +2526,15 @@
       "status": "downloaded",
       "source_url": "https://www.gbif.org/occurrence/2266146596",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外通常可活至此年龄",
+      "source_lower": 3,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=504",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2129,7 +2543,7 @@
     "category": "fish",
     "scientific_name": "Cottus marginatus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 4 年（野外估计，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_042.jpg",
@@ -2144,7 +2558,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 4,
     "population_estimate": 55000,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2168,6 +2582,15 @@
       "status": "downloaded",
       "source_url": "https://www.gbif.org/occurrence/3426452401",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外估计",
+      "source_lower": 4,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://wdfw.wa.gov/sites/default/files/publications/01742/13_A4_Fish.pdf#page=104",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2176,7 +2599,7 @@
     "category": "fish",
     "scientific_name": "Crenichthys baileyi",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 5 年（白河泉鱼亚种典型寿命参考，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_043.jpg",
@@ -2191,7 +2614,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 5,
     "population_estimate": 55000,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2215,6 +2638,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Crenichthys_baileyi_moapae.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "白河泉鱼亚种典型寿命参考",
+      "source_lower": 5,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fishbase.org/summary/3167",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2223,7 +2655,7 @@
     "category": "fish",
     "scientific_name": "Crystallaria asprella",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外预期寿命下限 2 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_044.jpg",
@@ -2262,6 +2694,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Crystallaria_asprella_606086264.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "minimum",
+      "scope": "野外预期寿命下限",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://aquila.usm.edu/fac_pubs/8720/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2270,7 +2711,7 @@
     "category": "fish",
     "scientific_name": "Cyprinella callisema",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_045.jpg",
@@ -2309,6 +2750,15 @@
       "status": "downloaded",
       "source_url": "https://www.inaturalist.org/observations/405564966",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "物种资料未提供可用的寿命统计",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/species/ocmulgee-shiner-cyprinella-callisema",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2317,7 +2767,7 @@
     "category": "fish",
     "scientific_name": "Cyprinodon bovinus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 21.5 个月（资料记录的寿命区间，范围中点，原范围 20–23 个月）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_046.jpg",
@@ -2332,7 +2782,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1.7916666666666667,
     "population_estimate": 6250,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2356,6 +2806,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Leon_springs_pupfish_Cyprinodon_bovinus.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "资料记录的寿命区间",
+      "source_lower": 20,
+      "source_upper": 23,
+      "source_unit": "月",
+      "source_url": "https://fishesoftexas.org/taxa/cyprinodon-bovinus/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2364,7 +2823,7 @@
     "category": "fish",
     "scientific_name": "Cyprinodon eximius",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_047.jpg",
@@ -2403,6 +2862,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cyprinodon_eximius_-_Turner_Brockman_-_587849311.jpeg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "unknown",
+      "scope": "物种资料未提供可用的寿命统计",
+      "source_lower": null,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://fishesoftexas.org/taxa/cyprinodon-eximius/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2411,7 +2879,7 @@
     "category": "fish",
     "scientific_name": "Dionda diaboli",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 1.5 年（野外，范围中点，原范围 1–2 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_048.jpg",
@@ -2426,7 +2894,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1.5,
     "population_estimate": 51250,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2450,6 +2918,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Dionda_diaboli.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 1,
+      "source_upper": 2,
+      "source_unit": "年",
+      "source_url": "https://tpwd.texas.gov/business/grants/wildlife/section-6/docs/fish/tx-e-115-r-final-performance-report.pdf#page=47",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2458,7 +2935,7 @@
     "category": "fish",
     "scientific_name": "Elassoma alabamae",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 1 年（野外通常约一岁繁殖，此后不久死亡，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_049.jpg",
@@ -2473,7 +2950,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 1,
     "population_estimate": 6250,
     "population_details": {
       "status": "assessment_band_midpoint",
@@ -2497,6 +2974,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Male_spring_pygmy_Sunfish.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外通常约一岁繁殖，此后不久死亡",
+      "source_lower": 1,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.106437/Elassoma_alabamae",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2505,7 +2991,7 @@
     "category": "fish",
     "scientific_name": "Empetrichthys latos",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（研究中估计的雌性最高年龄 10 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/fish_050.jpg",
@@ -2544,6 +3030,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Empetrichthys_latos.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "maximum_only",
+      "scope": "研究中估计的雌性最高年龄",
+      "source_lower": 10,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.ndsu.edu/sites/default/files/fileadmin/stockwelllab/Lackmann_et_al._2021_Poolfish_Longevity_Sexual_dimorphism.pdf#page=1",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2552,7 +3047,7 @@
     "category": "bird",
     "scientific_name": "Passer montanus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_001.jpg",
@@ -2567,7 +3062,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 47643490,
     "population_details": {
       "status": "model_estimate",
@@ -2589,6 +3084,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.hertswildlifetrust.org.uk/wildlife-explorer/birds/larks-sparrows-pipits-wagtails-and-dunnock/tree-sparrow",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2597,7 +3101,7 @@
     "category": "bird",
     "scientific_name": "Columba livia",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 3.5 年（来源报告的平均范围，范围中点，原范围 3–4 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_002.jpg",
@@ -2612,7 +3116,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 3.5,
     "population_estimate": 140000000,
     "population_details": {
       "status": "estimate",
@@ -2633,6 +3137,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London,_United_Kingdom_01.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "来源报告的平均范围",
+      "source_lower": 3,
+      "source_upper": 4,
+      "source_unit": "年",
+      "source_url": "https://keyserver.lucidcentral.org/key-server/data/03050501-000c-4503-8203-0a030507090d/media/Html/Columba_livia.htm",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2641,7 +3154,7 @@
     "category": "bird",
     "scientific_name": "Hirundo rustica",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 4 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_003.jpg",
@@ -2656,7 +3169,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 4,
     "population_estimate": 388500000,
     "population_details": {
       "status": "range_midpoint",
@@ -2677,6 +3190,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 4,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/barn-swallow-2021.html",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2685,7 +3207,7 @@
     "category": "bird",
     "scientific_name": "Cyanocitta cristata",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 7 年（野外，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_025.jpg",
@@ -2700,7 +3222,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 7,
     "population_estimate": 17000000,
     "population_details": {
       "status": "estimate",
@@ -2721,6 +3243,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外",
+      "source_lower": 7,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://biokids.umich.edu/critters/Cyanocitta_cristata/index.html",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2729,7 +3260,7 @@
     "category": "bird",
     "scientific_name": "Corvus corone",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 4 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_005.jpg",
@@ -2744,7 +3275,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 4,
     "population_estimate": 44906864,
     "population_details": {
       "status": "model_estimate",
@@ -2766,6 +3297,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-near_Canford_Cliffs,_Poole,_England-8.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 4,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.wildlifetrusts.org/wildlife-explorer/birds/crows-and-shrikes/carrion-crow",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2774,7 +3314,7 @@
     "category": "bird",
     "scientific_name": "Anas platyrhynchos",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 3 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_006.jpg",
@@ -2789,7 +3329,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 3,
     "population_estimate": 27697000,
     "population_details": {
       "status": "range_midpoint",
@@ -2810,6 +3350,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Male)_on_the_ground.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 3,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://wildlifeaid.org.uk/wildlife-facts/mallard-facts/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2818,7 +3367,7 @@
     "category": "bird",
     "scientific_name": "Anser cygnoides",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 20 年（人工饲养，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_007.jpg",
@@ -2833,7 +3382,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 20,
     "population_estimate": 54400,
     "population_details": {
       "status": "estimate",
@@ -2854,6 +3403,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Anser_cygnoides,_Ozero_Stepnoye,_Ivolginskiy,_Buryatia_Republic,_Russia_1.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "人工饲养",
+      "source_lower": 20,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Anser_cygnoides/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2862,7 +3420,7 @@
     "category": "bird",
     "scientific_name": "Cygnus cygnus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 9 年（英国已达繁殖年龄个体的典型寿命，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_008.jpg",
@@ -2877,7 +3435,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 9,
     "population_estimate": 180000,
     "population_details": {
       "status": "estimate",
@@ -2898,6 +3456,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_070416_IOL.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "英国已达繁殖年龄个体的典型寿命",
+      "source_lower": 9,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.bto.org/learn/about-birds/birdfacts/whooper-swan",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2906,7 +3473,7 @@
     "category": "bird",
     "scientific_name": "Grus japonensis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 30 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_009.jpg",
@@ -2921,7 +3488,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 30,
     "population_estimate": 4500,
     "population_details": {
       "status": "estimate",
@@ -2942,6 +3509,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_-Hokkaido,_Japan_-several-8_(1).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 30,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.nationalgeographic.com/animals/birds/facts/red-crowned-crane?loggedin=true",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2950,7 +3526,7 @@
     "category": "bird",
     "scientific_name": "Phoenicopterus roseus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 25 年（野外与圈养资料给出的范围，范围中点，原范围 20–30 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_010.jpg",
@@ -2965,7 +3541,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 25,
     "population_estimate": 800000,
     "population_details": {
       "status": "range_midpoint",
@@ -2986,6 +3562,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:009_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外与圈养资料给出的范围",
+      "source_lower": 20,
+      "source_upper": 30,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Phoenicopterus_roseus/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -2994,7 +3579,7 @@
     "category": "bird",
     "scientific_name": "Aptenodytes forsteri",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 20 年（典型寿命，澳大利亚南极局，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_011.jpg",
@@ -3009,7 +3594,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 20,
     "population_estimate": 637500,
     "population_details": {
       "status": "range_midpoint",
@@ -3030,6 +3615,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "典型寿命，澳大利亚南极局",
+      "source_lower": 20,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.antarctica.gov.au/site/assets/files/54311/aad-colouring-sheets.pdf#page=3",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3038,7 +3632,7 @@
     "category": "bird",
     "scientific_name": "Pygoscelis adeliae",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 15 年（野外，范围中点，原范围 10–20 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_012.jpg",
@@ -3053,7 +3647,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 15,
     "population_estimate": 15000000,
     "population_details": {
       "status": "range_midpoint",
@@ -3074,6 +3668,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Adeliepinguin-01.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 10,
+      "source_upper": 20,
+      "source_unit": "年",
+      "source_url": "https://www.asoc.org/learn/adelie-penguins/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3082,7 +3685,7 @@
     "category": "bird",
     "scientific_name": "Struthio camelus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 35 年（野外，范围中点，原范围 30–40 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_013.jpg",
@@ -3097,7 +3700,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 35,
     "population_estimate": 1473534,
     "population_details": {
       "status": "model_estimate",
@@ -3119,6 +3722,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_portrait_Whipsnade_Zoo.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 30,
+      "source_upper": 40,
+      "source_unit": "年",
+      "source_url": "https://www.sfzoo.org/animals-exhibits/a-to-z/ostrich/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3127,7 +3739,7 @@
     "category": "bird",
     "scientific_name": "Dromaius novaehollandiae",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 7 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_014.jpg",
@@ -3142,7 +3754,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 7,
     "population_estimate": 2128327,
     "population_details": {
       "status": "model_estimate",
@@ -3164,6 +3776,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 7,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Dromaius_novaehollandiae/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3172,7 +3793,7 @@
     "category": "bird",
     "scientific_name": "Haliaeetus leucocephalus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 20 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_015.jpg",
@@ -3187,7 +3808,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 20,
     "population_estimate": 200000,
     "population_details": {
       "status": "estimate",
@@ -3208,6 +3829,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 20,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.nps.gov/articles/bald-eagle.htm",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3216,7 +3846,7 @@
     "category": "bird",
     "scientific_name": "Aquila chrysaetos",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 23 年（英国已达繁殖年龄个体的典型寿命，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_016.jpg",
@@ -3231,7 +3861,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 23,
     "population_estimate": 130000,
     "population_details": {
       "status": "estimate",
@@ -3252,6 +3882,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Chrysaetos_La_Ca%C3%B1ada_20120114_1.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "英国已达繁殖年龄个体的典型寿命",
+      "source_lower": 23,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.bto.org/learn/about-birds/birdfacts/golden-eagle",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3260,7 +3899,7 @@
     "category": "bird",
     "scientific_name": "Falco peregrinus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 7 年（英国已达繁殖年龄个体，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_017.jpg",
@@ -3275,7 +3914,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 7,
     "population_estimate": 363000,
     "population_details": {
       "status": "range_midpoint",
@@ -3296,6 +3935,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Peregrine_Falcon_Nepal.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "英国已达繁殖年龄个体的典型寿命",
+      "source_lower": 7,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.bto.org/learn/about-birds/birdfacts/peregrine",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3304,7 +3952,7 @@
     "category": "bird",
     "scientific_name": "Tyto alba",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 4 年（已活过第一年的个体，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_018.jpg",
@@ -3319,7 +3967,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 4,
     "population_estimate": 2600000,
     "population_details": {
       "status": "range_midpoint",
@@ -3340,6 +3988,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "已活过第一年的个体",
+      "source_lower": 4,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://dpdgay9x1sxad.cloudfront.net/wp-content/uploads/sites/6/2020/04/Barn-Owls-of-Ireland.pdf#page=7",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3348,7 +4005,7 @@
     "category": "bird",
     "scientific_name": "Bubo scandiacus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 11 年（野外，范围中点，原范围 10–12 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_019.jpg",
@@ -3363,7 +4020,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 11,
     "population_estimate": 21000,
     "population_details": {
       "status": "range_midpoint",
@@ -3384,6 +4041,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 10,
+      "source_upper": 12,
+      "source_unit": "年",
+      "source_url": "https://www.saskatoon.ca/parks-recreation-attractions/events-attractions/saskatoon-forestry-farm-park-zoo/zoo-animals/snowy-owl",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3392,7 +4058,7 @@
     "category": "bird",
     "scientific_name": "Dendrocopos major",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_020.jpg",
@@ -3407,7 +4073,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2,
     "population_estimate": 19280315,
     "population_details": {
       "status": "model_estimate",
@@ -3429,6 +4095,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 2,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.wildlifetrusts.org/wildlife-explorer/birds/woodpeckers-cuckoo-kingfisher-and-waxwing/great-spotted-woodpecker",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3437,7 +4112,7 @@
     "category": "bird",
     "scientific_name": "Gallus gallus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（野外研究估计的最高年龄下限 4 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_021.jpg",
@@ -3474,6 +4149,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_-Kaziranga_National_Park,_Assam,_India-8.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "minimum",
+      "scope": "野外研究估计的最高年龄下限",
+      "source_lower": 4,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.jstage.jst.go.jp/article/jyio/41/2/41_2_141/_pdf/-char/en#page=1",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3482,7 +4166,7 @@
     "category": "bird",
     "scientific_name": "Pavo cristatus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 20 年（野外，典型值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_022.jpg",
@@ -3497,7 +4181,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 20,
     "population_estimate": 14521152,
     "population_details": {
       "status": "model_estimate",
@@ -3519,6 +4203,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Pfau_imponierend.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "typical",
+      "scope": "野外",
+      "source_lower": 20,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://crsdindia.com/Annals%20of%20Natural%20Sciences/Vo.%203%282%29.June%202017/1.%20Sangeeta%20and%20Rajeev%20Sharma.1-5.pdf#page=1",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3527,7 +4220,7 @@
     "category": "bird",
     "scientific_name": "Chrysolophus pictus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 5.5 年（野外，范围中点，原范围 5–6 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_023.jpg",
@@ -3542,7 +4235,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 5.5,
     "population_estimate": 1119775,
     "population_details": {
       "status": "model_estimate",
@@ -3564,6 +4257,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve,_Sichuan.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 5,
+      "source_upper": 6,
+      "source_unit": "年",
+      "source_url": "https://plumptonparkzoo.org/wp-content/uploads/2026/11/red-golden-pheasant-fact-sheet-plumpton-park-zoo-m.pdf#page=1",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3572,7 +4274,7 @@
     "category": "bird",
     "scientific_name": "Archilochus colubris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 2.5 年（野外，范围中点，原范围 2–3 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/bird_024.jpg",
@@ -3587,7 +4289,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 2.5,
     "population_estimate": 36000000,
     "population_details": {
       "status": "estimate",
@@ -3608,6 +4310,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Male_Ruby-Throated_Hummingbird_Hovering.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 2,
+      "source_upper": 3,
+      "source_unit": "年",
+      "source_url": "https://colibri-hummingbird.mns2.ca/En/Hummingbird/Hummingbirds-In-Canada/Ruby-throated-Hummingbird/a-few-distinctive-characteristics.html",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3616,7 +4327,7 @@
     "category": "mammal",
     "scientific_name": "Panthera tigris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 9 年（野外，范围中点，原范围 8–10 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_001.jpg",
@@ -3631,7 +4342,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 9,
     "population_estimate": 5574,
     "population_details": {
       "status": "estimate",
@@ -3652,6 +4363,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 8,
+      "source_upper": 10,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Panthera_tigris/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3660,7 +4380,7 @@
     "category": "mammal",
     "scientific_name": "Panthera leo",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 12 年（野外，范围中点，原范围 10–14 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_002.jpg",
@@ -3675,7 +4395,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 12,
     "population_estimate": 23500,
     "population_details": {
       "status": "range_midpoint",
@@ -3696,6 +4416,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lion_in_masai_mara.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 10,
+      "source_upper": 14,
+      "source_unit": "年",
+      "source_url": "https://cza.nic.in/uploads/documents/publications/english/Indian%20Zoo%20Year%20Book_Final_25Nov2021_E.pdf#page=80",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3704,7 +4433,7 @@
     "category": "mammal",
     "scientific_name": "Ailuropoda melanoleuca",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 15 年（野外，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_003.jpg",
@@ -3719,7 +4448,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 15,
     "population_estimate": 1900,
     "population_details": {
       "status": "estimate",
@@ -3740,6 +4469,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外",
+      "source_lower": 15,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.fws.gov/species/giant-panda-ailuropoda-melanoleuca",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3748,7 +4486,7 @@
     "category": "mammal",
     "scientific_name": "Diceros bicornis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 32.5 年（野外，范围中点，原范围 30–35 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_021.jpg",
@@ -3763,7 +4501,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 32.5,
     "population_estimate": 6788,
     "population_details": {
       "status": "estimate",
@@ -3784,6 +4522,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:3.Nane_und_Nabila_by_V.Gorissen.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 30,
+      "source_upper": 35,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Diceros_bicornis/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3792,7 +4539,7 @@
     "category": "mammal",
     "scientific_name": "Panthera uncia",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 11 年（野外，范围中点，原范围 10–12 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_005.jpg",
@@ -3807,7 +4554,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 11,
     "population_estimate": 5250,
     "population_details": {
       "status": "range_midpoint",
@@ -3828,6 +4575,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 10,
+      "source_upper": 12,
+      "source_unit": "年",
+      "source_url": "https://snowleopard.org/about/frequently-asked-questions/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3836,7 +4592,7 @@
     "category": "mammal",
     "scientific_name": "Canis lupus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 4.5 年（美国黄石国家公园，范围中点，原范围 4–5 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_006.jpg",
@@ -3851,7 +4607,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 4.5,
     "population_estimate": 225000,
     "population_details": {
       "status": "range_midpoint",
@@ -3872,6 +4628,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "美国黄石国家公园",
+      "source_lower": 4,
+      "source_upper": 5,
+      "source_unit": "年",
+      "source_url": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3880,7 +4645,7 @@
     "category": "mammal",
     "scientific_name": "Ceratotherium simum",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 27.5 年（南部亚种野外参考，范围中点，原范围 25–30 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_022.jpg",
@@ -3895,7 +4660,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 27.5,
     "population_estimate": 15752,
     "population_details": {
       "status": "estimate",
@@ -3916,6 +4681,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:075_White_rhinoceros_mother_and_her_newborn_baby_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "南部亚种野外参考",
+      "source_lower": 25,
+      "source_upper": 30,
+      "source_unit": "年",
+      "source_url": "https://www.cabq.gov/artsculture/biopark/documents/White%20Rhinoceros%20Background%20Information.pdf/%40%40download/file/White%20Rhinoceros%20Background%20Information.pdf#page=2",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3924,7 +4698,7 @@
     "category": "mammal",
     "scientific_name": "Rhinoceros unicornis",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 37.5 年（人工饲养，范围中点，原范围 35–40 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_023.jpg",
@@ -3939,7 +4713,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 37.5,
     "population_estimate": 4075,
     "population_details": {
       "status": "estimate",
@@ -3960,6 +4734,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_1.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "人工饲养",
+      "source_lower": 35,
+      "source_upper": 40,
+      "source_unit": "年",
+      "source_url": "https://media.eaza.net/uploads/2015_Greater_one_horned_rhino_EAZA_Best_Practice_Guidelines_NV_4195f1d7d7.pdf#page=13",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -3968,7 +4751,7 @@
     "category": "mammal",
     "scientific_name": "Pongo pygmaeus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "平均寿命待查证（圈养雌雄分别报告的中位数，缺整体平均值 28–38 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_024.jpg",
@@ -4004,6 +4787,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "partial",
+      "scope": "圈养雌雄分别报告的中位数，缺整体平均值",
+      "source_lower": 28,
+      "source_upper": 38,
+      "source_unit": "年",
+      "source_url": "https://ielc.libguides.com/sdzg/factsheets/orangutans/summary",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4012,7 +4804,7 @@
     "category": "mammal",
     "scientific_name": "Ursus maritimus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 27.5 年（野外，范围中点，原范围 25–30 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_010.jpg",
@@ -4027,7 +4819,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 27.5,
     "population_estimate": 26000,
     "population_details": {
       "status": "estimate",
@@ -4048,6 +4840,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 25,
+      "source_upper": 30,
+      "source_unit": "年",
+      "source_url": "https://www.animaldiversity.org/accounts/Ursus_maritimus/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4056,7 +4857,7 @@
     "category": "mammal",
     "scientific_name": "Elephas maximus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 47.6 年（欧洲圈养种群，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_011.jpg",
@@ -4071,7 +4872,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 47.6,
     "population_estimate": 50002,
     "population_details": {
       "status": "range_midpoint",
@@ -4092,6 +4893,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "欧洲圈养种群",
+      "source_lower": 47.6,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://elephantconservation.org/wp-content/uploads/2022/11/2004_Conservation-Research_Proceedings.pdf#page=12",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4100,7 +4910,7 @@
     "category": "mammal",
     "scientific_name": "Giraffa spp.",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 17.5 年（野外、长颈鹿属合并条目，范围中点，原范围 15–20 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_012.jpg",
@@ -4115,7 +4925,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 17.5,
     "population_estimate": 140000,
     "population_details": {
       "status": "estimate",
@@ -4136,6 +4946,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外、长颈鹿属合并条目",
+      "source_lower": 15,
+      "source_upper": 20,
+      "source_unit": "年",
+      "source_url": "https://ielc.libguides.com/sdzg/factsheets/giraffes/reproduction",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4144,7 +4963,7 @@
     "category": "mammal",
     "scientific_name": "Hippopotamus amphibius",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 45 年（野外，范围中点，原范围 40–50 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_013.jpg",
@@ -4159,7 +4978,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 45,
     "population_estimate": 122500,
     "population_details": {
       "status": "range_midpoint",
@@ -4180,6 +4999,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 40,
+      "source_upper": 50,
+      "source_unit": "年",
+      "source_url": "https://www.sfzoodocents.org/notebook/Biofacts/HippoTalkingPoints.pdf#page=2",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4188,7 +5016,7 @@
     "category": "mammal",
     "scientific_name": "Syncerus caffer",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 11 年（野外单项研究，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_014.jpg",
@@ -4203,7 +5031,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 11,
     "population_estimate": 571000,
     "population_details": {
       "status": "range_midpoint",
@@ -4224,6 +5052,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:African_Buffalo.JPG",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "野外单项研究",
+      "source_lower": 11,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://animaldiversity.org/accounts/Syncerus_caffer/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4232,7 +5069,7 @@
     "category": "mammal",
     "scientific_name": "Felis catus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 11.74 年（英国就诊家猫的出生时预期寿命，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_015.jpg",
@@ -4247,7 +5084,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 11.74,
     "population_estimate": 800000000,
     "population_details": {
       "status": "range_midpoint",
@@ -4268,6 +5105,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "英国就诊家猫的出生时预期寿命",
+      "source_lower": 11.74,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://doi.org/10.1177/1098612X241234556",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4276,7 +5122,7 @@
     "category": "mammal",
     "scientific_name": "Canis lupus familiaris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 11.23 年（英国就诊家犬的出生时预期寿命，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_016.jpg",
@@ -4291,7 +5137,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 11.23,
     "population_estimate": 850000000,
     "population_details": {
       "status": "range_midpoint",
@@ -4312,6 +5158,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Greenland_467_(35130903436)_(cropped).jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "英国就诊家犬的出生时预期寿命",
+      "source_lower": 11.23,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://www.nature.com/articles/s41598-022-10341-6",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4320,7 +5175,7 @@
     "category": "mammal",
     "scientific_name": "Enhydra lutris",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 15 年（野外，雌性 15–20 年、雄性 10–15 年，两组中点等权平均，分组范围中点等权平均，原范围 10–20 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_017.jpg",
@@ -4335,7 +5190,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 15,
     "population_estimate": 125800,
     "population_details": {
       "status": "estimate",
@@ -4356,6 +5211,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sea_otter_cropped.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "subgroup_midpoint",
+      "scope": "野外，雌性 15–20 年、雄性 10–15 年，两组中点等权平均",
+      "source_lower": 10,
+      "source_upper": 20,
+      "source_unit": "年",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sea-otter-2022.html",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4364,7 +5228,7 @@
     "category": "mammal",
     "scientific_name": "Balaenoptera musculus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 85 年（野外，范围中点，原范围 80–90 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_018.jpg",
@@ -4379,7 +5243,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 85,
     "population_estimate": 17500,
     "population_details": {
       "status": "range_midpoint",
@@ -4400,6 +5264,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Anim1755_-_Flickr_-_NOAA_Photo_Library.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 80,
+      "source_upper": 90,
+      "source_unit": "年",
+      "source_url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4408,7 +5281,7 @@
     "category": "mammal",
     "scientific_name": "Pan troglodytes",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 42.5 年（野外，范围中点，原范围 40–45 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_025.jpg",
@@ -4423,7 +5296,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 42.5,
     "population_estimate": 236200,
     "population_details": {
       "status": "range_midpoint",
@@ -4444,6 +5317,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 40,
+      "source_upper": 45,
+      "source_unit": "年",
+      "source_url": "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-chimpanzee/",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4452,7 +5334,7 @@
     "category": "mammal",
     "scientific_name": "Acinonyx jubatus",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 9 年（野外，范围中点，原范围 8–10 年）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/mammal_026.jpg",
@@ -4467,7 +5349,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 9,
     "population_estimate": 6500,
     "population_details": {
       "status": "estimate",
@@ -4488,6 +5370,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "range_midpoint",
+      "scope": "野外",
+      "source_lower": 8,
+      "source_upper": 10,
+      "source_unit": "年",
+      "source_url": "https://nationalzoo.si.edu/animals/cheetah?qt-learn_more_about_the_animal=0",
+      "checked_at": "2026-12-12"
     }
   },
   {
@@ -4496,7 +5387,7 @@
     "category": "human",
     "scientific_name": "Homo sapiens",
     "population_weight": null,
-    "lifespan_text": null,
+    "lifespan_text": "约 73.3 年（2024 年全球出生时预期寿命，报告均值）",
     "tags": [],
     "fun_fact": null,
     "photo_path": "assets/photos/human_001.jpg",
@@ -4511,7 +5402,7 @@
       "changes": "未裁剪、未生成或重绘；部分使用来源网站提供的缩略图。"
     },
     "data_status": "draft",
-    "lifespan_years": null,
+    "lifespan_years": 73.3,
     "population_estimate": 8200000000,
     "population_details": {
       "status": "estimate",
@@ -4532,6 +5423,15 @@
       "status": "downloaded",
       "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Two-Chinese-at-Xinghai-Bay-01.jpg",
       "checked_at": "2026-12-03"
+    },
+    "lifespan_details": {
+      "method": "mean",
+      "scope": "2024 年全球出生时预期寿命",
+      "source_lower": 73.3,
+      "source_upper": null,
+      "source_unit": "年",
+      "source_url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=24",
+      "checked_at": "2026-12-12"
     }
   }
 ]

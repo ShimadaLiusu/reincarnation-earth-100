@@ -14,6 +14,32 @@ assert.equal(new Set(species.map(s => s.id)).size, species.length, '物种 ID �
 assert.equal(new Set(species.map(s => s.name)).size, species.length, '物种名称重复');
 assert.equal(new Set(events.map(e => e.id)).size, events.length, '事件 ID 重复');
 assert(species.every(s => !s.retired), '当前名录不能包含已退出物种');
+const lifespanYearFactors = { 年: 1, 月: 12, 天: 365.25 };
+const lifespanMethods = ['mean', 'typical', 'range_midpoint', 'subgroup_midpoint'];
+for (const s of species) {
+  const d = s.lifespan_details;
+  assert(d && typeof d.scope === 'string' && d.scope.trim(), `${s.id} 缺少寿命资料口径`);
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(d.checked_at) && Number.isFinite(Date.parse(d.checked_at)));
+  assert(Object.hasOwn(lifespanYearFactors, d.source_unit));
+  const hasPlayableLifespan = lifespanMethods.includes(d.method);
+  assert(hasPlayableLifespan || ['maximum_only', 'minimum', 'partial', 'unknown'].includes(d.method));
+  assert(typeof s.lifespan_text === 'string' && s.lifespan_text.trim());
+  for (const limit of [d.source_lower, d.source_upper]) {
+    assert(limit === null || Number.isFinite(limit) && limit > 0);
+  }
+  if (d.source_lower !== null && d.source_upper !== null) assert(d.source_upper >= d.source_lower);
+  if (d.source_url !== null) assert(['http:', 'https:'].includes(new URL(d.source_url).protocol));
+  if (hasPlayableLifespan) {
+    assert(d.source_url && d.source_lower !== null, `${s.id} 缺少寿命数值或来源`);
+    const takesMidpoint = ['range_midpoint', 'subgroup_midpoint'].includes(d.method);
+    assert.equal(d.source_upper !== null, takesMidpoint);
+    const expected = takesMidpoint ? (d.source_lower + d.source_upper) / 2 : d.source_lower;
+    assert.equal(s.lifespan_years, expected / lifespanYearFactors[d.source_unit]);
+  } else {
+    assert.equal(s.lifespan_years, null, `${s.id} 只有非平均寿命参考`);
+  }
+}
+
 for (const s of catalog) {
   assert(/^[a-z]+_\d+$/.test(s.id), '无效物种 ID');
   assert(typeof s.name === 'string' && s.name.length > 0, '名称不能为空');
